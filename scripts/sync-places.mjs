@@ -8,6 +8,7 @@ import {
   matchFamilyOpenData,
   mergeFamilyAmenities,
 } from './family-open-data.mjs'
+import { categoryFor, durationFor, settingFor } from './place-classification.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const OUTPUT_DIR = path.join(ROOT, 'src', 'generated')
@@ -59,15 +60,6 @@ const negativeRules = [
   [/紀念碑|牌坊|故居/, -2],
 ]
 
-const categoryRules = [
-  ['動物萌友', /動物園|水族館|海生館|昆蟲|蝴蝶|牧場/],
-  ['親子樂園', /親子|兒童|幼兒|童玩|遊戲場|共融|遊樂園|樂園/],
-  ['探索學習', /科學館|博物館|探索館|天文|教育館|展示館/],
-  ['農場體驗', /觀光工廠|休閒農場|農場|果園|採果|DIY|手作/],
-  ['藝文美感', /美術館|藝術|文化館|故事館|圖書館|閱讀館/],
-  ['自然放電', /公園|森林|步道|瀑布|濕地|植物園|海灘|沙灘|湖/],
-  ['交通迷', /鐵道|火車|車站|航空|飛機|船舶/],
-]
 
 const accentByCategory = {
   動物萌友: '#f2a65a',
@@ -178,9 +170,6 @@ function qualityScore(item, text) {
   return score
 }
 
-function categoryFor(text) {
-  return categoryRules.find(([, pattern]) => pattern.test(text))?.[0] || '假日散步'
-}
 
 function restaurantCategoryFor(text) {
   if (/百貨|購物中心|商場/.test(text)) return '百貨商場'
@@ -190,12 +179,6 @@ function restaurantCategoryFor(text) {
   return '室內餐廳'
 }
 
-function settingFor(text) {
-  const indoor = /室內|館|中心|工廠|圖書館|書屋|展覽|展場/.test(text)
-  const outdoor = /戶外|公園|森林|步道|瀑布|濕地|植物園|農場|牧場|海灘|沙灘|湖|河濱|遊樂區/.test(text)
-  if (indoor && outdoor) return '室內外'
-  return indoor ? '室內' : '室外'
-}
 
 function ageFor(text, category) {
   if (/嬰幼兒|幼兒|寶寶|尿布|哺乳|推車|共融/.test(text)) return [0, 12]
@@ -205,13 +188,6 @@ function ageFor(text, category) {
   return [3, 12]
 }
 
-function durationFor(item, text) {
-  const minutes = Number(item.VisitDuration)
-  if (Number.isFinite(minutes) && minutes >= 300) return '一日'
-  if (/夜間|夜景|燈會|星空/.test(text)) return '晚上'
-  if (/國家森林遊樂區|遊樂園|動物園|海生館|大型園區/.test(text)) return '一日'
-  return '半日'
-}
 
 function dateOnly(value) {
   const date = new Date(value)
@@ -592,12 +568,12 @@ async function main() {
     const district = cleanText(item.PostalAddress?.Town) || ''
     const street = cleanText(item.PostalAddress?.StreetAddress)
     const address = fullAddress(city, district, street)
-    const category = mall ? '百貨商場' : categoryFor(text)
+    const category = mall ? '百貨商場' : categoryFor(name, text)
     const [ageMin, ageMax] = ageFor(text, category)
     const imageCandidates = imageUrlsFor(item)
     const image = imageCandidates[0]
     const updatedAt = cleanText(item.UpdateTime || attractionRoot.UpdateTime)
-    const setting = mall ? '室內' : settingFor(text)
+    const setting = mall ? '室內' : settingFor(name, text)
 
     const baseFamilyAmenities = familyAmenitiesFor(item, text)
     const amenityEvidence = matchFamilyOpenData({ name, city, district, address, lat, lng }, familyOpenData)
@@ -611,7 +587,7 @@ async function main() {
       ageMin: mall ? 0 : ageMin,
       ageMax: mall ? 12 : ageMax,
       setting,
-      duration: durationFor(item, text),
+      duration: durationFor(item.VisitDuration, name, text),
       category,
       rating: null,
       reviews: 0,
@@ -804,7 +780,7 @@ async function main() {
       district,
       ageMin: /幼兒|寶寶|親子/.test(text) ? 0 : 3,
       ageMax: 12,
-      setting: settingFor(text),
+      setting: settingFor(name, text),
       duration: '半日',
       category: '本週活動',
       rating: null,
@@ -827,7 +803,7 @@ async function main() {
       sourceId: item.EventID,
       qualityScore: 10,
       updatedAt: cleanText(item.UpdateTime || eventRoot.UpdateTime),
-      rainyDay: settingFor(text) !== '室外',
+      rainyDay: settingFor(name, text) !== '室外',
       placeType: '活動',
       eventStart: item.StartDateTime,
       eventEnd: item.EndDateTime,
