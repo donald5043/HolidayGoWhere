@@ -1,5 +1,6 @@
 import https from 'node:https'
 import AdmZip from 'adm-zip'
+import { fetchWithRetry, retryAsync } from './lib/resilient-sync.mjs'
 
 const DATA_GOV_API = 'https://data.gov.tw/api/v2/rest/dataset'
 const DATASET_URL = 'https://data.gov.tw/dataset'
@@ -143,10 +144,9 @@ function requestBuffer(url, { allowOfficialCertificateFallback = false } = {}) {
 }
 
 async function datasetMetadata(id) {
-  const response = await fetch(`${DATA_GOV_API}/${id}`, {
+  const response = await fetchWithRetry(`${DATA_GOV_API}/${id}`, {
     headers: { 'user-agent': 'HolidayGoWhere/1.0 (open-data-sync)' },
-  })
-  if (!response.ok) throw new Error(`資料集詮釋資料下載失敗：${id} ${response.status}`)
+  }, { label: `資料集詮釋資料 ${id}` })
   const payload = await response.json()
   if (!payload.success || !payload.result) throw new Error(`資料集詮釋資料格式錯誤：${id}`)
   return payload.result
@@ -170,7 +170,10 @@ async function loadNursingRooms() {
     const metadata = await datasetMetadata(source.id)
     const resource = metadata.distribution.find((item) => item.resourceFormat === 'ODS')
     if (!resource?.resourceDownloadUrl) throw new Error(`${source.label}沒有可下載的 ODS 資源`)
-    const buffer = await requestBuffer(resource.resourceDownloadUrl, { allowOfficialCertificateFallback: true })
+    const buffer = await retryAsync(
+      () => requestBuffer(resource.resourceDownloadUrl, { allowOfficialCertificateFallback: true }),
+      { label: source.label },
+    )
     const rooms = tableRowsFromOds(buffer)
       .map((row) => ({
         name: rowValue(row, ['場所名稱', '機構名稱', '公共場所名稱']),
@@ -202,10 +205,9 @@ async function loadPublicToilets() {
   const records = []
   for (let offset = 0; ; offset += 1000) {
     baseUrl.searchParams.set('offset', String(offset))
-    const response = await fetch(baseUrl, {
+    const response = await fetchWithRetry(baseUrl, {
       headers: { 'user-agent': 'HolidayGoWhere/1.0 (open-data-sync)' },
-    })
-    if (!response.ok) throw new Error(`${TOILET_DATASET.label}下載失敗：${response.status}`)
+    }, { timeoutMs: 60000, label: `${TOILET_DATASET.label} offset ${offset}` })
     const page = await response.json()
     if (!Array.isArray(page)) throw new Error(`${TOILET_DATASET.label}資料格式錯誤`)
     records.push(...page)

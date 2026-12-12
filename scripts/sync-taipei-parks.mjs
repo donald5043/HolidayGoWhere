@@ -25,6 +25,7 @@
 import fs from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { carryOverPlaces, fetchWithRetry, warnSourceFallback } from './lib/resilient-sync.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const GENERATED_DIR = path.join(ROOT, 'src', 'generated')
@@ -199,10 +200,16 @@ function buildPlace(park, district) {
 
 async function main() {
   console.log('Fetching Taipei parks open data...')
-  const res = await fetch(API_URL, { headers: { 'user-agent': USER_AGENT }, signal: AbortSignal.timeout(60000) })
-  if (!res.ok) throw new Error(`HTTP ${res.status}: ${API_URL}`)
-  const parks = await res.json()
-  console.log(`Fetched ${parks.length} parks total`)
+  let parks = []
+  let sourceError = null
+  try {
+    const res = await fetchWithRetry(API_URL, { headers: { 'user-agent': USER_AGENT } }, { timeoutMs: 60000 })
+    parks = await res.json()
+    console.log(`Fetched ${parks.length} parks total`)
+  } catch (error) {
+    sourceError = error
+    parks = []
+  }
 
   const targets = parks.filter((park) => INCLUDED_PLAYTYPES.has(park.pm_playtype))
   console.log(`Targeting ${targets.length} 共融／特色 parks`)
@@ -224,6 +231,19 @@ async function main() {
     if ([...existingNames].some((existingName) => existingName.length >= 3 && (n.includes(existingName) || existingName.includes(n)))) return true
     if (allExisting.some((p) => p.lat && p.lng && distKm(lat, lng, p.lat, p.lng) < 0.25)) return true
     return false
+  }
+
+  if (sourceError) {
+    const previous = carryOverPlaces('taipei-park-')
+    warnSourceFallback('臺北市公園資料', sourceError, previous.length)
+    const kept = previous.filter((place) => !isDupe(place.name, place.lat, place.lng))
+    if (kept.length) {
+      const filename = regionFiles['北部']
+      const existing = await loadRegionFile(filename)
+      await fs.writeFile(path.join(GENERATED_DIR, filename), `${JSON.stringify([...existing, ...kept], null, 2)}\n`, 'utf-8')
+      console.log(`${filename}: +${kept.length} (kept from last sync)`)
+    }
+    return
   }
 
   const novel = targets.filter((park) => {

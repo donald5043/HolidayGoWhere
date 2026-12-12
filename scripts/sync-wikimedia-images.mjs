@@ -105,6 +105,7 @@ async function requestJson(url) {
       'user-agent': USER_AGENT,
       accept: 'application/json',
     },
+    signal: AbortSignal.timeout(30000),
   })
   if (!response.ok) throw new Error(`${response.status} ${url}`)
   return response.json()
