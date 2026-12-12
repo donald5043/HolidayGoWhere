@@ -1,6 +1,6 @@
 import https from 'node:https'
 import AdmZip from 'adm-zip'
-import { fetchWithRetry, retryAsync } from './lib/resilient-sync.mjs'
+import { describeError, fetchWithRetry, readCommittedPlaces, retryAsync } from './lib/resilient-sync.mjs'
 
 const DATA_GOV_API = 'https://data.gov.tw/api/v2/rest/dataset'
 const DATASET_URL = 'https://data.gov.tw/dataset'
@@ -221,6 +221,9 @@ async function loadPublicToilets() {
   const baseUrl = new URL(resource.resourceDownloadUrl)
   baseUrl.searchParams.set('format', 'JSON')
   baseUrl.searchParams.set('limit', '1000')
+  // The api_key in the published link is shared by everyone and often hits its
+  // 5000-calls-a-day limit. A personal key (GitHub secret MOENV_API_KEY) avoids that.
+  if (process.env.MOENV_API_KEY) baseUrl.searchParams.set('api_key', process.env.MOENV_API_KEY)
   const records = []
   for (let offset = 0; ; offset += 1000) {
     baseUrl.searchParams.set('offset', String(offset))
@@ -305,14 +308,48 @@ function evidence(source, label, amenities, note) {
   }
 }
 
-export async function loadFamilyOpenData() {
+function previousEvidenceKey(place) {
+  return `${normalizeCity(place.city)}:${cleanText(place.name)}`
+}
+
+/**
+ * When a dataset cannot be downloaded, keep the evidence it gave each place in
+ * the last committed data, so the sync can go on without losing those tags.
+ */
+export function previousEvidenceBySource(places, sourceLabels) {
+  const labels = new Set(sourceLabels)
+  const index = new Map()
+  for (const place of places) {
+    const items = (place?.familyAmenities?.evidence || []).filter((item) => labels.has(item.source))
+    if (items.length) index.set(previousEvidenceKey(place), items)
+  }
+  return index
+}
+
+async function loadOrKeepPrevious(label, loader, sourceLabels, previousPlaces) {
+  try {
+    return { ...(await loader()), fallback: null }
+  } catch (error) {
+    const fallback = previousEvidenceBySource(previousPlaces(), sourceLabels)
+    const message = `${label}下載失敗（${describeError(error)}），沿用上次 ${fallback.size} 個景點的設施證據`
+    console.log(process.env.GITHUB_ACTIONS ? `::warning::${message}` : message)
+    return { records: [], updatedAt: '', fallback }
+  }
+}
+
+export async function loadFamilyOpenData({ previousPlaces = readCommittedPlaces } = {}) {
   console.log('下載國民健康署哺集乳室與環境部全國公廁資料')
-  const nursing = await loadNursingRooms()
-  const toilets = await loadPublicToilets()
+  let cachedPrevious
+  const previous = () => (cachedPrevious ??= previousPlaces())
+  const nursing = await loadOrKeepPrevious('哺集乳室資料', loadNursingRooms, NURSING_DATASETS.map((item) => item.label), previous)
+  const toilets = await loadOrKeepPrevious('全國公廁資料', loadPublicToilets, [TOILET_DATASET.label], previous)
   return {
     nursingByCity: byCity(nursing.records),
     toiletsByCity: byCity(toilets.records),
+    previousEvidence: [nursing.fallback, toilets.fallback].filter(Boolean),
     metadata: {
+      nursingKeptFromLastSync: Boolean(nursing.fallback),
+      toiletKeptFromLastSync: Boolean(toilets.fallback),
       nursingCount: nursing.records.length,
       toiletCount: toilets.records.length,
       nursingUpdatedAt: nursing.updatedAt,
@@ -377,6 +414,9 @@ export function matchFamilyOpenData(place, openData) {
         ].filter(Boolean).join('・'),
       ))
     }
+  }
+  for (const fallback of openData.previousEvidence || []) {
+    evidenceItems.push(...(fallback.get(previousEvidenceKey(place)) || []))
   }
   return evidenceItems
 }
