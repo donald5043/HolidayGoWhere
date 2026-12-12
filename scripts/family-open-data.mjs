@@ -143,11 +143,29 @@ function requestBuffer(url, { allowOfficialCertificateFallback = false } = {}) {
   })
 }
 
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms))
+
+/**
+ * Government APIs sometimes answer 200 with a plain-text rate-limit notice
+ * (e.g. 「因受限於資源分配，每…」) instead of JSON. Treat that as a reason to
+ * wait and try again rather than a broken sync.
+ */
+async function fetchOpenDataJson(url, { label, timeoutMs = 60000 } = {}) {
+  return retryAsync(async () => {
+    const response = await fetchWithRetry(url, {
+      headers: { 'user-agent': 'HolidayGoWhere/1.0 (open-data-sync)' },
+    }, { timeoutMs, label })
+    const text = await response.text()
+    try {
+      return JSON.parse(text.replace(/^\uFEFF/, ''))
+    } catch {
+      throw new Error(`${label} 回傳的不是 JSON：${text.slice(0, 120).replace(/\s+/g, ' ')}`)
+    }
+  }, { attempts: 5, delaysMs: [15000, 30000, 60000, 120000], label })
+}
+
 async function datasetMetadata(id) {
-  const response = await fetchWithRetry(`${DATA_GOV_API}/${id}`, {
-    headers: { 'user-agent': 'HolidayGoWhere/1.0 (open-data-sync)' },
-  }, { label: `資料集詮釋資料 ${id}` })
-  const payload = await response.json()
+  const payload = await fetchOpenDataJson(`${DATA_GOV_API}/${id}`, { label: `資料集詮釋資料 ${id}` })
   if (!payload.success || !payload.result) throw new Error(`資料集詮釋資料格式錯誤：${id}`)
   return payload.result
 }
@@ -166,7 +184,8 @@ function nursingAddress(row) {
 }
 
 async function loadNursingRooms() {
-  const datasets = await Promise.all(NURSING_DATASETS.map(async (source) => {
+  const datasets = []
+  for (const source of NURSING_DATASETS) {
     const metadata = await datasetMetadata(source.id)
     const resource = metadata.distribution.find((item) => item.resourceFormat === 'ODS')
     if (!resource?.resourceDownloadUrl) throw new Error(`${source.label}沒有可下載的 ODS 資源`)
@@ -187,8 +206,8 @@ async function loadNursingRooms() {
       }))
       .filter((room) => room.name && room.city && room.address)
       .filter((room) => !/僅供員工|員工使用|內部使用|不對外開放/.test(`${room.hours} ${room.note}`))
-    return { metadata, rooms }
-  }))
+    datasets.push({ metadata, rooms })
+  }
   return {
     records: datasets.flatMap((item) => item.rooms),
     updatedAt: datasets.map((item) => item.metadata.modifiedDate).sort().at(-1) || '',
@@ -205,10 +224,8 @@ async function loadPublicToilets() {
   const records = []
   for (let offset = 0; ; offset += 1000) {
     baseUrl.searchParams.set('offset', String(offset))
-    const response = await fetchWithRetry(baseUrl, {
-      headers: { 'user-agent': 'HolidayGoWhere/1.0 (open-data-sync)' },
-    }, { timeoutMs: 60000, label: `${TOILET_DATASET.label} offset ${offset}` })
-    const page = await response.json()
+    if (offset > 0) await sleep(1500)
+    const page = await fetchOpenDataJson(baseUrl, { label: `${TOILET_DATASET.label} offset ${offset}` })
     if (!Array.isArray(page)) throw new Error(`${TOILET_DATASET.label}資料格式錯誤`)
     records.push(...page)
     if (page.length < 1000) break
@@ -290,7 +307,8 @@ function evidence(source, label, amenities, note) {
 
 export async function loadFamilyOpenData() {
   console.log('下載國民健康署哺集乳室與環境部全國公廁資料')
-  const [nursing, toilets] = await Promise.all([loadNursingRooms(), loadPublicToilets()])
+  const nursing = await loadNursingRooms()
+  const toilets = await loadPublicToilets()
   return {
     nursingByCity: byCity(nursing.records),
     toiletsByCity: byCity(toilets.records),
