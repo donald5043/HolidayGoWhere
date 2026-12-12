@@ -5702,5 +5702,840 @@
     "pageTitle": "",
     "wikidataId": "",
     "checkedAt": "2026-07-10T23:14:07.766Z"
+  },
+  "Attraction_A15011000H_000158:潮境公園": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:39:44.338Z"
+  },
+  "Attraction_A15011000H_000155:和平島地質公園": {
+    "urls": [
+      "https://upload.wikimedia.org/wikipedia/commons/7/73/2022_Hoping_Island_Keelung_TAIWAN_ii.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/2022_Hoping_Island_Keelung_TAIWAN_ii.jpg/1920px-2022_Hoping_Island_Keelung_TAIWAN_ii.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/2020%20%C3%8Ele%20HePing%20et%20le%20phare%20de%20QiuZiShan.jpg?width=1400"
+    ],
+    "pageTitle": "和平島",
+    "wikidataId": "Q10921460",
+    "checkedAt": "2026-12-12T14:39:44.936Z"
+  },
+  "Attraction_A15011300H_000064:遠望坑親水公園": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:39:45.309Z"
+  },
+  "Attraction_A15011000H_000040:野柳地質公園": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:39:45.802Z"
+  },
+  "Attraction_A15011000H_000157:國立海洋科技博物館": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:39:46.301Z"
+  },
+  "Attraction_A15011000H_000151:情人湖公園": {
+    "urls": [
+      "https://upload.wikimedia.org/wikipedia/commons/6/6c/Lovers_Lake_%E6%83%85%E4%BA%BA%E6%B9%96_-_panoramio_%281%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Lovers_Lake_%E6%83%85%E4%BA%BA%E6%B9%96_-_panoramio_%281%29.jpg/1920px-Lovers_Lake_%E6%83%85%E4%BA%BA%E6%B9%96_-_panoramio_%281%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Lovers%20Lake%20%E6%83%85%E4%BA%BA%E6%B9%96%20-%20panoramio%20(1).jpg?width=1400"
+    ],
+    "pageTitle": "情人湖",
+    "wikidataId": "Q11073258",
+    "checkedAt": "2026-12-12T14:39:46.692Z"
+  },
+  "Attraction_376490000A_000357:膨鼠森林公園": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:39:47.122Z"
+  },
+  "Attraction_376570000A_000175:暖暖運動公園": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:39:47.504Z"
+  },
+  "Attraction_376570000A_000098:基隆美術館": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:39:47.900Z"
+  },
+  "Attraction_376570000A_000157:百福公園": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:39:48.314Z"
+  },
+  "Attraction_A25000000E_000020:水里蛇窯陶藝文化園區": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:39:48.721Z"
+  },
+  "Attraction_A15011000H_000043:觀音山遊客中心": {
+    "urls": [
+      "https://upload.wikimedia.org/wikipedia/commons/1/1c/New_Taipei_Skyline_%2852000051713%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/New_Taipei_Skyline_%2852000051713%29.jpg/1920px-New_Taipei_Skyline_%2852000051713%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%96%B0%E5%8C%97%E5%B8%82%20%E8%A7%80%E9%9F%B3%E5%B1%B1%20-%20panoramio.jpg?width=1400"
+    ],
+    "pageTitle": "觀音山 (新北市)",
+    "wikidataId": "Q14657877",
+    "checkedAt": "2026-12-12T14:39:49.171Z"
+  },
+  "Attraction_376490000A_000184:劍湖山世界主題樂園": {
+    "urls": [
+      "https://upload.wikimedia.org/wikipedia/commons/9/9d/Diving_Machine_G5_2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Diving_Machine_G5_2.jpg/1920px-Diving_Machine_G5_2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Janfusun%20Fancyworld%20ferris%20wheel.jpg?width=1400"
+    ],
+    "pageTitle": "劍湖山世界",
+    "wikidataId": "Q3161941",
+    "checkedAt": "2026-12-12T14:39:49.747Z"
+  },
+  "Attraction_376490000A_000170:千巧谷牛樂園牧場": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:39:50.042Z"
+  },
+  "Attraction_376490000A_000030:台灣鯛生態創意園區": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:39:50.287Z"
+  },
+  "Attraction_376490000A_000031:良作工場農業文創館": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:39:50.631Z"
+  },
+  "Attraction_376490000A_000015:蜜蜂故事館": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:39:50.966Z"
+  },
+  "Attraction_A15010700H_000075:武陵農場": {
+    "urls": [
+      "https://upload.wikimedia.org/wikipedia/commons/d/db/%E6%AB%BB%E8%8A%B1%E5%9C%A8%E8%87%BA%E7%81%A3%E8%87%BA%E4%B8%AD%E5%B8%82%E6%AD%A6%E9%99%B5%E8%BE%B2%E5%A0%B4_Cherry_blossom_-_Sakura_in_Wuling_Farm%2C_Taichung_City%2C_TAIWAN.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+      "https://upload.wikimedia.org/wikipedia/commons/d/db/%E6%AB%BB%E8%8A%B1%E5%9C%A8%E8%87%BA%E7%81%A3%E8%87%BA%E4%B8%AD%E5%B8%82%E6%AD%A6%E9%99%B5%E8%BE%B2%E5%A0%B4_Cherry_blossom_-_Sakura_in_Wuling_Farm%2C_Taichung_City%2C_TAIWAN.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%AB%BB%E8%8A%B1%E5%9C%A8%E8%87%BA%E7%81%A3%E8%87%BA%E4%B8%AD%E5%B8%82%E6%AD%A6%E9%99%B5%E8%BE%B2%E5%A0%B4%20Cherry%20blossom%20-%20Sakura%20in%20Wuling%20Farm%2C%20Taichung%20City%2C%20TAIWAN.jpg?width=1400"
+    ],
+    "pageTitle": "武陵農場",
+    "wikidataId": "Q11125025",
+    "checkedAt": "2026-12-12T14:39:51.368Z"
+  },
+  "Attraction_376600000A_000070:KANO遊客中心": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:39:51.694Z"
+  },
+  "Attraction_376600000A_000063:嘉義火車站": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:39:52.039Z"
+  },
+  "Attraction_A15010100H_000006:磯崎海濱遊憩區": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:39:52.440Z"
+  },
+  "Attraction_A15010200H_000092:菜園休閒漁業區": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:39:52.861Z"
+  },
+  "Attraction_A15010200H_000115:小門地質探索館": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:39:53.351Z"
+  },
+  "Attraction_A15010200H_000120:西嶼西臺": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:39:53.721Z"
+  },
+  "Attraction_A15010200H_000070:吉貝石滬文化館": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:39:54.153Z"
+  },
+  "Attraction_A15010200H_000093:鎖港南北石塔": {
+    "urls": [
+      "https://upload.wikimedia.org/wikipedia/commons/a/ab/%E9%8E%96%E6%B8%AF-%E5%8C%97%E5%AD%90%E7%9F%B3%E5%A1%94.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/%E9%8E%96%E6%B8%AF-%E5%8C%97%E5%AD%90%E7%9F%B3%E5%A1%94.JPG/1920px-%E9%8E%96%E6%B8%AF-%E5%8C%97%E5%AD%90%E7%9F%B3%E5%A1%94.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/%E9%8E%96%E6%B8%AF%E5%AD%90%E5%8D%88%E5%A1%94%EF%BC%88%E5%8C%97%E5%A1%94%EF%BC%89%20(1).jpg?width=1400"
+    ],
+    "pageTitle": "鎖港南北石塔",
+    "wikidataId": "Q110109519",
+    "checkedAt": "2026-12-12T14:39:54.633Z"
+  },
+  "Attraction_A15010200H_000102:隘門沙灘": {
+    "urls": [],
+    "pageTitle": "隘門沙灘",
+    "wikidataId": "Q17035241",
+    "checkedAt": "2026-12-12T14:39:55.131Z"
+  },
+  "Attraction_A15010200H_000091:澎湖遊客中心": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:39:55.518Z"
+  },
+  "Attraction_376470000A_000564:【二林｜和平公園】登上星球探險樂園，開啟一場充滿想像力的太空冒險": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:39:55.879Z"
+  },
+  "Attraction_A15010200H_000038:澎湖水族館": {
+    "urls": [
+      "https://upload.wikimedia.org/wikipedia/commons/c/cc/%E6%BE%8E%E6%B9%96%E6%B0%B4%E6%97%8F%E9%A4%A8.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+      "https://upload.wikimedia.org/wikipedia/commons/c/cc/%E6%BE%8E%E6%B9%96%E6%B0%B4%E6%97%8F%E9%A4%A8.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%BE%8E%E6%B9%96%E6%B0%B4%E6%97%8F%E9%A4%A8.jpg?width=1400"
+    ],
+    "pageTitle": "澎湖水族館",
+    "wikidataId": "Q22031680",
+    "checkedAt": "2026-12-12T14:39:56.318Z"
+  },
+  "Attraction_376570000A_000084:潮境智能海洋館": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:39:56.721Z"
+  },
+  "Attraction_376570000A_000113:陽明海洋文化藝術館": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:39:57.204Z"
+  },
+  "Attraction_376570000A_000012:基隆塔": {
+    "urls": [
+      "https://upload.wikimedia.org/wikipedia/commons/5/5c/Keelung_Tower_and_Ts%C3%BA-ph%C3%B3o-tu%C3%A2nn_20231023.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+      "https://upload.wikimedia.org/wikipedia/commons/5/5c/Keelung_Tower_and_Ts%C3%BA-ph%C3%B3o-tu%C3%A2nn_20231023.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Keelung%20Tower%20and%20Ts%C3%BA-ph%C3%B3o-tu%C3%A2nn%2020231023.jpg?width=1400"
+    ],
+    "pageTitle": "基隆塔",
+    "wikidataId": "Q124514502",
+    "checkedAt": "2026-12-12T14:39:57.591Z"
+  },
+  "Attraction_A13020000G_000208:南投：樹德半山夢工廠": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:39:58.032Z"
+  },
+  "Attraction_A13020000G_000185:宜蘭：奇麗灣珍奶文化館": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:39:58.343Z"
+  },
+  "Attraction_376570000A_000156:盛德農場": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:39:58.757Z"
+  },
+  "Attraction_376470000A_000563:八卦山天空遊戲場": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:39:59.135Z"
+  },
+  "Attraction_376570000A_000170:黃蠟石文化館": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:39:59.482Z"
+  },
+  "Attraction_382000000A_403424:野柳海洋世界": {
+    "urls": [
+      "https://upload.wikimedia.org/wikipedia/commons/3/37/%E9%87%8E%E6%9F%B3%E6%B5%B7%E6%B4%8B%E4%B8%96%E7%95%8C%E8%A1%A8%E6%BC%94%E9%A4%A8%E5%A4%96%E8%A7%80.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/%E9%87%8E%E6%9F%B3%E6%B5%B7%E6%B4%8B%E4%B8%96%E7%95%8C%E8%A1%A8%E6%BC%94%E9%A4%A8%E5%A4%96%E8%A7%80.jpg/1920px-%E9%87%8E%E6%9F%B3%E6%B5%B7%E6%B4%8B%E4%B8%96%E7%95%8C%E8%A1%A8%E6%BC%94%E9%A4%A8%E5%A4%96%E8%A7%80.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/%E9%87%8E%E6%9F%B3%E6%B5%B7%E6%B4%8B%E4%B8%96%E7%95%8C%E8%A1%A8%E6%BC%94%E9%A4%A8%E5%A4%96%E8%A7%80.jpg?width=1400"
+    ],
+    "pageTitle": "野柳海洋世界",
+    "wikidataId": "Q16929389",
+    "checkedAt": "2026-12-12T14:40:00.041Z"
+  },
+  "Attraction_379000000A_000237:臺北松山機場觀景台": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:00.259Z"
+  },
+  "Attraction_379000000A_000246:擎天崗": {
+    "urls": [
+      "https://upload.wikimedia.org/wikipedia/commons/b/b5/%E6%93%8E%E5%A4%A9%E5%B4%97%E5%A4%A7%E8%8D%89%E5%8E%9F.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/%E6%93%8E%E5%A4%A9%E5%B4%97%E5%A4%A7%E8%8D%89%E5%8E%9F.jpg/1920px-%E6%93%8E%E5%A4%A9%E5%B4%97%E5%A4%A7%E8%8D%89%E5%8E%9F.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%93%8E%E5%A4%A9%E5%B4%97%E5%A4%A7%E8%8D%89%E5%8E%9F.jpg?width=1400"
+    ],
+    "pageTitle": "擎天崗",
+    "wikidataId": "Q11078643",
+    "checkedAt": "2026-12-12T14:40:00.707Z"
+  },
+  "Attraction_A25000000E_000065:Pising彼心書店": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:01.015Z"
+  },
+  "Attraction_A15010700H_000008:北埔老街": {
+    "urls": [],
+    "pageTitle": "北埔老街",
+    "wikidataId": "Q10902682",
+    "checkedAt": "2026-12-12T14:40:01.572Z"
+  },
+  "Attraction_376490000A_000027:雅聞峇里海岸觀光工廠": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:01.860Z"
+  },
+  "Attraction_376490000A_000017:興隆毛巾觀光工廠": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:02.342Z"
+  },
+  "Attraction_376600000A_000064:嘉義市立美術館": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:02.571Z"
+  },
+  "Attraction_A15010600H_000170:薄山脊步道": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:02.897Z"
+  },
+  "Attraction_376600000A_000045:北香湖公園": {
+    "urls": [
+      "https://upload.wikimedia.org/wikipedia/commons/5/55/Chiayi_City_Forestry_Culture_Public_Park_%28Taiwan%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Chiayi_City_Forestry_Culture_Public_Park_%28Taiwan%29.jpg/1920px-Chiayi_City_Forestry_Culture_Public_Park_%28Taiwan%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Chiayi%20City%20Forestry%20Culture%20Public%20Park%20(Taiwan).jpg?width=1400"
+    ],
+    "pageTitle": "北香湖公園",
+    "wikidataId": "Q21041591",
+    "checkedAt": "2026-12-12T14:40:03.536Z"
+  },
+  "Attraction_A15011300H_000055:龍洞灣海洋公園": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:04.085Z"
+  },
+  "Attraction_A15011300H_000061:鹽寮海濱公園": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:04.277Z"
+  },
+  "Attraction_A15011000H_000227:芝蘭公園海上觀景平台": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:04.719Z"
+  },
+  "Attraction_A15011000H_000032:水尾景觀公園": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:05.303Z"
+  },
+  "Attraction_395000000A_000667:臺南市歷史館（原臺南市立博物館）": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:05.700Z"
+  },
+  "Attraction_376550000A_000022:花蓮縣石雕博物館": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:05.932Z"
+  },
+  "Attraction_376570000A_000080:沙灣歷史文化園區": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:06.158Z"
+  },
+  "Attraction_376490000A_000325:斗六車站": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:06.380Z"
+  },
+  "Attraction_376490000A_000147:北港文化中心": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:06.858Z"
+  },
+  "Attraction_A15010200H_000114:小門嶼": {
+    "urls": [
+      "https://upload.wikimedia.org/wikipedia/commons/e/e5/Si%C3%B3-mn%CC%82g-s%C5%AB_Keng-h%C3%AE-t%C5%8Dng_T%C4%93-chit_Kong-hn%CC%82g_20210421.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Si%C3%B3-mn%CC%82g-s%C5%AB_Keng-h%C3%AE-t%C5%8Dng_T%C4%93-chit_Kong-hn%CC%82g_20210421.jpg/1920px-Si%C3%B3-mn%CC%82g-s%C5%AB_Keng-h%C3%AE-t%C5%8Dng_T%C4%93-chit_Kong-hn%CC%82g_20210421.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    ],
+    "pageTitle": "小門嶼",
+    "wikidataId": "Q10263282",
+    "checkedAt": "2026-12-12T14:40:07.349Z"
+  },
+  "Attraction_A15010200H_000108:岐頭遊客中心": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:07.552Z"
+  },
+  "Attraction_376440000A_000210:新竹縣立體育館": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:08.003Z"
+  },
+  "Attraction_A15010600H_000160:妮娜巧克力夢想城堡觀光工廠": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:08.229Z"
+  },
+  "Attraction_376490000A_000345:土庫多功能文化展演館": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:08.608Z"
+  },
+  "Attraction_376490000A_000106:他里霧文化園區": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:09.147Z"
+  },
+  "Attraction_376490000A_000016:丸莊醬油觀光工廠": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:09.385Z"
+  },
+  "Attraction_376490000A_000053:湖口溼地": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:09.654Z"
+  },
+  "Attraction_376490000A_000194:瑞春醬油觀光工廠": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:10.007Z"
+  },
+  "Attraction_387000000A_002026:文心森林公園": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:10.494Z"
+  },
+  "Attraction_376490000A_000133:古坑綠隧驛站": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:10.799Z"
+  },
+  "Attraction_376600000A_000050:愛木村休閒觀光工廠": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:11.201Z"
+  },
+  "Attraction_376600000A_000065:臺灣花磚博物館": {
+    "urls": [
+      "https://upload.wikimedia.org/wikipedia/commons/8/84/Museum_of_Old_Taiwan_Tiles-01.2024-10-14.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Museum_of_Old_Taiwan_Tiles-01.2024-10-14.jpg/1920px-Museum_of_Old_Taiwan_Tiles-01.2024-10-14.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Museum%20of%20Old%20Taiwan%20Tiles-02.2024-10-14.jpg?width=1400"
+    ],
+    "pageTitle": "臺灣花磚博物館",
+    "wikidataId": "Q55887093",
+    "checkedAt": "2026-12-12T14:40:11.741Z"
+  },
+  "Attraction_A15010300H_000046:關山親水公園": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:12.139Z"
+  },
+  "Attraction_A15010200H_000034:山水濕地公園": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:12.654Z"
+  },
+  "Attraction_A15010200H_000098:東衛石雕公園": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:13.033Z"
+  },
+  "Attraction_A15010200H_000057:虎井西山公園": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:13.236Z"
+  },
+  "Attraction_376570000A_000148:一太e衛浴觀光工廠": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:13.669Z"
+  },
+  "Attraction_A15010400H_000704:王船文化館": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:13.919Z"
+  },
+  "Attraction_A15011300H_020559:峭壁小屋": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:14.190Z"
+  },
+  "Attraction_A15010200H_000090:澎湖生活博物館": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:14.571Z"
+  },
+  "Attraction_376570000A_000174:暖暖親水公園": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:14.800Z"
+  },
+  "Attraction_A15011300H_020615:極東公園": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:15.308Z"
+  },
+  "Attraction_A15011300H_000018:南子吝步道": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:15.502Z"
+  },
+  "Attraction_A15010600H_000064:猫囒山步道": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:15.732Z"
+  },
+  "Attraction_376490000A_000281:斗六後庄埤親水公園(天空之島光環境)": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:16.290Z"
+  },
+  "Attraction_376490000A_000163:斗六籽公園": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:16.542Z"
+  },
+  "Attraction_376490000A_000023:荷苞山桐花公園": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:16.874Z"
+  },
+  "Attraction_A15010600H_000166:伊達邵商圈": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:17.087Z"
+  },
+  "Attraction_376490000A_000169:西螺大橋親水公園 螺石公園": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:17.572Z"
+  },
+  "Attraction_376490000A_000089:華山步道群": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:18.092Z"
+  },
+  "Attraction_A15010700H_000005:向天湖": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:18.289Z"
+  },
+  "Attraction_376490000A_000195:奶奶的熊毛巾故事館": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:18.490Z"
+  },
+  "Attraction_376490000A_000021:合同廳舍": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:18.809Z"
+  },
+  "Attraction_376490000A_000012:六輕阿媽公園": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:19.108Z"
+  },
+  "Attraction_376490000A_000171:三條崙海水浴場親水公園": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:19.599Z"
+  },
+  "Attraction_376600000A_000062:蘭潭後山步道": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:19.806Z"
+  },
+  "Attraction_376600000A_000044:沉睡森林主題公園": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:20.079Z"
+  },
+  "Attraction_A15011300H_010078:東港榕樹公園": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:20.487Z"
+  },
+  "Attraction_A15011300H_010066:北關海潮公園": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:20.695Z"
+  },
+  "Attraction_A15011300H_010061:桃源谷步道": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:21.240Z"
+  },
+  "Attraction_A15010200H_000101:澎湖機場旅遊服務中心": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:21.694Z"
+  },
+  "Attraction_376570000A_000294:天外天復育公園": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:22.122Z"
+  },
+  "Attraction_376440000A_000027:新竹縣托育資源中心": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:22.540Z"
+  },
+  "Attraction_376570000A_000167:七堵鐵道公園": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:22.878Z"
+  },
+  "Attraction_A15011000H_000031:燭臺雙嶼": {
+    "urls": [
+      "https://upload.wikimedia.org/wikipedia/commons/8/86/%E7%87%AD%E8%87%BA%E9%9B%99%E5%B6%BC%E8%BF%91%E6%99%AF.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/%E7%87%AD%E8%87%BA%E9%9B%99%E5%B6%BC%E8%BF%91%E6%99%AF.JPG/1920px-%E7%87%AD%E8%87%BA%E9%9B%99%E5%B6%BC%E8%BF%91%E6%99%AF.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/%E7%87%AD%E8%87%BA%E9%9B%99%E5%B6%BC%E8%BF%91%E6%99%AF.JPG?width=1400"
+    ],
+    "pageTitle": "燭臺雙嶼",
+    "wikidataId": "Q16929109",
+    "checkedAt": "2026-12-12T14:40:23.392Z"
+  },
+  "Attraction_A15011300H_000068:馬崗哨所": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:23.839Z"
+  },
+  "Attraction_A15011000H_000023:石門洞": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:24.217Z"
+  },
+  "Attraction_A15011000H_000045:硬漢嶺": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:24.953Z"
+  },
+  "Attraction_A15011300H_000035:福隆海水浴場": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:25.183Z"
+  },
+  "Attraction_A15011300H_020443:鼻頭角聽濤營區": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:25.462Z"
+  },
+  "Attraction_A15011000H_000001:櫻木花道": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:25.814Z"
+  },
+  "Attraction_A15010700H_000846:立法院民主議政園區": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:26.204Z"
+  },
+  "Attraction_A15010700H_000090:清水岩生態展示中心": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:26.699Z"
+  },
+  "Attraction_A15011200H_000127:南瀛天文教育園區": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:27.173Z"
+  },
+  "Attraction_A15011300H_020612:永鎮濱海驛站": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:27.617Z"
+  },
+  "Attraction_376550000A_003151:地耕味-玩味蕃樂園": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:28.034Z"
+  },
+  "Attraction_376550000A_009396:太魯閣臺地": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:28.455Z"
+  },
+  "Attraction_376550000A_000382:南安遊客中心": {
+    "urls": [
+      "https://upload.wikimedia.org/wikipedia/commons/1/1d/Na%27an_Visitor_Center_%2823%29Entrance.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Na%27an_Visitor_Center_%2823%29Entrance.jpg/1920px-Na%27an_Visitor_Center_%2823%29Entrance.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Na'an%20Visitor%20Center%20(23)Entrance.jpg?width=1400"
+    ],
+    "pageTitle": "南安遊客中心",
+    "wikidataId": "Q66658112",
+    "checkedAt": "2026-12-12T14:40:28.954Z"
+  },
+  "Attraction_A15010200H_000109:北海遊客中心": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:29.430Z"
+  },
+  "Attraction_376570000A_000161:泰安瀑布": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:29.761Z"
+  },
+  "Attraction_376570000A_000087:基隆市原住民文化會館": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:30.189Z"
+  },
+  "Attraction_345040000G_120041:紅樹林生態教育館": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:30.613Z"
+  },
+  "Attraction_376570000A_000158:白米甕砲台(荷蘭城)": {
+    "urls": [
+      "https://upload.wikimedia.org/wikipedia/commons/c/c4/MG_1014-%E7%99%BD%E7%B1%B3%E7%94%95.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/MG_1014-%E7%99%BD%E7%B1%B3%E7%94%95.jpg/1920px-MG_1014-%E7%99%BD%E7%B1%B3%E7%94%95.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Baimiwong%20fort%20(%E7%99%BD%E7%B1%B3%E7%94%95%E7%A0%B2%E5%8F%B0)%20(11313783914).jpg?width=1400"
+    ],
+    "pageTitle": "白米甕砲台",
+    "wikidataId": "Q15923657",
+    "checkedAt": "2026-12-12T14:40:31.129Z"
+  },
+  "Attraction_376530000A_000003:屏菸1936文化基地": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:31.608Z"
+  },
+  "Attraction_379000000A_002165:樂活公園": {
+    "urls": [
+      "https://upload.wikimedia.org/wikipedia/commons/a/ae/Cherry_blossoms_in_Lohas_Park_02_20260213.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Cherry_blossoms_in_Lohas_Park_02_20260213.jpg/1920px-Cherry_blossoms_in_Lohas_Park_02_20260213.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cherry%20blossoms%20in%20Lohas%20Park%2002%2020260213.jpg?width=1400"
+    ],
+    "pageTitle": "樂活公園",
+    "wikidataId": "Q138464386",
+    "checkedAt": "2026-12-12T14:40:32.096Z"
+  },
+  "Attraction_376440000A_000455:湖口公五特色公園": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:32.565Z"
+  },
+  "Attraction_376430000A_001651:大溪落羽松公園": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:32.963Z"
+  },
+  "Attraction_382000000A_403630:鶯歌美食廣場": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:33.386Z"
+  },
+  "Attraction_376440000A_000373:竹東寵物運動公園": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:33.804Z"
+  },
+  "Attraction_A25000000E_000017:星濱山共創工作室-永晝海濱美術館": {
+    "urls": [],
+    "pageTitle": "",
+    "wikidataId": "",
+    "checkedAt": "2026-12-12T14:40:34.116Z"
   }
 }
