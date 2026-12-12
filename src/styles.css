@@ -3838,6 +3838,16 @@ p.wizard-reason {
   gap: var(--space-5);
 }
 
+.map-loading {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--color-text-secondary);
+  font-size: 14px;
+  font-weight: 700;
+}
+
 .map-panel {
   grid-area: map;
   position: relative;
