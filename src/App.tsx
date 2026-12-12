@@ -1,4 +1,4 @@
-import { Fragment, startTransition, useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react'
+import { Fragment, Suspense, lazy, startTransition, useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import {
   Accessibility,
   Ambulance,
@@ -59,7 +59,7 @@ import {
   type Place,
   type WeatherSummary,
 } from './data'
-import { MapView, type MapViewport } from './MapView'
+import type { MapViewport } from './MapView'
 import { WeekendDiscovery } from './components/WeekendDiscovery'
 import { supabase } from './lib/supabase'
 import { getDeviceId } from './lib/deviceId'
@@ -268,6 +268,10 @@ function computePersonality(interactedIds: string[], places: Place[]): Personali
 
 // ─────────────────────────────────────────────────────────────────────────────
 
+// 地圖（Leaflet）只在探索頁用到，拆成獨立 chunk，首頁不用先下載
+const loadMapView = () => import('./MapView')
+const MapView = lazy(() => loadMapView().then((module) => ({ default: module.MapView })))
+
 const MAX_VISIBLE_PLACES = 120
 const MAX_DESKTOP_MAP_PLACES = 90
 const MAX_COMPACT_MAP_PLACES = 44
@@ -391,6 +395,18 @@ function App() {
     () => new URLSearchParams(window.location.search).get('classic') === '1',
     [],
   )
+
+  // 首頁資料就緒後，趁空檔預先下載地圖程式，切到探索頁時不用再等
+  useEffect(() => {
+    if (placesStatus !== 'ready') return
+    const prefetch = () => { void loadMapView() }
+    if ('requestIdleCallback' in window) {
+      const idleId = window.requestIdleCallback(prefetch, { timeout: 4000 })
+      return () => window.cancelIdleCallback(idleId)
+    }
+    const timeoutId = globalThis.setTimeout(prefetch, 2500)
+    return () => globalThis.clearTimeout(timeoutId)
+  }, [placesStatus])
 
   useEffect(() => {
     const media = window.matchMedia('(max-width: 899px), (max-height: 520px)')
@@ -921,6 +937,7 @@ function App() {
         ? 'error'
         : placesStatus
   const currentModeLabel = rescueOnly ? '救援據點' : restaurantOnly ? '親子餐廳' : '景點'
+  const searchPlaceholder = rescueOnly ? '搜尋藥局、醫院、母嬰店或城市' : restaurantOnly ? '搜尋餐廳、咖啡廳或城市' : '搜尋景點、城市或活動'
   const currentListTitle = rescueOnly ? '附近親子救援' : activeTab === 'favorites' ? '收藏的景點' : '週末靈感地圖'
   const currentKicker = rescueOnly ? '親子救援' : activeTab === 'favorites' ? '我的收藏' : '為你精選'
   const rescueCandidatePreview = useMemo(
@@ -952,11 +969,14 @@ function App() {
   }, [age.length, healthAdvisories, healthInsertIndex])
   const mapInteractive = mapExpanded || !isMobilePortraitMap || mobileMapInteractive
 
+  // 切換地區（例如定位後自動載入）時先沿用精選資料排推薦，首頁不會因為地區檔還在下載而變動或空掉
+  const featuredCache = placeCache['全部']
   const recommended = useMemo(() => {
-    if (placesStatus !== 'ready' || !places.length) return []
+    const recommendationSource = placesStatus === 'ready' && places.length ? places : featuredCache ?? []
+    if (!recommendationSource.length) return []
     const today = new Date()
     const seed = today.getFullYear() * 10000 + (today.getMonth() + 1) * 100 + today.getDate()
-    const ranked = [...places]
+    const ranked = [...recommendationSource]
       .filter((place) => place.image)
       .sort((first, second) => {
         const score = (place: Place) => getQualityScore(place) - (place.placeType === '活動' ? 18 : 0)
@@ -965,7 +985,7 @@ function App() {
       .slice(0, 24)
     const offset = seed % Math.max(ranked.length, 1)
     return [...ranked.slice(offset), ...ranked.slice(0, offset)].slice(0, 10)
-  }, [places, placesStatus])
+  }, [featuredCache, places, placesStatus])
   const todayInspirationPlaces = useMemo(() => {
     if (!places.length) return []
     const featuredIds = new Set(recommended.map((place) => place.id))
@@ -1324,6 +1344,7 @@ function App() {
                       }
                     }}
                     placeholder="搜尋景點、城市或想玩的活動"
+                    aria-label="搜尋景點、城市或想玩的活動"
                   />
                   {query && <button onClick={() => setQuery('')} aria-label="清除搜尋"><X size={16} /></button>}
                 </label>
@@ -1635,7 +1656,8 @@ function App() {
                     event.currentTarget.blur()
                   }
                 }}
-                placeholder={rescueOnly ? '搜尋藥局、醫院、母嬰店或城市' : restaurantOnly ? '搜尋餐廳、咖啡廳或城市' : '搜尋景點、城市或活動'}
+                placeholder={searchPlaceholder}
+                aria-label={searchPlaceholder}
               />
               {query && <button onClick={() => setQuery('')} aria-label="清除搜尋"><X size={16} /></button>}
             </label>
@@ -1825,17 +1847,19 @@ function App() {
 
           <div className="explore-grid">
             <div className={`map-panel${mapExpanded ? ' is-expanded' : ''}`}>
-              <MapView
-                places={mapPlaces}
-                selected={mapSelected}
-                onSelect={setMapSelected}
-                onClearSelection={() => setMapSelected((current) => current ? null : current)}
-                onOpenPlace={openPlace}
-                userLocation={userLocation}
-                focusKey={mapFocusKey}
-                onViewportChange={handleMapViewportChange}
-                interactive={mapInteractive}
-              />
+              <Suspense fallback={<div className="map-loading" role="status">地圖載入中…</div>}>
+                <MapView
+                  places={mapPlaces}
+                  selected={mapSelected}
+                  onSelect={setMapSelected}
+                  onClearSelection={() => setMapSelected((current) => current ? null : current)}
+                  onOpenPlace={openPlace}
+                  userLocation={userLocation}
+                  focusKey={mapFocusKey}
+                  onViewportChange={handleMapViewportChange}
+                  interactive={mapInteractive}
+                />
+              </Suspense>
               <button
                 className="map-expand-button"
                 onClick={() => {

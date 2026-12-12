@@ -11,8 +11,10 @@ export default defineConfig({
   build: {
     rollupOptions: {
       output: {
-        manualChunks: {
-          'map-vendor': ['leaflet', 'react-leaflet'],
+        // 只把 Leaflet 本身放進 map-vendor；React 另外拆開，否則會被一起拉進 map-vendor，首頁就得先下載整包地圖程式
+        manualChunks(id) {
+          if (/[\\/]node_modules[\\/](leaflet|react-leaflet|@react-leaflet)[\\/]/.test(id)) return 'map-vendor'
+          if (/[\\/]node_modules[\\/](react|react-dom|scheduler)[\\/]/.test(id)) return 'react-vendor'
         },
       },
     },
@@ -52,6 +54,8 @@ export default defineConfig({
     manifest: {
       name: '假日去哪兒｜親子旅遊地圖',
       short_name: '假日去哪兒',
+      lang: 'zh-Hant',
+      dir: 'ltr',
       description: '幫家長快速找到適合孩子的假日景點',
       theme_color: '#fff8ec',
       background_color: '#fff8ec',

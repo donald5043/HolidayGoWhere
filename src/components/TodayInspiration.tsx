@@ -17,6 +17,7 @@ import {
 } from 'lucide-react'
 import type { HealthAdvisory, Place, WeatherSummary } from '../data'
 import { Mascot } from './Mascot'
+import { reasonFor } from '../lib/recommendationReason'
 import { PlaceImage } from './PlaceCard'
 import { QMomHealthAdvisory, type CdcStatus } from './QMomHealthAdvisory'
 
@@ -83,19 +84,6 @@ function parentEaseScore(place: Place) {
   if (place.placeType === '餐飲') score += 14
   if (place.priceLabel?.includes('免費')) score += 6
   return Math.min(score, 96)
-}
-
-function reasonFor(place: Place, weather: WeatherSummary | null) {
-  if (weather && weather.precipitationProbability >= 45 && place.rainyDay) {
-    return 'Q胖覺得今天雨勢不穩，這裡比較適合作為不狼狽的親子備案。'
-  }
-  if (place.familyAmenities?.parking === 'confirmed') {
-    return 'Q媽加分：停車資訊較明確，臨時出門比較不用賭運氣。'
-  }
-  if (place.ageMin <= 2) {
-    return 'Q寶視角：年齡門檻友善，小小孩也比較容易跟上節奏。'
-  }
-  return '適合想要半日出門、不要把爸媽體力一次燒光的家庭。'
 }
 
 function getHeroMood({
@@ -209,6 +197,16 @@ export function TodayInspiration({
 }: Props) {
   const heroPlaces = places.slice(0, 3)
   const primaryPlace = heroPlaces[0]
+  const heroReasons = useMemo(() => {
+    const used = new Set<string>()
+    return heroPlaces.map((place) => {
+      const reason = reasonFor(place, weather, used)
+      used.add(reason)
+      return reason
+    })
+    // heroPlaces 是 places 的前三筆，依 places 重新計算即可
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [places, weather])
   const [showDeferredSections, setShowDeferredSections] = useState(false)
   const isRainy = Boolean(weather && (weather.precipitationProbability >= HERO_RAINY_THRESHOLD || weather.weatherCode >= RAIN_WEATHER_CODE))
   const heroMood = useMemo(
@@ -279,7 +277,7 @@ export function TodayInspiration({
               <div className="phase-hero-place">
                 <span>Q胖今天首選</span>
                 <strong>{primaryPlace.name}</strong>
-                <small>{reasonFor(primaryPlace, weather)}</small>
+                <small>{heroReasons[0]}</small>
               </div>
             </>
           ) : (
@@ -349,7 +347,7 @@ export function TodayInspiration({
                     <div className="phase-plan-copy">
                       <span className="phase-plan-label">{index === 0 ? '最省心' : index === 1 ? '雨天備案' : '孩子放電'}</span>
                       <h3>{place.name}</h3>
-                      <p>{reasonFor(place, weather)}</p>
+                      <p>{heroReasons[index]}</p>
                       <div className="phase-plan-meta">
                         <span><MapPin size={12} />{place.city}</span>
                         <span>{place.duration}</span>
