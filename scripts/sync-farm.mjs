@@ -16,6 +16,7 @@
 import fs from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { carryOverPlaces, fetchJsonWithRetry, warnSourceFallback } from './lib/resilient-sync.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const GENERATED_DIR = path.join(ROOT, 'src', 'generated')
@@ -63,12 +64,9 @@ function buildDescription(name, city) {
 }
 
 async function fetchJson(url) {
-  const res = await fetch(url, {
+  return fetchJsonWithRetry(url, {
     headers: { 'Accept': 'application/json', 'User-Agent': 'Mozilla/5.0' },
-    signal: AbortSignal.timeout(20000),
-  })
-  if (!res.ok) throw new Error(`HTTP ${res.status}: ${url}`)
-  return res.json()
+  }, { timeoutMs: 30000 })
 }
 
 async function loadRegionFile(filename) {
@@ -81,8 +79,14 @@ async function loadRegionFile(filename) {
 
 async function main() {
   console.log('Fetching MOA leisure-agriculture open data...')
-  const rows = await fetchJson(SOURCE_URL)
-  console.log(`Source rows: ${rows.length}`)
+  let rows = []
+  let sourceError = null
+  try {
+    rows = await fetchJson(SOURCE_URL)
+    console.log(`Source rows: ${rows.length}`)
+  } catch (error) {
+    sourceError = error
+  }
 
   const allExisting = []
   for (const filename of Object.values(regionFiles)) {
@@ -102,6 +106,16 @@ async function main() {
 
   const toAdd = { '北部': [], '中部': [], '南部': [], '東部': [], '離島': [] }
   let skipped = 0
+
+  if (sourceError) {
+    const previous = carryOverPlaces('farm-')
+    warnSourceFallback('農業部休閒農業區資料', sourceError, previous.length)
+    for (const place of previous) {
+      if (!toAdd[place.region] || isDupe(place.name, place.lat, place.lng)) { skipped++; continue }
+      toAdd[place.region].push(place)
+      existingNames.add(normalize(place.name))
+    }
+  }
 
   for (const row of rows) {
     const name = (row.Name || '').trim()

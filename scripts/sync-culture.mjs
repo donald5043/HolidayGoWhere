@@ -18,6 +18,7 @@
 import fs from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { carryOverPlaces, fetchJsonWithRetry, warnSourceFallback } from './lib/resilient-sync.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const GENERATED_DIR = path.join(ROOT, 'src', 'generated')
@@ -85,12 +86,9 @@ function buildDescription(name, category, city) {
 }
 
 async function fetchJson(url) {
-  const res = await fetch(url, {
+  return fetchJsonWithRetry(url, {
     headers: { 'Accept': 'application/json', 'User-Agent': 'Mozilla/5.0' },
-    signal: AbortSignal.timeout(30000),
-  })
-  if (!res.ok) throw new Error(`HTTP ${res.status}: ${url}`)
-  return res.json()
+  }, { timeoutMs: 30000 })
 }
 
 async function loadRegionFile(filename) {
@@ -104,12 +102,18 @@ async function loadRegionFile(filename) {
 async function main() {
   console.log('Fetching Ministry of Culture open data...')
 
-  const [museums, libraries] = await Promise.all([
-    fetchJson(`${BASE}H`),
-    fetchJson(`${BASE}K`),
-  ])
-
-  console.log(`博物館: ${museums.length}, 特色圖書館: ${libraries.length}`)
+  let museums = []
+  let libraries = []
+  let sourceError = null
+  try {
+    museums = await fetchJson(`${BASE}H`)
+    libraries = await fetchJson(`${BASE}K`)
+    console.log(`博物館: ${museums.length}, 特色圖書館: ${libraries.length}`)
+  } catch (error) {
+    sourceError = error
+    museums = []
+    libraries = []
+  }
 
   // Load existing places for dedup
   const allExisting = []
@@ -195,6 +199,16 @@ async function main() {
 
     toAdd[region].push(place)
     existingNames.add(normalize(name))
+  }
+
+  if (sourceError) {
+    const previous = carryOverPlaces('culture-')
+    warnSourceFallback('文化部開放資料', sourceError, previous.length)
+    for (const place of previous) {
+      if (!toAdd[place.region] || isDupe(place.name, place.lat, place.lng)) { skipped++; continue }
+      toAdd[place.region].push(place)
+      existingNames.add(normalize(place.name))
+    }
   }
 
   // Process museums (博物館)

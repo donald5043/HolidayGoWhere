@@ -9,6 +9,7 @@ import {
   mergeFamilyAmenities,
 } from './family-open-data.mjs'
 import { categoryFor, durationFor, settingFor } from './place-classification.mjs'
+import { fetchWithRetry } from './lib/resilient-sync.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const OUTPUT_DIR = path.join(ROOT, 'src', 'generated')
@@ -479,8 +480,11 @@ function restaurantKey(item) {
 }
 
 async function download(url, target) {
-  const response = await fetch(url, { headers: { 'user-agent': 'HolidayGoWhere/1.0 (open-data-sync)' } })
-  if (!response.ok) throw new Error(`下載失敗：${response.status} ${response.statusText}`)
+  const response = await fetchWithRetry(
+    url,
+    { headers: { 'user-agent': 'HolidayGoWhere/1.0 (open-data-sync)' } },
+    { timeoutMs: 180000, label: `下載 ${url}` },
+  )
   await fs.writeFile(target, Buffer.from(await response.arrayBuffer()))
 }
 

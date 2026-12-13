@@ -24,6 +24,7 @@
 import fs from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { carryOverPlaces, fetchJsonWithRetry, warnSourceFallback } from './lib/resilient-sync.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const GENERATED_DIR = path.join(ROOT, 'src', 'generated')
@@ -224,12 +225,19 @@ function buildPlace({ name, addr, X, Y, openTime, priceLabel, category, setting,
 }
 
 async function fetchJson(url) {
-  const res = await fetch(url, {
-    headers: { 'Accept': 'application/json' },
-    signal: AbortSignal.timeout(15000),
-  })
-  if (!res.ok) throw new Error(`HTTP ${res.status}: ${url}`)
-  return res.json()
+  return fetchJsonWithRetry(url, { headers: { 'Accept': 'application/json' } }, { timeoutMs: 30000 })
+}
+
+/** One request at a time: the Forestry API often answers HTTP 500 under parallel load. */
+async function loadForestSources() {
+  const ra = await fetchJson(`${BASE}/BasicInfo/RA`)
+  const forestPark = await fetchJson(`${BASE}/BasicInfo/ForestPark`)
+  const nec = await fetchJson(`${BASE}/BasicInfo/NEC`)
+  const eec = await fetchJson(`${BASE}/BasicInfo/EEC`)
+  const culture = await fetchJson(`${BASE}/BasicInfo/Culture`)
+  const admRA = await fetchJson(`${BASE}/Admission/RA`)
+  const admCulture = await fetchJson(`${BASE}/Admission/Culture`).catch(() => [])
+  return { ra, forestPark, nec, eec, culture, admRA, admCulture }
 }
 
 async function loadRegionFile(filename) {
@@ -245,17 +253,18 @@ async function loadRegionFile(filename) {
 async function main() {
   console.log('Fetching Forestry Bureau open data...')
 
-  const [ra, forestPark, nec, eec, culture, admRA, admCulture] = await Promise.all([
-    fetchJson(`${BASE}/BasicInfo/RA`),
-    fetchJson(`${BASE}/BasicInfo/ForestPark`),
-    fetchJson(`${BASE}/BasicInfo/NEC`),
-    fetchJson(`${BASE}/BasicInfo/EEC`),
-    fetchJson(`${BASE}/BasicInfo/Culture`),
-    fetchJson(`${BASE}/Admission/RA`),
-    fetchJson(`${BASE}/Admission/Culture`).catch(() => []),
-  ])
+  let sources = null
+  let sourceError = null
+  try {
+    sources = await loadForestSources()
+  } catch (error) {
+    sourceError = error
+  }
+  const { ra = [], forestPark = [], nec = [], eec = [], culture = [], admRA = [], admCulture = [] } = sources ?? {}
 
-  console.log(`RA: ${ra.length}, ForestPark: ${forestPark.length}, NEC: ${nec.length}, EEC: ${eec.length}, Culture: ${culture.length}`)
+  if (sources) {
+    console.log(`RA: ${ra.length}, ForestPark: ${forestPark.length}, NEC: ${nec.length}, EEC: ${eec.length}, Culture: ${culture.length}`)
+  }
 
   // Build admission maps keyed by TYP_ID
   const admRAMap = Object.fromEntries((admRA || []).map((e) => [e.TYP_ID, e.fee]))
@@ -286,6 +295,12 @@ async function main() {
     if (isDupe(place.name, place.lat, place.lng)) { skipped++; return }
     toAdd[place.region].push(place)
     existingNames.add(normalize(place.name))
+  }
+
+  if (sourceError) {
+    const previous = carryOverPlaces('forest-')
+    warnSourceFallback('林務局開放資料', sourceError, previous.length)
+    for (const place of previous) tryAdd(place)
   }
 
   // 1. 國家森林遊樂區

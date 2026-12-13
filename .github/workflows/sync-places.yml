@@ -21,6 +21,11 @@ jobs:
 
       - run: npm ci
       - run: npm run sync:places
+        env:
+          # Optional personal key for the 環境部 toilet API. Without it the
+          # shared public key often hits its daily limit and last sync's
+          # toilet evidence is kept instead.
+          MOENV_API_KEY: ${{ secrets.MOENV_API_KEY }}
       - run: npm run import:seeds
       - run: npm run sync:forest
       - run: npm run sync:farm
