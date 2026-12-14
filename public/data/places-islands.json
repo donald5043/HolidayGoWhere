@@ -34,10 +34,10 @@
       "出發前請確認設施"
     ],
     "familyAmenities": {
-      "accessibility": "notListed",
+      "accessibility": "confirmed",
       "ramp": "notListed",
       "nursingRoom": "notListed",
-      "diaperTable": "confirmed",
+      "diaperTable": "notListed",
       "familyRestroom": "notListed",
       "parking": "notListed",
       "strollerFriendly": "notListed",
@@ -45,12 +45,12 @@
       "evidence": [
         {
           "amenities": [
-            "diaperTable"
+            "accessibility"
           ],
           "source": "全國公廁建檔資料",
-          "label": "澎湖水族館外女廁",
+          "label": "澎湖水族館外無障礙廁",
           "url": "https://data.gov.tw/dataset/30794",
-          "note": "女廁所・尿布檯 1 組・距景點約 422 公尺"
+          "note": "無障礙廁所・距景點約 422 公尺"
         }
       ]
     },
@@ -80,13 +80,13 @@
     "placeType": "景點",
     "familyEvidence": [
       {
-        "type": "diaperTable",
+        "type": "accessibility",
         "status": "nearby",
         "distanceMeters": 422,
         "source": "全國公廁建檔資料",
-        "label": "澎湖水族館外女廁",
+        "label": "澎湖水族館外無障礙廁",
         "url": "https://data.gov.tw/dataset/30794",
-        "note": "女廁所・尿布檯 1 組・距景點約 422 公尺"
+        "note": "無障礙廁所・距景點約 422 公尺"
       }
     ],
     "qualityScoreV2": 93,
@@ -1379,80 +1379,6 @@
     }
   },
   {
-    "id": "Event_371020000A_004243",
-    "name": "2026金沙歡樂聖誕×時光繁星假日市集",
-    "region": "離島",
-    "city": "金門縣",
-    "district": "金沙鎮",
-    "ageMin": 0,
-    "ageMax": 12,
-    "setting": "室外",
-    "duration": "半日",
-    "category": "本週活動",
-    "rating": null,
-    "reviews": 0,
-    "priceLabel": "請查官網",
-    "address": "金門縣金沙鎮沙美市區",
-    "hours": "12/11－12/13",
-    "lat": 24.49079,
-    "lng": 118.41442,
-    "image": "https://kinmen.travel/image/48691/640x480",
-    "imageCandidates": [],
-    "accent": "#ff6b6b",
-    "description": "2026金沙歡樂聖誕×時光繁星假日市集將於12月12日至13日在金沙鎮沙美市區熱鬧登場！今年以「把想像變成無限可能」為主題，結合璀璨聖誕燈飾、人氣歌手演唱會、特色美食文創市集、親子手作體驗及趣味闖關活動，打造充滿音樂、歡笑與浪漫氛圍的聖誕嘉年華，邀請全國遊客一同感受金沙獨特的冬日節慶魅力。",
-    "highlights": [
-      "本週末限定",
-      "期間限定",
-      "親子新鮮事"
-    ],
-    "facilities": [
-      "出發前請確認設施"
-    ],
-    "familyAmenities": {
-      "accessibility": "notListed",
-      "ramp": "notListed",
-      "nursingRoom": "notListed",
-      "diaperTable": "notListed",
-      "familyRestroom": "notListed",
-      "parking": "notListed",
-      "strollerFriendly": "notListed",
-      "parkingInfo": "官方資料尚未提供停車資訊。",
-      "evidence": []
-    },
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=2026%E9%87%91%E6%B2%99%E6%AD%A1%E6%A8%82%E8%81%96%E8%AA%95%C3%97%E6%99%82%E5%85%89%E7%B9%81%E6%98%9F%E5%81%87%E6%97%A5%E5%B8%82%E9%9B%86%20%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE%E6%B2%99%E7%BE%8E%E5%B8%82%E5%8D%80",
-    "sources": [
-      {
-        "type": "Instagram",
-        "label": "查看 #2026金沙歡樂聖誕時光繁星假日市集",
-        "url": "https://www.instagram.com/explore/tags/2026%E9%87%91%E6%B2%99%E6%AD%A1%E6%A8%82%E8%81%96%E8%AA%95%E6%99%82%E5%85%89%E7%B9%81%E6%98%9F%E5%81%87%E6%97%A5%E5%B8%82%E9%9B%86/"
-      },
-      {
-        "type": "部落格",
-        "label": "搜尋親子遊記",
-        "url": "https://www.google.com/search?q=2026%E9%87%91%E6%B2%99%E6%AD%A1%E6%A8%82%E8%81%96%E8%AA%95%C3%97%E6%99%82%E5%85%89%E7%B9%81%E6%98%9F%E5%81%87%E6%97%A5%E5%B8%82%E9%9B%86%20%E8%A6%AA%E5%AD%90%20%E9%83%A8%E8%90%BD%E6%A0%BC"
-      }
-    ],
-    "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
-    "sourceId": "Event_371020000A_004243",
-    "qualityScore": 10,
-    "updatedAt": "2026-12-04T00:49:37+08:00",
-    "rainyDay": false,
-    "placeType": "活動",
-    "eventStart": "2026-12-11T16:00:00+08:00",
-    "eventEnd": "2026-12-13T15:59:59+08:00",
-    "weekendEvent": true,
-    "familyEvidence": [],
-    "qualityScoreV2": 89,
-    "completeness": {
-      "score": 50,
-      "missing": [
-        "官方網站",
-        "票價資訊",
-        "親子設施"
-      ]
-    }
-  },
-  {
     "id": "Attraction_A15010200H_000094",
     "name": "山水沙灘",
     "region": "離島",
@@ -1574,26 +1500,15 @@
       "出發前請確認設施"
     ],
     "familyAmenities": {
-      "accessibility": "confirmed",
+      "accessibility": "notListed",
       "ramp": "notListed",
       "nursingRoom": "notListed",
-      "diaperTable": "confirmed",
+      "diaperTable": "notListed",
       "familyRestroom": "notListed",
       "parking": "notListed",
       "strollerFriendly": "notListed",
       "parkingInfo": "官方資料尚未提供停車資訊。",
-      "evidence": [
-        {
-          "amenities": [
-            "accessibility",
-            "diaperTable"
-          ],
-          "source": "全國公廁建檔資料",
-          "label": "后湖海濱公園無障礙廁所",
-          "url": "https://data.gov.tw/dataset/30794",
-          "note": "無障礙廁所・尿布檯 1 組・距景點約 44 公尺"
-        }
-      ]
+      "evidence": []
     },
     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%90%8E%E6%B9%96%E6%B5%B7%E6%BF%B1%E5%85%AC%E5%9C%92%20%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E5%AF%A7%E9%84%89%E5%90%8E%E6%B9%96%E6%B5%B7%E6%BF%B1%E5%85%AC%E5%9C%92",
     "sources": [
@@ -1614,33 +1529,15 @@
     "updatedAt": "2025-06-10T06:05:57+08:00",
     "rainyDay": false,
     "placeType": "景點",
-    "familyEvidence": [
-      {
-        "type": "accessibility",
-        "status": "nearby",
-        "distanceMeters": 44,
-        "source": "全國公廁建檔資料",
-        "label": "后湖海濱公園無障礙廁所",
-        "url": "https://data.gov.tw/dataset/30794",
-        "note": "無障礙廁所・尿布檯 1 組・距景點約 44 公尺"
-      },
-      {
-        "type": "diaperTable",
-        "status": "nearby",
-        "distanceMeters": 44,
-        "source": "全國公廁建檔資料",
-        "label": "后湖海濱公園無障礙廁所",
-        "url": "https://data.gov.tw/dataset/30794",
-        "note": "無障礙廁所・尿布檯 1 組・距景點約 44 公尺"
-      }
-    ],
-    "qualityScoreV2": 100,
+    "familyEvidence": [],
+    "qualityScoreV2": 75,
     "completeness": {
-      "score": 50,
+      "score": 33,
       "missing": [
         "官方網站",
         "明確開放時間",
-        "票價資訊"
+        "票價資訊",
+        "親子設施"
       ]
     }
   },
@@ -2089,7 +1986,7 @@
     "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
     "sourceId": "Event_A15010000H_081943",
     "qualityScore": 10,
-    "updatedAt": "2026-12-12T02:00:03+08:00",
+    "updatedAt": "2026-12-14T02:00:01+08:00",
     "rainyDay": false,
     "placeType": "活動",
     "eventStart": "2026-04-01T00:00:00+08:00",
@@ -2327,6 +2224,156 @@
     }
   },
   {
+    "id": "Event_371020000A_004519",
+    "name": "七隻白鶴的故事-金門傳統戲劇",
+    "region": "離島",
+    "city": "金門縣",
+    "district": "金城鎮",
+    "ageMin": 3,
+    "ageMax": 12,
+    "setting": "室外",
+    "duration": "半日",
+    "category": "本週活動",
+    "rating": null,
+    "reviews": 0,
+    "priceLabel": "請查官網",
+    "address": "金門縣金城鎮環島北路一段66號",
+    "hours": "12/19－12/20",
+    "lat": 24.44087,
+    "lng": 118.32351,
+    "image": "https://kinmen.travel/image/48753/640x480",
+    "imageCandidates": [],
+    "accent": "#ff6b6b",
+    "description": "【七隻白鶴的故事｜金門傳統戲劇精彩登場】",
+    "highlights": [
+      "本週末限定",
+      "期間限定",
+      "親子新鮮事"
+    ],
+    "facilities": [
+      "出發前請確認設施"
+    ],
+    "familyAmenities": {
+      "accessibility": "notListed",
+      "ramp": "notListed",
+      "nursingRoom": "notListed",
+      "diaperTable": "notListed",
+      "familyRestroom": "notListed",
+      "parking": "notListed",
+      "strollerFriendly": "notListed",
+      "parkingInfo": "官方資料尚未提供停車資訊。",
+      "evidence": []
+    },
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B8%83%E9%9A%BB%E7%99%BD%E9%B6%B4%E7%9A%84%E6%95%85%E4%BA%8B-%E9%87%91%E9%96%80%E5%82%B3%E7%B5%B1%E6%88%B2%E5%8A%87%20%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E5%9F%8E%E9%8E%AE%E7%92%B0%E5%B3%B6%E5%8C%97%E8%B7%AF%E4%B8%80%E6%AE%B566%E8%99%9F",
+    "sources": [
+      {
+        "type": "Instagram",
+        "label": "查看 #七隻白鶴的故事金門傳統戲劇",
+        "url": "https://www.instagram.com/explore/tags/%E4%B8%83%E9%9A%BB%E7%99%BD%E9%B6%B4%E7%9A%84%E6%95%85%E4%BA%8B%E9%87%91%E9%96%80%E5%82%B3%E7%B5%B1%E6%88%B2%E5%8A%87/"
+      },
+      {
+        "type": "部落格",
+        "label": "搜尋親子遊記",
+        "url": "https://www.google.com/search?q=%E4%B8%83%E9%9A%BB%E7%99%BD%E9%B6%B4%E7%9A%84%E6%95%85%E4%BA%8B-%E9%87%91%E9%96%80%E5%82%B3%E7%B5%B1%E6%88%B2%E5%8A%87%20%E8%A6%AA%E5%AD%90%20%E9%83%A8%E8%90%BD%E6%A0%BC"
+      }
+    ],
+    "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
+    "sourceId": "Event_371020000A_004519",
+    "qualityScore": 10,
+    "updatedAt": "2026-12-10T05:42:43+08:00",
+    "rainyDay": false,
+    "placeType": "活動",
+    "eventStart": "2026-12-19T07:00:00+08:00",
+    "eventEnd": "2026-12-20T13:00:00+08:00",
+    "weekendEvent": true,
+    "familyEvidence": [],
+    "qualityScoreV2": 81,
+    "completeness": {
+      "score": 33,
+      "missing": [
+        "官方網站",
+        "票價資訊",
+        "親子設施",
+        "詳細介紹"
+      ]
+    }
+  },
+  {
+    "id": "Event_371020000A_004520",
+    "name": "打開名人書坊系列講座-「吳鈞堯故事與軼事：作家的種種不為人知」",
+    "region": "離島",
+    "city": "金門縣",
+    "district": "金沙鎮",
+    "ageMin": 3,
+    "ageMax": 12,
+    "setting": "室外",
+    "duration": "半日",
+    "category": "本週活動",
+    "rating": null,
+    "reviews": 0,
+    "priceLabel": "請查官網",
+    "address": "金門縣金沙鎮",
+    "hours": "12/19",
+    "lat": 24.43586,
+    "lng": 118.31705,
+    "image": "https://kinmen.travel/image/48754/640x480",
+    "imageCandidates": [],
+    "accent": "#ff6b6b",
+    "description": "打開名人書坊講座｜歡迎報名參加",
+    "highlights": [
+      "本週末限定",
+      "期間限定",
+      "親子新鮮事"
+    ],
+    "facilities": [
+      "出發前請確認設施"
+    ],
+    "familyAmenities": {
+      "accessibility": "notListed",
+      "ramp": "notListed",
+      "nursingRoom": "notListed",
+      "diaperTable": "notListed",
+      "familyRestroom": "notListed",
+      "parking": "notListed",
+      "strollerFriendly": "notListed",
+      "parkingInfo": "官方資料尚未提供停車資訊。",
+      "evidence": []
+    },
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%89%93%E9%96%8B%E5%90%8D%E4%BA%BA%E6%9B%B8%E5%9D%8A%E7%B3%BB%E5%88%97%E8%AC%9B%E5%BA%A7-%E3%80%8C%E5%90%B3%E9%88%9E%E5%A0%AF%E6%95%85%E4%BA%8B%E8%88%87%E8%BB%BC%E4%BA%8B%EF%BC%9A%E4%BD%9C%E5%AE%B6%E7%9A%84%E7%A8%AE%E7%A8%AE%E4%B8%8D%E7%82%BA%E4%BA%BA%E7%9F%A5%E3%80%8D%20%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE",
+    "sources": [
+      {
+        "type": "Instagram",
+        "label": "查看 #打開名人書坊系列講座吳鈞堯故事與軼事作家的種種不為人知",
+        "url": "https://www.instagram.com/explore/tags/%E6%89%93%E9%96%8B%E5%90%8D%E4%BA%BA%E6%9B%B8%E5%9D%8A%E7%B3%BB%E5%88%97%E8%AC%9B%E5%BA%A7%E5%90%B3%E9%88%9E%E5%A0%AF%E6%95%85%E4%BA%8B%E8%88%87%E8%BB%BC%E4%BA%8B%E4%BD%9C%E5%AE%B6%E7%9A%84%E7%A8%AE%E7%A8%AE%E4%B8%8D%E7%82%BA%E4%BA%BA%E7%9F%A5/"
+      },
+      {
+        "type": "部落格",
+        "label": "搜尋親子遊記",
+        "url": "https://www.google.com/search?q=%E6%89%93%E9%96%8B%E5%90%8D%E4%BA%BA%E6%9B%B8%E5%9D%8A%E7%B3%BB%E5%88%97%E8%AC%9B%E5%BA%A7-%E3%80%8C%E5%90%B3%E9%88%9E%E5%A0%AF%E6%95%85%E4%BA%8B%E8%88%87%E8%BB%BC%E4%BA%8B%EF%BC%9A%E4%BD%9C%E5%AE%B6%E7%9A%84%E7%A8%AE%E7%A8%AE%E4%B8%8D%E7%82%BA%E4%BA%BA%E7%9F%A5%E3%80%8D%20%E8%A6%AA%E5%AD%90%20%E9%83%A8%E8%90%BD%E6%A0%BC"
+      }
+    ],
+    "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
+    "sourceId": "Event_371020000A_004520",
+    "qualityScore": 10,
+    "updatedAt": "2026-12-10T05:45:51+08:00",
+    "rainyDay": false,
+    "placeType": "活動",
+    "eventStart": "2026-12-19T06:00:00+08:00",
+    "eventEnd": "2026-12-19T08:00:00+08:00",
+    "weekendEvent": true,
+    "familyEvidence": [],
+    "qualityScoreV2": 81,
+    "completeness": {
+      "score": 33,
+      "missing": [
+        "官方網站",
+        "票價資訊",
+        "親子設施",
+        "詳細介紹"
+      ]
+    }
+  },
+  {
     "id": "Event_A15010200H_000005",
     "name": "澎湖自行車春季領騎服務",
     "region": "離島",
@@ -2357,10 +2404,10 @@
       "出發前請確認設施"
     ],
     "familyAmenities": {
-      "accessibility": "notListed",
+      "accessibility": "confirmed",
       "ramp": "notListed",
       "nursingRoom": "confirmed",
-      "diaperTable": "notListed",
+      "diaperTable": "confirmed",
       "familyRestroom": "notListed",
       "parking": "notListed",
       "strollerFriendly": "notListed",
@@ -2374,6 +2421,16 @@
           "label": "交通部觀光局澎湖國家風景區管理處澎湖遊客中心",
           "url": "https://data.gov.tw/dataset/23750",
           "note": "澎湖縣馬公市光華里171號・週一至週日 上午8:00~下午5:30 | 旺季 上午6:30~下午9:30"
+        },
+        {
+          "amenities": [
+            "accessibility",
+            "diaperTable"
+          ],
+          "source": "全國公廁建檔資料",
+          "label": "澎湖遊客服務中心無障礙廁",
+          "url": "https://data.gov.tw/dataset/30794",
+          "note": "無障礙廁所・尿布檯 1 組・距景點約 73 公尺"
         }
       ]
     },
@@ -2407,9 +2464,27 @@
         "label": "交通部觀光局澎湖國家風景區管理處澎湖遊客中心",
         "url": "https://data.gov.tw/dataset/23750",
         "note": "澎湖縣馬公市光華里171號・週一至週日 上午8:00~下午5:30 | 旺季 上午6:30~下午9:30"
+      },
+      {
+        "type": "accessibility",
+        "status": "nearby",
+        "distanceMeters": 73,
+        "source": "全國公廁建檔資料",
+        "label": "澎湖遊客服務中心無障礙廁",
+        "url": "https://data.gov.tw/dataset/30794",
+        "note": "無障礙廁所・尿布檯 1 組・距景點約 73 公尺"
+      },
+      {
+        "type": "diaperTable",
+        "status": "nearby",
+        "distanceMeters": 73,
+        "source": "全國公廁建檔資料",
+        "label": "澎湖遊客服務中心無障礙廁",
+        "url": "https://data.gov.tw/dataset/30794",
+        "note": "無障礙廁所・尿布檯 1 組・距景點約 73 公尺"
       }
     ],
-    "qualityScoreV2": 97,
+    "qualityScoreV2": 100,
     "completeness": {
       "score": 67,
       "missing": [
@@ -2906,7 +2981,7 @@
       "出發前請確認設施"
     ],
     "familyAmenities": {
-      "accessibility": "notListed",
+      "accessibility": "confirmed",
       "ramp": "notListed",
       "nursingRoom": "confirmed",
       "diaperTable": "notListed",
@@ -2923,6 +2998,15 @@
           "label": "文化園區歷史民俗博物館",
           "url": "https://data.gov.tw/dataset/23750",
           "note": "金門縣金沙鎮西園里文化路450巷52號・週二至週日09:30-17:00"
+        },
+        {
+          "amenities": [
+            "accessibility"
+          ],
+          "source": "全國公廁建檔資料",
+          "label": "文化園區C棟1F後方無障礙廁所",
+          "url": "https://data.gov.tw/dataset/30794",
+          "note": "無障礙廁所・距景點約 6 公尺"
         }
       ]
     },
@@ -2953,9 +3037,18 @@
         "label": "文化園區歷史民俗博物館",
         "url": "https://data.gov.tw/dataset/23750",
         "note": "金門縣金沙鎮西園里文化路450巷52號・週二至週日09:30-17:00"
+      },
+      {
+        "type": "accessibility",
+        "status": "nearby",
+        "distanceMeters": 6,
+        "source": "全國公廁建檔資料",
+        "label": "文化園區C棟1F後方無障礙廁所",
+        "url": "https://data.gov.tw/dataset/30794",
+        "note": "無障礙廁所・距景點約 6 公尺"
       }
     ],
-    "qualityScoreV2": 75,
+    "qualityScoreV2": 89,
     "completeness": {
       "score": 33,
       "missing": [
@@ -3117,156 +3210,6 @@
     }
   },
   {
-    "id": "Event_371020000A_004519",
-    "name": "七隻白鶴的故事-金門傳統戲劇",
-    "region": "離島",
-    "city": "金門縣",
-    "district": "金城鎮",
-    "ageMin": 3,
-    "ageMax": 12,
-    "setting": "室外",
-    "duration": "半日",
-    "category": "本週活動",
-    "rating": null,
-    "reviews": 0,
-    "priceLabel": "請查官網",
-    "address": "金門縣金城鎮環島北路一段66號",
-    "hours": "12/19－12/20",
-    "lat": 24.44087,
-    "lng": 118.32351,
-    "image": "https://kinmen.travel/image/48753/640x480",
-    "imageCandidates": [],
-    "accent": "#ff6b6b",
-    "description": "【七隻白鶴的故事｜金門傳統戲劇精彩登場】",
-    "highlights": [
-      "近期活動",
-      "期間限定",
-      "親子新鮮事"
-    ],
-    "facilities": [
-      "出發前請確認設施"
-    ],
-    "familyAmenities": {
-      "accessibility": "notListed",
-      "ramp": "notListed",
-      "nursingRoom": "notListed",
-      "diaperTable": "notListed",
-      "familyRestroom": "notListed",
-      "parking": "notListed",
-      "strollerFriendly": "notListed",
-      "parkingInfo": "官方資料尚未提供停車資訊。",
-      "evidence": []
-    },
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B8%83%E9%9A%BB%E7%99%BD%E9%B6%B4%E7%9A%84%E6%95%85%E4%BA%8B-%E9%87%91%E9%96%80%E5%82%B3%E7%B5%B1%E6%88%B2%E5%8A%87%20%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E5%9F%8E%E9%8E%AE%E7%92%B0%E5%B3%B6%E5%8C%97%E8%B7%AF%E4%B8%80%E6%AE%B566%E8%99%9F",
-    "sources": [
-      {
-        "type": "Instagram",
-        "label": "查看 #七隻白鶴的故事金門傳統戲劇",
-        "url": "https://www.instagram.com/explore/tags/%E4%B8%83%E9%9A%BB%E7%99%BD%E9%B6%B4%E7%9A%84%E6%95%85%E4%BA%8B%E9%87%91%E9%96%80%E5%82%B3%E7%B5%B1%E6%88%B2%E5%8A%87/"
-      },
-      {
-        "type": "部落格",
-        "label": "搜尋親子遊記",
-        "url": "https://www.google.com/search?q=%E4%B8%83%E9%9A%BB%E7%99%BD%E9%B6%B4%E7%9A%84%E6%95%85%E4%BA%8B-%E9%87%91%E9%96%80%E5%82%B3%E7%B5%B1%E6%88%B2%E5%8A%87%20%E8%A6%AA%E5%AD%90%20%E9%83%A8%E8%90%BD%E6%A0%BC"
-      }
-    ],
-    "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
-    "sourceId": "Event_371020000A_004519",
-    "qualityScore": 10,
-    "updatedAt": "2026-12-10T05:42:43+08:00",
-    "rainyDay": false,
-    "placeType": "活動",
-    "eventStart": "2026-12-19T07:00:00+08:00",
-    "eventEnd": "2026-12-20T13:00:00+08:00",
-    "weekendEvent": false,
-    "familyEvidence": [],
-    "qualityScoreV2": 75,
-    "completeness": {
-      "score": 33,
-      "missing": [
-        "官方網站",
-        "票價資訊",
-        "親子設施",
-        "詳細介紹"
-      ]
-    }
-  },
-  {
-    "id": "Event_371020000A_004520",
-    "name": "打開名人書坊系列講座-「吳鈞堯故事與軼事：作家的種種不為人知」",
-    "region": "離島",
-    "city": "金門縣",
-    "district": "金沙鎮",
-    "ageMin": 3,
-    "ageMax": 12,
-    "setting": "室外",
-    "duration": "半日",
-    "category": "本週活動",
-    "rating": null,
-    "reviews": 0,
-    "priceLabel": "請查官網",
-    "address": "金門縣金沙鎮",
-    "hours": "12/19",
-    "lat": 24.43586,
-    "lng": 118.31705,
-    "image": "https://kinmen.travel/image/48754/640x480",
-    "imageCandidates": [],
-    "accent": "#ff6b6b",
-    "description": "打開名人書坊講座｜歡迎報名參加",
-    "highlights": [
-      "近期活動",
-      "期間限定",
-      "親子新鮮事"
-    ],
-    "facilities": [
-      "出發前請確認設施"
-    ],
-    "familyAmenities": {
-      "accessibility": "notListed",
-      "ramp": "notListed",
-      "nursingRoom": "notListed",
-      "diaperTable": "notListed",
-      "familyRestroom": "notListed",
-      "parking": "notListed",
-      "strollerFriendly": "notListed",
-      "parkingInfo": "官方資料尚未提供停車資訊。",
-      "evidence": []
-    },
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%89%93%E9%96%8B%E5%90%8D%E4%BA%BA%E6%9B%B8%E5%9D%8A%E7%B3%BB%E5%88%97%E8%AC%9B%E5%BA%A7-%E3%80%8C%E5%90%B3%E9%88%9E%E5%A0%AF%E6%95%85%E4%BA%8B%E8%88%87%E8%BB%BC%E4%BA%8B%EF%BC%9A%E4%BD%9C%E5%AE%B6%E7%9A%84%E7%A8%AE%E7%A8%AE%E4%B8%8D%E7%82%BA%E4%BA%BA%E7%9F%A5%E3%80%8D%20%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE",
-    "sources": [
-      {
-        "type": "Instagram",
-        "label": "查看 #打開名人書坊系列講座吳鈞堯故事與軼事作家的種種不為人知",
-        "url": "https://www.instagram.com/explore/tags/%E6%89%93%E9%96%8B%E5%90%8D%E4%BA%BA%E6%9B%B8%E5%9D%8A%E7%B3%BB%E5%88%97%E8%AC%9B%E5%BA%A7%E5%90%B3%E9%88%9E%E5%A0%AF%E6%95%85%E4%BA%8B%E8%88%87%E8%BB%BC%E4%BA%8B%E4%BD%9C%E5%AE%B6%E7%9A%84%E7%A8%AE%E7%A8%AE%E4%B8%8D%E7%82%BA%E4%BA%BA%E7%9F%A5/"
-      },
-      {
-        "type": "部落格",
-        "label": "搜尋親子遊記",
-        "url": "https://www.google.com/search?q=%E6%89%93%E9%96%8B%E5%90%8D%E4%BA%BA%E6%9B%B8%E5%9D%8A%E7%B3%BB%E5%88%97%E8%AC%9B%E5%BA%A7-%E3%80%8C%E5%90%B3%E9%88%9E%E5%A0%AF%E6%95%85%E4%BA%8B%E8%88%87%E8%BB%BC%E4%BA%8B%EF%BC%9A%E4%BD%9C%E5%AE%B6%E7%9A%84%E7%A8%AE%E7%A8%AE%E4%B8%8D%E7%82%BA%E4%BA%BA%E7%9F%A5%E3%80%8D%20%E8%A6%AA%E5%AD%90%20%E9%83%A8%E8%90%BD%E6%A0%BC"
-      }
-    ],
-    "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
-    "sourceId": "Event_371020000A_004520",
-    "qualityScore": 10,
-    "updatedAt": "2026-12-10T05:45:51+08:00",
-    "rainyDay": false,
-    "placeType": "活動",
-    "eventStart": "2026-12-19T06:00:00+08:00",
-    "eventEnd": "2026-12-19T08:00:00+08:00",
-    "weekendEvent": false,
-    "familyEvidence": [],
-    "qualityScoreV2": 75,
-    "completeness": {
-      "score": 33,
-      "missing": [
-        "官方網站",
-        "票價資訊",
-        "親子設施",
-        "詳細介紹"
-      ]
-    }
-  },
-  {
     "id": "Event_A15010000H_082080",
     "name": "2027馬祖擺暝文化祭",
     "region": "離島",
@@ -3328,7 +3271,7 @@
     "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
     "sourceId": "Event_A15010000H_082080",
     "qualityScore": 10,
-    "updatedAt": "2026-12-12T02:00:03+08:00",
+    "updatedAt": "2026-12-14T02:00:01+08:00",
     "rainyDay": false,
     "placeType": "活動",
     "eventStart": "2027-02-27T00:00:00+08:00",
@@ -3537,15 +3480,26 @@
       "出發前請確認設施"
     ],
     "familyAmenities": {
-      "accessibility": "notListed",
+      "accessibility": "confirmed",
       "ramp": "notListed",
       "nursingRoom": "notListed",
-      "diaperTable": "notListed",
+      "diaperTable": "confirmed",
       "familyRestroom": "notListed",
       "parking": "notListed",
       "strollerFriendly": "notListed",
       "parkingInfo": "官方資料尚未提供停車資訊。",
-      "evidence": []
+      "evidence": [
+        {
+          "amenities": [
+            "accessibility",
+            "diaperTable"
+          ],
+          "source": "全國公廁建檔資料",
+          "label": "中屯園區無障礙廁",
+          "url": "https://data.gov.tw/dataset/30794",
+          "note": "無障礙廁所・尿布檯 1 組・距景點約 67 公尺"
+        }
+      ]
     },
     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E5%B1%AF%E9%A2%A8%E5%8A%9B%E5%9C%92%E5%8D%80%20%E6%BE%8E%E6%B9%96%E7%B8%A3%E7%99%BD%E6%B2%99%E9%84%89%E4%B8%AD%E5%B1%AF%E6%9D%91",
     "sources": [
@@ -3566,15 +3520,33 @@
     "updatedAt": "2025-11-20T17:17:20+08:00",
     "rainyDay": false,
     "placeType": "景點",
-    "familyEvidence": [],
-    "qualityScoreV2": 75,
+    "familyEvidence": [
+      {
+        "type": "accessibility",
+        "status": "nearby",
+        "distanceMeters": 67,
+        "source": "全國公廁建檔資料",
+        "label": "中屯園區無障礙廁",
+        "url": "https://data.gov.tw/dataset/30794",
+        "note": "無障礙廁所・尿布檯 1 組・距景點約 67 公尺"
+      },
+      {
+        "type": "diaperTable",
+        "status": "nearby",
+        "distanceMeters": 67,
+        "source": "全國公廁建檔資料",
+        "label": "中屯園區無障礙廁",
+        "url": "https://data.gov.tw/dataset/30794",
+        "note": "無障礙廁所・尿布檯 1 組・距景點約 67 公尺"
+      }
+    ],
+    "qualityScoreV2": 100,
     "completeness": {
-      "score": 33,
+      "score": 50,
       "missing": [
         "官方網站",
         "明確開放時間",
-        "票價資訊",
-        "親子設施"
+        "票價資訊"
       ]
     }
   },
@@ -4275,9 +4247,9 @@
             "accessibility"
           ],
           "source": "全國公廁建檔資料",
-          "label": "隘門沙灘無障礙廁",
+          "label": "隘門沙灘水上服務站無障礙廁",
           "url": "https://data.gov.tw/dataset/30794",
-          "note": "無障礙廁所・距景點約 118 公尺"
+          "note": "無障礙廁所・距景點約 90 公尺"
         }
       ]
     },
@@ -4312,11 +4284,11 @@
       {
         "type": "accessibility",
         "status": "nearby",
-        "distanceMeters": 118,
+        "distanceMeters": 90,
         "source": "全國公廁建檔資料",
-        "label": "隘門沙灘無障礙廁",
+        "label": "隘門沙灘水上服務站無障礙廁",
         "url": "https://data.gov.tw/dataset/30794",
-        "note": "無障礙廁所・距景點約 118 公尺"
+        "note": "無障礙廁所・距景點約 90 公尺"
       }
     ],
     "qualityScoreV2": 100,
@@ -25795,26 +25767,15 @@
       "出發前請確認設施"
     ],
     "familyAmenities": {
-      "accessibility": "confirmed",
+      "accessibility": "notListed",
       "ramp": "notListed",
       "nursingRoom": "notListed",
-      "diaperTable": "confirmed",
+      "diaperTable": "notListed",
       "familyRestroom": "notListed",
       "parking": "notListed",
       "strollerFriendly": "notListed",
       "parkingInfo": "官方資料尚未提供停車資訊。",
-      "evidence": [
-        {
-          "amenities": [
-            "accessibility",
-            "diaperTable"
-          ],
-          "source": "全國公廁建檔資料",
-          "label": "金城車站無障礙廁所",
-          "url": "https://data.gov.tw/dataset/30794",
-          "note": "無障礙廁所・尿布檯 1 組・距景點約 31 公尺"
-        }
-      ]
+      "evidence": []
     },
     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E5%9F%8E%E8%BB%8A%E7%AB%99%20%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E5%9F%8E%E9%8E%AE%E6%B0%91%E7%94%9F%E8%B7%AF7%E8%99%9F",
     "sources": [
@@ -25835,33 +25796,15 @@
     "updatedAt": "2025-05-26T01:42:55+08:00",
     "rainyDay": false,
     "placeType": "景點",
-    "familyEvidence": [
-      {
-        "type": "accessibility",
-        "status": "nearby",
-        "distanceMeters": 31,
-        "source": "全國公廁建檔資料",
-        "label": "金城車站無障礙廁所",
-        "url": "https://data.gov.tw/dataset/30794",
-        "note": "無障礙廁所・尿布檯 1 組・距景點約 31 公尺"
-      },
-      {
-        "type": "diaperTable",
-        "status": "nearby",
-        "distanceMeters": 31,
-        "source": "全國公廁建檔資料",
-        "label": "金城車站無障礙廁所",
-        "url": "https://data.gov.tw/dataset/30794",
-        "note": "無障礙廁所・尿布檯 1 組・距景點約 31 公尺"
-      }
-    ],
-    "qualityScoreV2": 85,
+    "familyEvidence": [],
+    "qualityScoreV2": 57,
     "completeness": {
-      "score": 33,
+      "score": 17,
       "missing": [
         "官方網站",
         "明確開放時間",
         "票價資訊",
+        "親子設施",
         "詳細介紹"
       ]
     }
@@ -35511,7 +35454,7 @@
             "accessibility"
           ],
           "source": "全國公廁建檔資料",
-          "label": "社福館B1無障礙廁所",
+          "label": "社福館1F無障礙廁所",
           "url": "https://data.gov.tw/dataset/30794",
           "note": "無障礙廁所・距景點約 217 公尺"
         }
@@ -35542,7 +35485,7 @@
         "status": "nearby",
         "distanceMeters": 217,
         "source": "全國公廁建檔資料",
-        "label": "社福館B1無障礙廁所",
+        "label": "社福館1F無障礙廁所",
         "url": "https://data.gov.tw/dataset/30794",
         "note": "無障礙廁所・距景點約 217 公尺"
       }
