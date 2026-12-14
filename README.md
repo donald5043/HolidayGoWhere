@@ -14,19 +14,15 @@ npm run dev
 
 ## 網站部署
 
-正式網站使用 GitHub Pages：
+正式網站在 Cloudflare Workers：
 
-https://donald5043.github.io/HolidayGoWhere/
+https://holidaygowhere.donald5043.workers.dev/
 
-推送到 repository 預設分支後，`.github/workflows/deploy-pages.yml` 會自動建置及部署。
+推送到 repository 預設分支後，Cloudflare Workers Builds 會自動建置（`npm run build`）及部署。
 
-第一次使用需到 GitHub repository：
+舊的 GitHub Pages 網址 https://donald5043.github.io/HolidayGoWhere/ 只剩轉址頁（`pages-redirect/`，由 `.github/workflows/deploy-pages.yml` 發布）。同一份 `index.html` 也當 `404.html`，舊連結會帶著路徑、查詢字串和 `#` 後面的部分跳到 Cloudflare；`sw.js` 會清掉舊站的快取、註銷舊的 service worker，裝過 PWA 的人下次打開也會被帶過去。使用者存在舊網址 localStorage 的收藏、行李清單等（`holiday-go-where:` 開頭）會打包放在新網址的 `#ghp-import=` 後面帶過去，由 `src/lib/githubPagesImport.ts` 在開站前合併進來（這邊已有的優先，收藏取聯集，只搬一次）。舊網址的資料不刪。
 
-1. 開啟 `Settings` → `Pages`。
-2. 在 `Build and deployment` 的 `Source` 選擇 `GitHub Actions`。
-3. 到 `Actions` 頁面執行 `Deploy website to GitHub Pages`，或再推送一次 commit。
-
-本機模擬 GitHub Pages 子路徑：
+本機模擬舊的 GitHub Pages 子路徑（目前沒有 workflow 使用）：
 
 ```powershell
 $env:GITHUB_PAGES='true'

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--
+    GitHub Pages 退役用的轉址頁。正式站在 Cloudflare：https://holidaygowhere.donald5043.workers.dev/
+    這份同時當 index.html 和 404.html 部署，所以 /HolidayGoWhere/ 底下任何舊網址都會進到這裡，
+    再帶著原本的路徑、查詢字串和 # 後面的部分跳到 Cloudflare 對應的頁面。
+
+    使用者存在舊網址的資料（瀏覽器依網址分開存）會一起帶過去：打包、壓縮後放在新網址的
+    #ghp-import= 後面。# 後面的內容不會送到伺服器；新站讀到就馬上從網址拿掉，
+    合併進自己的資料（新站已有的優先，只搬一次），再換回原本的路由。
+    新站那邊的程式在 src 裡的 github-pages-import。舊網址的資料不刪，留在原處。
+
+    原始碼在 repo 的 pages-redirect/，由 .github/workflows/deploy-pages.yml 發布。
+  -->
+  <meta name="robots" content="noindex, follow">
+  <title>假日去哪兒已搬到新網址</title>
+  <link id="canonical" rel="canonical" href="https://holidaygowhere.donald5043.workers.dev/">
+  <script>
+    (function () {
+      var OLD_BASE = '/HolidayGoWhere/';
+      var NEW_ORIGIN = 'https://holidaygowhere.donald5043.workers.dev';
+      var EXTRA_CACHES = ["holiday-public-data"];
+      // 帶太多資料網址會太長，有些瀏覽器會拒絕。超過就只轉址、不帶資料。
+      var MAX_PAYLOAD = 1500000;
+      var loc = window.location;
+
+      var path = loc.pathname;
+      var rest;
+      if (path.toLowerCase().indexOf(OLD_BASE.toLowerCase()) === 0) {
+        rest = path.slice(OLD_BASE.length);
+      } else if (path.toLowerCase() + '/' === OLD_BASE.toLowerCase()) {
+        rest = '';
+      } else {
+        rest = path.replace(/^\/+/, '');
+      }
+      if (rest === 'index.html' || rest === '404.html') rest = '';
+      var plainTarget = NEW_ORIGIN + '/' + rest + loc.search + loc.hash;
+
+      var canonical = document.getElementById('canonical');
+      if (canonical) canonical.href = NEW_ORIGIN + '/' + rest;
+      window.__redirectTarget = plainTarget;
+
+      var done = false;
+      function go(target) {
+        if (done) return;
+        done = true;
+        loc.replace(target || plainTarget);
+      }
+      // 任何一步卡住都不要把人留在這裡：最多等 5 秒，沒帶資料也照樣跳。
+      setTimeout(function () { go(plainTarget); }, 5000);
+
+      // 假日去哪兒的資料在 localStorage。同一個 github.io 網域還有其他站，所以只拿自己的 key。
+      function collectData() {
+        var data = {};
+        try {
+          for (var i = 0; i < localStorage.length; i += 1) {
+            var key = localStorage.key(i);
+            if (key && (key.indexOf('holiday-go-where:') === 0 || key === 'holiday-notification-seen')) {
+              data[key] = localStorage.getItem(key);
+            }
+          }
+        } catch (e) {}
+        return Promise.resolve(data);
+      }
+
+      function bytesToBase64Url(bytes) {
+        var binary = '';
+        for (var i = 0; i < bytes.length; i += 0x8000) {
+          binary += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+        }
+        return btoa(binary).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+      }
+
+      // 格式：d + base64url(deflate-raw(JSON))；瀏覽器不支援壓縮時用 j + base64url(JSON)。
+      function encodePayload(payload) {
+        var bytes = new TextEncoder().encode(JSON.stringify(payload));
+        if (typeof CompressionStream === 'undefined') return Promise.resolve('j' + bytesToBase64Url(bytes));
+        var source = new ReadableStream({ start: function (c) { c.enqueue(bytes); c.close(); } });
+        return new Response(source.pipeThrough(new CompressionStream('deflate-raw'))).arrayBuffer()
+          .then(function (buffer) { return 'd' + bytesToBase64Url(new Uint8Array(buffer)); })
+          .catch(function () { return 'j' + bytesToBase64Url(bytes); });
+      }
+
+      function buildTarget() {
+        return collectData().then(function (data) {
+          if (!data || Object.keys(data).length === 0) return plainTarget;
+          return encodePayload({ v: 1, route: loc.hash, data: data }).then(function (encoded) {
+            if (encoded.length > MAX_PAYLOAD) return plainTarget;
+            return NEW_ORIGIN + '/' + rest + loc.search + '#ghp-import=' + encoded;
+          });
+        }).catch(function () { return plainTarget; });
+      }
+
+      var scope = (loc.origin + OLD_BASE).toLowerCase();
+      function cleanup() {
+        var jobs = [];
+        try {
+          if (navigator.serviceWorker && navigator.serviceWorker.getRegistrations) {
+            jobs.push(navigator.serviceWorker.getRegistrations().then(function (regs) {
+              return Promise.all(regs.filter(function (r) {
+                return r.scope.toLowerCase().indexOf(scope) === 0;
+              }).map(function (r) { return r.unregister(); }));
+            }));
+          }
+          if (window.caches && caches.keys) {
+            // 只清這個站自己的快取。同一個 github.io 網域還有其他站，不能全部刪。
+            jobs.push(caches.keys().then(function (names) {
+              return Promise.all(names.filter(function (n) {
+                return n.toLowerCase().indexOf(scope) !== -1 || EXTRA_CACHES.indexOf(n) !== -1;
+              }).map(function (n) { return caches.delete(n); }));
+            }));
+          }
+        } catch (e) {
+          // 瀏覽器不讓碰就算了，照樣轉址。
+        }
+        return Promise.all(jobs).catch(function () {});
+      }
+
+      Promise.all([buildTarget(), cleanup()]).then(function (results) {
+        go(results[0]);
+      }, function () { go(plainTarget); });
+    })();
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://holidaygowhere.donald5043.workers.dev/"></noscript>
+  <style>
+    body { font-family: system-ui, -apple-system, "Noto Sans TC", sans-serif; margin: 0; min-height: 100vh;
+      display: flex; align-items: center; justify-content: center; background: #faf8f3; color: #2b2b2b; }
+    main { max-width: 28rem; padding: 2rem; text-align: center; line-height: 1.7; }
+    a { color: #b4531f; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>假日去哪兒搬家了</h1>
+    <p>正在帶你到新網址，你存的資料也會一起帶過去。如果沒有自動跳轉，請點 <a id="go" href="https://holidaygowhere.donald5043.workers.dev/">holidaygowhere.donald5043.workers.dev</a>。</p>
+    <p>裝成 App 的話，可以從新網址重新加到主畫面。</p>
+  </main>
+  <script>
+    if (window.__redirectTarget) document.getElementById('go').href = window.__redirectTarget;
+  </script>
+</body>
+</html>

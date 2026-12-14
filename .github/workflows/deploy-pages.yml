@@ -1,4 +1,8 @@
-name: Deploy website to GitHub Pages
+name: Deploy redirect to GitHub Pages
+
+# 正式站已全面改到 Cloudflare Workers（https://holidaygowhere.donald5043.workers.dev/）。
+# GitHub Pages（/HolidayGoWhere/）只剩轉址頁，內容在 pages-redirect/。
+# Cloudflare Workers 那份照舊是 npm run build，這個 workflow 不影響它。
 
 on:
   push:
@@ -20,23 +24,21 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-
-      - run: npm ci
-
-      - name: Build GitHub Pages site
-        run: npm run build
-        env:
-          GITHUB_PAGES: 'true'
+      # 只發布轉址頁，不再建置網站本體：GitHub Pages 上的舊網址一律帶到 Cloudflare。
+      # 同一份轉址頁當 index.html 和 404.html，任何舊路徑都會被接住；sw.js 讓裝過 PWA 的人也被帶走。
+      - name: Assemble redirect site
+        run: |
+          mkdir -p _site
+          cp pages-redirect/index.html _site/index.html
+          cp pages-redirect/index.html _site/404.html
+          cp pages-redirect/sw.js _site/sw.js
+          touch _site/.nojekyll
 
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: _site
 
   deploy:
     if: github.ref_name == github.event.repository.default_branch || github.event_name == 'workflow_dispatch'
