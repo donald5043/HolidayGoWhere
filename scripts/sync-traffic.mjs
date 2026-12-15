@@ -29,6 +29,14 @@ function wait(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms))
 }
 
+// TDX 免費額度會回 429：照 Retry-After 等，沒給就等久一點（10、30 秒），短間隔重試只會再被擋。
+function retryDelayMs(response, attempt) {
+  if (response.status !== 429) return undefined
+  const seconds = Number(response.headers.get('retry-after'))
+  if (Number.isFinite(seconds) && seconds > 0) return Math.min(seconds, 60) * 1000
+  return attempt === 1 ? 10000 : 30000
+}
+
 async function fetchWithRetry(url, init, label) {
   let lastError
   for (let attempt = 1; attempt <= FETCH_RETRIES; attempt += 1) {
@@ -36,13 +44,17 @@ async function fetchWithRetry(url, init, label) {
     const timer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS)
     try {
       const response = await fetch(url, { ...init, signal: controller.signal })
-      if (!response.ok) throw new Error(`${response.status} ${response.statusText}`)
+      if (!response.ok) {
+        const error = new Error(`${response.status} ${response.statusText}`)
+        error.retryAfterMs = retryDelayMs(response, attempt)
+        throw error
+      }
       return await response.json()
     } catch (error) {
       lastError = error
       if (attempt < FETCH_RETRIES) {
         console.warn(`[traffic] ${label} retry ${attempt}/${FETCH_RETRIES}: ${error.message}`)
-        await wait(1500 * attempt)
+        await wait(error.retryAfterMs ?? 1500 * attempt)
       }
     } finally {
       clearTimeout(timer)
@@ -102,11 +114,10 @@ const congested = []
 const status = {}
 
 for (const network of NETWORKS) {
-  const [livePayload, sectionPayload, shapePayload] = await Promise.all([
-    fetchWithRetry(`${TDX_BASE}/Live/${network.path}?%24format=JSON`, { headers }, `Live/${network.path}`),
-    fetchWithRetry(`${TDX_BASE}/Section/${network.path}?%24format=JSON`, { headers }, `Section/${network.path}`),
-    fetchWithRetry(`${TDX_BASE}/SectionShape/${network.path}?%24format=JSON`, { headers }, `SectionShape/${network.path}`),
-  ])
+  // 依序抓，避免同時三個請求撞到 TDX 的每秒上限
+  const livePayload = await fetchWithRetry(`${TDX_BASE}/Live/${network.path}?%24format=JSON`, { headers }, `Live/${network.path}`)
+  const sectionPayload = await fetchWithRetry(`${TDX_BASE}/Section/${network.path}?%24format=JSON`, { headers }, `Section/${network.path}`)
+  const shapePayload = await fetchWithRetry(`${TDX_BASE}/SectionShape/${network.path}?%24format=JSON`, { headers }, `SectionShape/${network.path}`)
   const liveItems = unwrapArray(livePayload, 'LiveTraffics')
   const sections = new Map(
     unwrapArray(sectionPayload, 'Sections').map((item) => [String(item.SectionID), item]),
