@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Utensils } from 'lucide-react'
 import type { Place, RestaurantCategory } from '../data'
-import { fetchPublicJson } from '../lib/fetchPublicJson'
+import { fetchPlaces } from '../lib/fetchPlaces'
 import { classifyRestaurant, categoryPriority, CATEGORY_LABEL } from '../services/restaurantClassifier'
 import { CollapsibleSection } from './CollapsibleSection'
 import { RestaurantCard } from './RestaurantCard'
@@ -61,10 +61,10 @@ export function NearbyRestaurants({ allPlaces, anchor, onOpen }: Props) {
   const handleSetRadius = (r: RadiusKm) => { setRadiusKm(r); setShowAll(false) }
 
   useEffect(() => {
-    fetchPublicJson<Place[]>('data/restaurants-featured.json')
+    fetchPlaces('data/restaurants-featured.json')
       .then((restaurants) => setFeatured(restaurants))
       .catch(() => {/* silent */})
-    fetchPublicJson<Place[]>(`data/${OSM_REGION_FILES[anchor.region]}`)
+    fetchPlaces(`data/${OSM_REGION_FILES[anchor.region]}`)
       .then((restaurants) => setOsm(restaurants))
       .catch(() => {/* silent */})
   }, [anchor.region])

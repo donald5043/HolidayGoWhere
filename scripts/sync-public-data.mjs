@@ -2,6 +2,7 @@ import fs from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { createHash } from 'node:crypto'
+import { serializePlaces } from './lib/place-compaction.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const GENERATED_DIR = path.join(ROOT, 'src', 'generated')
@@ -43,11 +44,14 @@ async function readMaybe(file) {
 
 async function expectedBuffer(filename) {
   const region = RESTAURANT_SHARDS[filename]
-  if (!region) return readMaybe(path.join(GENERATED_DIR, filename))
+  if (!region) {
+    const source = await readMaybe(path.join(GENERATED_DIR, filename))
+    return source && Buffer.from(serializePlaces(JSON.parse(source.toString('utf8'))))
+  }
   restaurantSourcePromise ??= fs.readFile(path.join(GENERATED_DIR, 'restaurants-osm.json'), 'utf8')
     .then((raw) => JSON.parse(raw))
   const restaurants = await restaurantSourcePromise
-  return Buffer.from(JSON.stringify(restaurants.filter((place) => place.region === region), null, 2))
+  return Buffer.from(serializePlaces(restaurants.filter((place) => place.region === region)))
 }
 
 async function compareFile(filename) {

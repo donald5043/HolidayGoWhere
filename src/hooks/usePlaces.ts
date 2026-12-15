@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import type { Place } from '../data'
-import { fetchPublicJson } from '../lib/fetchPublicJson'
+import { fetchPlaces } from '../lib/fetchPlaces'
 
 export function usePlaces() {
   const [places, setPlaces] = useState<Place[]>([])
@@ -9,7 +9,7 @@ export function usePlaces() {
 
   useEffect(() => {
     let active = true
-    fetchPublicJson<Place[]>('data/places-featured.json')
+    fetchPlaces('data/places-featured.json')
       .then((featured) => {
         if (!active) return
         setPlaces(featured)

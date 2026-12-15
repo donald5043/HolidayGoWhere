@@ -4,6 +4,7 @@ import type { Place, RescueSupply, WeatherSummary } from '../data'
 import { answerQuery, parseIntent, regionForCity, GREETING_CHIPS, GREETING_TEXT, type ConciergePick } from '../services/concierge'
 import { rescueSupplyToPlace } from '../hooks/useRescueSupplies'
 import { fetchPublicJson } from '../lib/fetchPublicJson'
+import { fetchPlaces } from '../lib/fetchPlaces'
 import { Mascot } from './Mascot'
 import { PlaceImage } from './PlaceCard'
 
@@ -108,7 +109,7 @@ export function ConciergeChat({ places, weather, userLocation, onClose, onOpenPl
 
   useEffect(() => {
     // 首頁 featured 資料集餐廳很少，補上精選餐廳讓「吃什麼」類問題有料可答
-    fetchPublicJson<Place[]>('data/restaurants-featured.json')
+    fetchPlaces('data/restaurants-featured.json')
       .then(setFeaturedRestaurants)
       .catch(() => {/* silent */})
   }, [])
@@ -193,7 +194,7 @@ export function ConciergeChat({ places, weather, userLocation, onClose, onOpenPl
     const askedRegion = preIntent.city ? regionForCity(preIntent.city) : null
     if (askedRegion && !regionPoolsRef.current.has(askedRegion)) {
       try {
-        const regionPlaces = await fetchPublicJson<Place[]>(`data/${REGION_FILES[askedRegion]}`)
+        const regionPlaces = await fetchPlaces(`data/${REGION_FILES[askedRegion]}`)
         regionPoolsRef.current.set(askedRegion, regionPlaces)
       } catch {
         regionPoolsRef.current.set(askedRegion, [])

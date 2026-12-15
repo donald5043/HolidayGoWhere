@@ -93,7 +93,7 @@ import { QMomHealthAdvisory } from './components/QMomHealthAdvisory'
 import { ConciergeChat } from './components/ConciergeChat'
 import { ConciergeFab } from './components/ConciergeFab'
 import { compactNumber } from './lib/format'
-import { fetchPublicJson } from './lib/fetchPublicJson'
+import { fetchPlaces } from './lib/fetchPlaces'
 import { trackActivity } from './lib/activityLog'
 import { getFreshnessInfo, isOfficialSource, scorePlaceSearch } from './lib/placeSearch'
 
@@ -288,19 +288,19 @@ const regionCenters: Record<RegionName, { lat: number; lng: number }> = {
 }
 
 const regionLoaders: Record<RegionName, () => Promise<Place[]>> = {
-  北部: () => fetchPublicJson<Place[]>('data/places-north.json'),
-  中部: () => fetchPublicJson<Place[]>('data/places-central.json'),
-  南部: () => fetchPublicJson<Place[]>('data/places-south.json'),
-  東部: () => fetchPublicJson<Place[]>('data/places-east.json'),
-  離島: () => fetchPublicJson<Place[]>('data/places-islands.json'),
+  北部: () => fetchPlaces('data/places-north.json'),
+  中部: () => fetchPlaces('data/places-central.json'),
+  南部: () => fetchPlaces('data/places-south.json'),
+  東部: () => fetchPlaces('data/places-east.json'),
+  離島: () => fetchPlaces('data/places-islands.json'),
 }
 
 const restaurantRegionLoaders: Record<RegionName, () => Promise<Place[]>> = {
-  北部: () => fetchPublicJson<Place[]>('data/restaurants-osm-north.json'),
-  中部: () => fetchPublicJson<Place[]>('data/restaurants-osm-central.json'),
-  南部: () => fetchPublicJson<Place[]>('data/restaurants-osm-south.json'),
-  東部: () => fetchPublicJson<Place[]>('data/restaurants-osm-east.json'),
-  離島: () => fetchPublicJson<Place[]>('data/restaurants-osm-islands.json'),
+  北部: () => fetchPlaces('data/restaurants-osm-north.json'),
+  中部: () => fetchPlaces('data/restaurants-osm-central.json'),
+  南部: () => fetchPlaces('data/restaurants-osm-south.json'),
+  東部: () => fetchPlaces('data/restaurants-osm-east.json'),
+  離島: () => fetchPlaces('data/restaurants-osm-islands.json'),
 }
 
 function distanceInKm(
