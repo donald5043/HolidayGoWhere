@@ -696,7 +696,7 @@
       "lat": 23.05529,
       "lng": 120.67691,
       "kind": "youtube",
-      "youtubeId": "4hYBht0EbD4",
+      "youtubeId": "a-Cc_VpHqdY",
       "pageUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0042331&uid=25686",
       "source": "交通部觀光署"
     },
@@ -708,16 +708,6 @@
       "kind": "youtube",
       "youtubeId": "ygvcl4e_OI0",
       "pageUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0042331&uid=25687",
-      "source": "交通部觀光署"
-    },
-    {
-      "id": "seed-twnet-25688",
-      "name": "諦願寺",
-      "lat": 23.00996,
-      "lng": 120.6388,
-      "kind": "youtube",
-      "youtubeId": "1IMPS7Ew_c0",
-      "pageUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0042331&uid=25688",
       "source": "交通部觀光署"
     },
     {

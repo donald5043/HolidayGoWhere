@@ -53,6 +53,20 @@ export function settingFor(name, text) {
   return settingFrom(indoorPattern.test(text), outdoorPattern.test(text))
 }
 
+// Malls and indoor play spots are rainy-day backups even when their description reads outdoor.
+const rainyTextPattern = /百貨|購物中心|商場|室內遊戲/
+
+/**
+ * Whether a place works as a rainy-day backup. A place named as a park, trail or other
+ * outdoor spot stays outdoor even when its description mentions a nearby mall or market,
+ * so only its name or its indoor setting can make it a backup.
+ */
+export function rainyDayFor(name, text, setting) {
+  if (setting !== '室外') return true
+  if (outdoorPattern.test(name) && !indoorPattern.test(name)) return false
+  return rainyTextPattern.test(text)
+}
+
 export function durationFor(visitMinutes, name, text) {
   const minutes = Number(visitMinutes)
   if (Number.isFinite(minutes) && minutes >= 300) return '一日'

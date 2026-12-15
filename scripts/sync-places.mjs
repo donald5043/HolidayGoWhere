@@ -8,7 +8,7 @@ import {
   matchFamilyOpenData,
   mergeFamilyAmenities,
 } from './family-open-data.mjs'
-import { categoryFor, durationFor, settingFor } from './place-classification.mjs'
+import { categoryFor, durationFor, rainyDayFor, settingFor } from './place-classification.mjs'
 import { fetchWithRetry } from './lib/resilient-sync.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
@@ -613,7 +613,7 @@ async function main() {
       sourceId: item.AttractionID,
       qualityScore: quality,
       updatedAt,
-      rainyDay: mall || setting !== '室外' || /百貨|購物中心|商場|室內遊戲/.test(text),
+      rainyDay: mall || rainyDayFor(name, text, setting),
       placeType: '景點',
       _rank: relevance * 10 + quality,
     })

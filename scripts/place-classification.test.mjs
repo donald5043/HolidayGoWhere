@@ -1,7 +1,7 @@
 // Run with: node --test scripts/place-classification.test.mjs
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import { categoryFor, durationFor, settingFor } from './place-classification.mjs'
+import { categoryFor, durationFor, rainyDayFor, settingFor } from './place-classification.mjs'
 
 test('forest recreation areas are outdoor nature outings, not rainy-day or animal spots', () => {
   const name = '知本國家森林遊樂區'
@@ -24,4 +24,19 @@ test('names and strong description words still decide indoor places and animal s
   assert.equal(settingFor('某景點', '室內展區與戶外步道'), '室內外')
   assert.equal(durationFor(null, '瑞芳夜市', '小吃'), '晚上')
   assert.equal(durationFor(360, '某景點', ''), '一日')
+})
+
+test('a park is not a rainy-day backup because its description mentions a mall or market', () => {
+  const name = '幸福公園'
+  const text = `${name} 共融遊戲場，地下為停車場，周邊有百貨商場。`
+  const setting = settingFor(name, text)
+  assert.equal(setting, '室外')
+  assert.equal(rainyDayFor(name, text, setting), false)
+})
+
+test('indoor settings and mall-like descriptions still make rainy-day backups', () => {
+  assert.equal(rainyDayFor('國立臺灣科學教育館', '', '室內'), true)
+  assert.equal(rainyDayFor('某景點', '室內展區與戶外步道', '室內外'), true)
+  assert.equal(rainyDayFor('CITYLINK南港店', '車站共構購物中心', '室外'), true)
+  assert.equal(rainyDayFor('某景點', '戶外草地', '室外'), false)
 })
