@@ -20,6 +20,7 @@ import { Mascot } from './Mascot'
 import { reasonFor } from '../lib/recommendationReason'
 import { PlaceImage } from './PlaceCard'
 import { QMomHealthAdvisory, type CdcStatus } from './QMomHealthAdvisory'
+import { TodayPick } from './TodayPick'
 
 const WeekendInteractionHub = lazy(() =>
   import('./WeekendInteractionHub').then((module) => ({ default: module.WeekendInteractionHub })),
@@ -307,6 +308,8 @@ export function TodayInspiration({
 
       {showDeferredSections ? (
         <Suspense fallback={<HomeDeferredSkeleton />}>
+          <TodayPick places={places} userLocation={userLocation} onOpenPlace={onOpenPlace} />
+
           <WeekendInteractionHub
             places={places}
             placesReady={places.length > 0}

@@ -7945,3 +7945,144 @@ body.map-expanded-lock .bottom-nav {
     bottom: 26px;
   }
 }
+
+/* 今天去哪最舒服 */
+.today-pick-list {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.today-pick-card {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  width: 100%;
+  padding: 16px 18px;
+  border: 1px solid rgba(45,74,69,0.09);
+  border-radius: 22px;
+  background: var(--color-surface);
+  box-shadow: var(--shadow-sm);
+  color: var(--color-text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.today-pick-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.today-pick-card:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.today-pick-rank {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--color-primary-soft);
+  color: var(--color-primary-dark);
+  font-weight: 800;
+}
+
+.today-pick-body {
+  display: grid;
+  flex: 1;
+  gap: 6px;
+  min-width: 0;
+}
+
+.today-pick-title {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.today-pick-title strong {
+  overflow-wrap: anywhere;
+  font-size: 17px;
+  line-height: 1.3;
+}
+
+.today-pick-score {
+  flex: none;
+  color: var(--color-secondary-dark);
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.today-pick-score small {
+  margin-left: 2px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.today-pick-reason {
+  color: var(--color-text-secondary);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.today-pick-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.today-pick-chips > span {
+  display: inline-flex;
+  gap: 4px;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--color-blue-soft);
+  color: var(--color-text-secondary);
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.today-pick-chips > .crowd-人少 { background: var(--color-green-soft); }
+.today-pick-chips > .crowd-普通 { background: var(--color-yellow-soft); }
+.today-pick-chips > .crowd-人多 { background: var(--color-primary-light); }
+
+.today-pick-loading {
+  padding: 18px;
+  border-radius: 22px;
+  background: var(--color-surface-soft);
+  color: var(--color-text-secondary);
+  font-size: 14px;
+}
+
+.today-pick-note {
+  margin: 14px 0 0;
+  color: var(--color-muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+@media (max-width: 640px) {
+  .today-pick-card {
+    gap: 10px;
+    padding: 14px;
+  }
+
+  .today-pick-rank {
+    width: 28px;
+    height: 28px;
+    font-size: 14px;
+  }
+
+  .today-pick-title strong {
+    font-size: 16px;
+  }
+}
