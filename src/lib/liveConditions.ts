@@ -18,9 +18,28 @@ const FORECAST_URL = 'https://api.open-meteo.com/v1/forecast'
 const AIR_URL = 'https://air-quality-api.open-meteo.com/v1/air-quality'
 const CACHE_TTL_MS = 30 * 60 * 1000
 
-/** 約 1 公里內視為同一點，減少重複查詢 */
+/** 約 1 公里內視為同一點，用來對應景點與結果 */
 export function pointKey(point: Point): string {
   return `${point.lat.toFixed(2)},${point.lng.toFixed(2)}`
+}
+
+// 查詢時再併成更粗的格點，減少 Open-Meteo 免費額度的用量：
+// 天氣模式解析度約 2~11 公里，用 0.05 度（約 5 公里）；空品模式約 45 公里，用 0.25 度。
+const WEATHER_GRID = 0.05
+const AIR_GRID = 0.25
+
+function snap(point: Point, grid: number): Point {
+  return { lat: Math.round(point.lat / grid) * grid, lng: Math.round(point.lng / grid) * grid }
+}
+
+function gridKey(point: Point): string {
+  return `${point.lat.toFixed(2)},${point.lng.toFixed(2)}`
+}
+
+function uniqueGrid(points: Point[], grid: number) {
+  const snapped = points.map((point) => snap(point, grid))
+  const unique = Array.from(new Map(snapped.map((point) => [gridKey(point), point])).values())
+  return { snapped, unique }
 }
 
 function asList(payload: unknown): HourlyPayload[] {
@@ -71,30 +90,73 @@ export type ConditionsResult = {
   fetchedAt: string
 }
 
-const cache = new Map<string, { at: number; result: ConditionsResult }>()
+const STORAGE_KEY = 'holiday-go-where:live-conditions'
+const memoryCache = new Map<string, { at: number; result: ConditionsResult }>()
+
+type StoredResult = { at: number; key: string; entries: [string, PlaceConditions][]; weatherOk: boolean; airOk: boolean; fetchedAt: string }
+
+function readStored(key: string): ConditionsResult | null {
+  try {
+    const raw = sessionStorage.getItem(STORAGE_KEY)
+    if (!raw) return null
+    const stored = JSON.parse(raw) as StoredResult
+    if (stored.key !== key || Date.now() - stored.at > CACHE_TTL_MS) return null
+    return { byPoint: new Map(stored.entries), weatherOk: stored.weatherOk, airOk: stored.airOk, fetchedAt: stored.fetchedAt }
+  } catch {
+    return null
+  }
+}
+
+function writeStored(key: string, result: ConditionsResult) {
+  try {
+    const stored: StoredResult = { at: Date.now(), key, entries: Array.from(result.byPoint.entries()), weatherOk: result.weatherOk, airOk: result.airOk, fetchedAt: result.fetchedAt }
+    sessionStorage.setItem(STORAGE_KEY, JSON.stringify(stored))
+  } catch {
+    // 無痕模式或容量滿了就只用記憶體快取
+  }
+}
+
+async function fetchWithRetry(url: URL, signal?: AbortSignal) {
+  try {
+    return await fetchJson(url, signal)
+  } catch (error) {
+    if (signal?.aborted) throw error
+    await new Promise((resolve) => setTimeout(resolve, 1500))
+    return fetchJson(url, signal)
+  }
+}
 
 export async function fetchLiveConditions(
   points: Point[],
   window: OutingWindow,
   signal?: AbortSignal,
 ): Promise<ConditionsResult> {
-  const unique = Array.from(new Map(points.map((point) => [pointKey(point), point])).values())
-  const cacheKey = `${window.dateKey}|${window.startHour}|${unique.map(pointKey).sort().join(';')}`
-  const cached = cache.get(cacheKey)
+  const places = Array.from(new Map(points.map((point) => [pointKey(point), point])).values())
+  const cacheKey = `${window.dateKey}|${window.startHour}|${places.map(pointKey).sort().join(';')}`
+  const cached = memoryCache.get(cacheKey)
   if (cached && Date.now() - cached.at < CACHE_TTL_MS) return cached.result
+  const stored = readStored(cacheKey)
+  if (stored) {
+    memoryCache.set(cacheKey, { at: Date.now(), result: stored })
+    return stored
+  }
 
+  const weatherGrid = uniqueGrid(places, WEATHER_GRID)
+  const airGrid = uniqueGrid(places, AIR_GRID)
   const [weather, air] = await Promise.allSettled([
-    fetchJson(buildUrl(FORECAST_URL, unique, 'precipitation_probability,temperature_2m'), signal),
-    fetchJson(buildUrl(AIR_URL, unique, 'us_aqi'), signal),
+    fetchWithRetry(buildUrl(FORECAST_URL, weatherGrid.unique, 'precipitation_probability,temperature_2m'), signal),
+    fetchWithRetry(buildUrl(AIR_URL, airGrid.unique, 'us_aqi'), signal),
   ])
   const weatherList = weather.status === 'fulfilled' ? asList(weather.value) : []
   const airList = air.status === 'fulfilled' ? asList(air.value) : []
+  const weatherByGrid = new Map(weatherGrid.unique.map((point, index) => [gridKey(point), weatherList[index]?.hourly]))
+  const airByGrid = new Map(airGrid.unique.map((point, index) => [gridKey(point), airList[index]?.hourly]))
 
   const byPoint = new Map<string, PlaceConditions>()
-  unique.forEach((point, index) => {
-    const w = weatherList[index]?.hourly
-    const a = airList[index]?.hourly
-    byPoint.set(pointKey(point), {
+  places.forEach((place, index) => {
+    const w = weatherByGrid.get(gridKey(weatherGrid.snapped[index]))
+    const a = airByGrid.get(gridKey(airGrid.snapped[index]))
+    byPoint.set(pointKey(place), {
       rainMax: maxInWindow(w?.time, w?.precipitation_probability, window),
       tempMax: maxInWindow(w?.time, w?.temperature_2m, window),
       aqiMax: maxInWindow(a?.time, a?.us_aqi, window),
@@ -103,10 +165,14 @@ export async function fetchLiveConditions(
 
   const result: ConditionsResult = {
     byPoint,
-    weatherOk: weatherList.length === unique.length,
-    airOk: airList.length === unique.length,
+    weatherOk: weatherList.length === weatherGrid.unique.length && weatherList.length > 0,
+    airOk: airList.length === airGrid.unique.length && airList.length > 0,
     fetchedAt: new Date().toISOString(),
   }
-  if (result.weatherOk || result.airOk) cache.set(cacheKey, { at: Date.now(), result })
+  // 兩邊都成功才快取，失敗的話下次開頁會再試
+  if (result.weatherOk && result.airOk) {
+    memoryCache.set(cacheKey, { at: Date.now(), result })
+    writeStored(cacheKey, result)
+  }
   return result
 }
