@@ -29,6 +29,8 @@ export type TodayPick = {
   crowd: { value: number; label: CrowdLevel }
   conditions: PlaceConditions
   reason: string
+  /** 同一句理由重複時可改用的其他說法 */
+  reasonOptions: string[]
 }
 
 export const WEIGHTS = { weather: 0.35, crowd: 0.3, air: 0.15, distance: 0.2 } as const
@@ -116,13 +118,19 @@ export function aqiLabel(aqi: number): string {
   return '不健康'
 }
 
-function buildReason(
+function placeFlavor(place: Place): string {
+  const highlight = place.highlights?.find((item) => item && item !== '雨天備案')
+  if (highlight) return `主打${highlight}`
+  return `${place.setting}・${place.duration}行程`
+}
+
+function buildReasons(
   place: Place,
   window: OutingWindow,
   dayType: DayType,
   crowd: CrowdLevel,
   conditions: PlaceConditions,
-): string {
+): string[] {
   const shelter = shelterOf(place)
   const { rainMax, aqiMax, tempMax } = conditions
   const parts: string[] = []
@@ -141,8 +149,14 @@ function buildReason(
   } else if (crowd === '人多' && dayType === 'long-holiday') {
     parts.push('連假人多，建議早點出門')
   }
-  if (!parts.length) parts.push(`${place.setting}・${place.duration}行程，${window.label}去剛剛好`)
-  return parts.slice(0, 2).join('，')
+  const flavor = placeFlavor(place)
+  if (!parts.length) return [`${flavor}，${window.label}去剛剛好`]
+  const options = [
+    parts.slice(0, 2).join('，'),
+    `${parts[0]}，${flavor}`,
+    `${flavor}，${parts[parts.length - 1]}`,
+  ]
+  return Array.from(new Set(options))
 }
 
 export function scoreTodayPick(
@@ -153,6 +167,7 @@ export function scoreTodayPick(
   const dayType = dayTypeOf(context.window.dateKey)
   const shelter = shelterOf(place)
   const crowd = estimateCrowd(place, dayType, conditions.rainMax)
+  const reasons = buildReasons(place, context.window, dayType, crowd.label, conditions)
   const distance = context.distanceKm === null ? 0.6 : Math.max(0, 1 - context.distanceKm / context.maxKm)
   const total =
     WEIGHTS.weather * weatherScore(shelter, conditions) +
@@ -165,7 +180,8 @@ export function scoreTodayPick(
     distanceKm: context.distanceKm,
     crowd,
     conditions,
-    reason: buildReason(place, context.window, dayType, crowd.label, conditions),
+    reason: reasons[0],
+    reasonOptions: reasons,
   }
 }
 
@@ -182,9 +198,16 @@ export function isTodayCandidate(place: Place, dateKey: string): boolean {
 }
 
 export function rankTodayPicks(picks: TodayPick[], limit = 3): TodayPick[] {
+  const used = new Set<string>()
   return [...picks]
     .sort((first, second) => second.score - first.score || (first.distanceKm ?? 0) - (second.distanceKm ?? 0))
     .slice(0, limit)
+    .map((pick) => {
+      // 前幾名理由常常一樣（同一場雨、同一個平日），換一句不重複的說法
+      const reason = pick.reasonOptions.find((option) => !used.has(option)) ?? pick.reason
+      used.add(reason)
+      return { ...pick, reason }
+    })
 }
 
 export function dayTypeText(dateKey: string): string {

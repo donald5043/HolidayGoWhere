@@ -120,6 +120,18 @@ describe('scoreTodayPick', () => {
     expect(dirty.score).toBeLessThan(clean.score)
   })
 
+  it('前幾名的理由不重複', () => {
+    const rainy = { rainMax: 70, tempMax: 22, aqiMax: 40 }
+    const museumA = place('a', { setting: '室內', category: '藝文美感', highlights: ['特展'] })
+    const museumB = place('b', { setting: '室內', category: '藝文美感', highlights: ['科學實驗'] })
+    const picks = rankTodayPicks([
+      scoreTodayPick(museumA, rainy, { window: saturday, distanceKm: 3, maxKm: 40 }),
+      scoreTodayPick(museumB, rainy, { window: saturday, distanceKm: 4, maxKm: 40 }),
+    ])
+    expect(picks[0].reason).not.toBe(picks[1].reason)
+    expect(picks[1].reason).toContain('科學實驗')
+  })
+
   it('沒有天氣資料仍能排序', () => {
     const pick = scoreTodayPick(outdoor, { rainMax: null, tempMax: null, aqiMax: null }, { window: saturday, distanceKm: null, maxKm: 40 })
     expect(pick.score).toBeGreaterThan(0)
