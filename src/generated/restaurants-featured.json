@@ -2168,6 +2168,112 @@
     }
   },
   {
+    "id": "Restaurant_A55000000A_002984",
+    "name": "關西鎮農會-燒仙草",
+    "region": "北部",
+    "city": "新竹縣",
+    "district": "關西鎮",
+    "ageMin": 0,
+    "ageMax": 12,
+    "setting": "室內",
+    "duration": "半日",
+    "category": "室內餐廳",
+    "rating": null,
+    "reviews": 0,
+    "priceLabel": "請查店家",
+    "address": "新竹縣關西鎮北山里高橋坑6號",
+    "hours": "星期一: 08:00 – 17:00星期二: 08:00 – 17:00星期三: 08:00 – 17:00星期四: 08:00 – 17:00星期五: 08:00 – 17:00…",
+    "lat": 24.80403,
+    "lng": 121.1625,
+    "image": "https://romantichakka.hakka.gov.tw/fapi/ArtPic?id=7176&w=1000",
+    "imageCandidates": [],
+    "accent": "#d88962",
+    "description": "現代人著重養身，藥膳具有豐富飲食、營養補給、調整體質等多重作用，藥膳仙草雞採用本土烏骨雞，掌握食材特性和效能，做出湯頭香醇，能增強體力有營養補給的效果，在享受美味的同時，兼具了養顏美容的功效。",
+    "highlights": [
+      "咖啡甜點",
+      "爸媽充電",
+      "雨天備案"
+    ],
+    "facilities": [
+      "出發前請確認設施"
+    ],
+    "familyAmenities": {
+      "accessibility": "notListed",
+      "ramp": "notListed",
+      "nursingRoom": "notListed",
+      "diaperTable": "confirmed",
+      "familyRestroom": "confirmed",
+      "parking": "notListed",
+      "strollerFriendly": "notListed",
+      "parkingInfo": "官方資料尚未提供停車資訊。",
+      "evidence": [
+        {
+          "amenities": [
+            "familyRestroom",
+            "diaperTable"
+          ],
+          "source": "全國公廁建檔資料",
+          "label": "關西鎮農會仙草加工廠-親子廁所",
+          "url": "https://data.gov.tw/dataset/30794",
+          "note": "親子廁所・尿布檯 1 組・距景點約 126 公尺"
+        }
+      ]
+    },
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%97%9C%E8%A5%BF%E9%8E%AE%E8%BE%B2%E6%9C%83-%E7%87%92%E4%BB%99%E8%8D%89%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E9%97%9C%E8%A5%BF%E9%8E%AE%E5%8C%97%E5%B1%B1%E9%87%8C%E9%AB%98%E6%A9%8B%E5%9D%916%E8%99%9F",
+    "sources": [
+      {
+        "type": "官方網站",
+        "label": "查看官方資訊",
+        "url": "https://www.kuanhsi.org.tw/"
+      },
+      {
+        "type": "Instagram",
+        "label": "查看 #關西鎮農會燒仙草",
+        "url": "https://www.instagram.com/explore/tags/%E9%97%9C%E8%A5%BF%E9%8E%AE%E8%BE%B2%E6%9C%83%E7%87%92%E4%BB%99%E8%8D%89/"
+      },
+      {
+        "type": "部落格",
+        "label": "搜尋親子遊記",
+        "url": "https://www.google.com/search?q=%E9%97%9C%E8%A5%BF%E9%8E%AE%E8%BE%B2%E6%9C%83-%E7%87%92%E4%BB%99%E8%8D%89%20%E8%A6%AA%E5%AD%90%20%E9%83%A8%E8%90%BD%E6%A0%BC"
+      }
+    ],
+    "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
+    "sourceId": "Restaurant_A55000000A_002984",
+    "qualityScore": 8,
+    "updatedAt": "2026-12-15T23:00:18+08:00",
+    "rainyDay": true,
+    "placeType": "餐飲",
+    "familyEvidence": [
+      {
+        "type": "familyRestroom",
+        "status": "nearby",
+        "distanceMeters": 126,
+        "source": "全國公廁建檔資料",
+        "label": "關西鎮農會仙草加工廠-親子廁所",
+        "url": "https://data.gov.tw/dataset/30794",
+        "note": "親子廁所・尿布檯 1 組・距景點約 126 公尺"
+      },
+      {
+        "type": "diaperTable",
+        "status": "nearby",
+        "distanceMeters": 126,
+        "source": "全國公廁建檔資料",
+        "label": "關西鎮農會仙草加工廠-親子廁所",
+        "url": "https://data.gov.tw/dataset/30794",
+        "note": "親子廁所・尿布檯 1 組・距景點約 126 公尺"
+      }
+    ],
+    "restaurantTier": "cafe_rainy_backup",
+    "qualityScoreV2": 100,
+    "completeness": {
+      "score": 67,
+      "missing": [
+        "票價資訊",
+        "詳細介紹"
+      ]
+    }
+  },
+  {
     "id": "Restaurant_A15011000H_000234",
     "name": "漁品軒",
     "region": "北部",
@@ -3887,86 +3993,6 @@
       "score": 83,
       "missing": [
         "票價資訊"
-      ]
-    }
-  },
-  {
-    "id": "Restaurant_A55000000A_002738",
-    "name": "土埆厝復古小館",
-    "region": "北部",
-    "city": "桃園市",
-    "district": "平鎮區",
-    "ageMin": 3,
-    "ageMax": 12,
-    "setting": "室內",
-    "duration": "半日",
-    "category": "室內餐廳",
-    "rating": null,
-    "reviews": 0,
-    "priceLabel": "請查店家",
-    "address": "桃園市平鎮區新安里東光路7號",
-    "hours": "星期一: 10:30 – 14:00, 16:30 – 20:30星期二: 休息星期三: 10:30 – 14:00, 16:30 – 20:30星期四: 10:30 – 14:0…",
-    "lat": 24.9194,
-    "lng": 121.257,
-    "image": "https://romantichakka.hakka.gov.tw/fapi/ArtPic?id=5990&w=1000",
-    "imageCandidates": [
-      "https://romantichakka.hakka.gov.tw/fapi/ArtPic?id=5991&w=1000",
-      "https://romantichakka.hakka.gov.tw/fapi/ArtPic?id=5992&w=1000",
-      "https://romantichakka.hakka.gov.tw/fapi/ArtPic?id=5993&w=1000"
-    ],
-    "accent": "#d88962",
-    "description": "土埆厝，復古式的鄉土陳設，傳承著客家人克勤、克儉飲食文化，傳統客家小炒、薑絲大腸、土鵝肉、鹽焗雞、客家燜筍、梅乾扣肉、客家媽媽手工湯圓、韭菜鵝腸、酸菜湯、福菜湯等，吃得到客家美食料理精髓。客家大封肉、紅燒豬腳、紅燒扣肉為店內限量供應，需提前預約，另外六、日還有招待客家粢粑喔!",
-    "highlights": [
-      "咖啡甜點",
-      "爸媽充電",
-      "雨天備案"
-    ],
-    "facilities": [
-      "出發前請確認設施"
-    ],
-    "familyAmenities": {
-      "accessibility": "notListed",
-      "ramp": "notListed",
-      "nursingRoom": "notListed",
-      "diaperTable": "notListed",
-      "familyRestroom": "notListed",
-      "parking": "notListed",
-      "strollerFriendly": "notListed",
-      "parkingInfo": "官方資料尚未提供停車資訊。",
-      "evidence": []
-    },
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%9C%9F%E5%9F%86%E5%8E%9D%E5%BE%A9%E5%8F%A4%E5%B0%8F%E9%A4%A8%20%E6%A1%83%E5%9C%92%E5%B8%82%E5%B9%B3%E9%8E%AE%E5%8D%80%E6%96%B0%E5%AE%89%E9%87%8C%E6%9D%B1%E5%85%89%E8%B7%AF7%E8%99%9F",
-    "sources": [
-      {
-        "type": "官方網站",
-        "label": "查看官方資訊",
-        "url": "https://www.facebook.com/Ada.restaurant/"
-      },
-      {
-        "type": "Instagram",
-        "label": "查看 #土埆厝復古小館",
-        "url": "https://www.instagram.com/explore/tags/%E5%9C%9F%E5%9F%86%E5%8E%9D%E5%BE%A9%E5%8F%A4%E5%B0%8F%E9%A4%A8/"
-      },
-      {
-        "type": "部落格",
-        "label": "搜尋親子遊記",
-        "url": "https://www.google.com/search?q=%E5%9C%9F%E5%9F%86%E5%8E%9D%E5%BE%A9%E5%8F%A4%E5%B0%8F%E9%A4%A8%20%E8%A6%AA%E5%AD%90%20%E9%83%A8%E8%90%BD%E6%A0%BC"
-      }
-    ],
-    "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
-    "sourceId": "Restaurant_A55000000A_002738",
-    "qualityScore": 10,
-    "updatedAt": "2026-12-15T23:00:18+08:00",
-    "rainyDay": true,
-    "placeType": "餐飲",
-    "familyEvidence": [],
-    "restaurantTier": "cafe_rainy_backup",
-    "qualityScoreV2": 100,
-    "completeness": {
-      "score": 67,
-      "missing": [
-        "票價資訊",
-        "親子設施"
       ]
     }
   },

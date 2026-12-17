@@ -57,9 +57,9 @@
             "diaperTable"
           ],
           "source": "全國公廁建檔資料",
-          "label": "飛牛休閒牧場-服務中心女廁",
+          "label": "飛牛休閒牧場服務中心-女廁",
           "url": "https://data.gov.tw/dataset/30794",
-          "note": "女廁所・尿布檯 1 組・距景點約 263 公尺"
+          "note": "女廁所・尿布檯 1 組・距景點約 83 公尺"
         }
       ]
     },
@@ -104,11 +104,11 @@
       {
         "type": "diaperTable",
         "status": "nearby",
-        "distanceMeters": 263,
+        "distanceMeters": 83,
         "source": "全國公廁建檔資料",
-        "label": "飛牛休閒牧場-服務中心女廁",
+        "label": "飛牛休閒牧場服務中心-女廁",
         "url": "https://data.gov.tw/dataset/30794",
-        "note": "女廁所・尿布檯 1 組・距景點約 263 公尺"
+        "note": "女廁所・尿布檯 1 組・距景點約 83 公尺"
       }
     ],
     "qualityScoreV2": 100,
@@ -155,7 +155,7 @@
       "ramp": "notListed",
       "nursingRoom": "confirmed",
       "diaperTable": "notListed",
-      "familyRestroom": "notListed",
+      "familyRestroom": "confirmed",
       "parking": "notListed",
       "strollerFriendly": "notListed",
       "parkingInfo": "官方資料尚未提供停車資訊。",
@@ -171,12 +171,13 @@
         },
         {
           "amenities": [
-            "accessibility"
+            "accessibility",
+            "familyRestroom"
           ],
           "source": "全國公廁建檔資料",
-          "label": "陽明山國家公園遊客服務中心無障礙",
+          "label": "陽明山國家公園小油坑地質景觀區無障礙廁所",
           "url": "https://data.gov.tw/dataset/30794",
-          "note": "無障礙廁所・距景點約 107 公尺"
+          "note": "親子廁所・距景點約 95 公尺"
         }
       ]
     },
@@ -216,11 +217,20 @@
       {
         "type": "accessibility",
         "status": "nearby",
-        "distanceMeters": 107,
+        "distanceMeters": 95,
         "source": "全國公廁建檔資料",
-        "label": "陽明山國家公園遊客服務中心無障礙",
+        "label": "陽明山國家公園小油坑地質景觀區無障礙廁所",
         "url": "https://data.gov.tw/dataset/30794",
-        "note": "無障礙廁所・距景點約 107 公尺"
+        "note": "親子廁所・距景點約 95 公尺"
+      },
+      {
+        "type": "familyRestroom",
+        "status": "nearby",
+        "distanceMeters": 95,
+        "source": "全國公廁建檔資料",
+        "label": "陽明山國家公園小油坑地質景觀區無障礙廁所",
+        "url": "https://data.gov.tw/dataset/30794",
+        "note": "親子廁所・距景點約 95 公尺"
       }
     ],
     "qualityScoreV2": 100,
@@ -856,7 +866,7 @@
           "source": "全國公廁建檔資料",
           "label": "暖暖運動公園-遊客中心-無障礙廁所",
           "url": "https://data.gov.tw/dataset/30794",
-          "note": "無障礙廁所・距景點約 46 公尺"
+          "note": "無障礙廁所・距景點約 37 公尺"
         }
       ]
     },
@@ -883,11 +893,11 @@
       {
         "type": "accessibility",
         "status": "nearby",
-        "distanceMeters": 46,
+        "distanceMeters": 37,
         "source": "全國公廁建檔資料",
         "label": "暖暖運動公園-遊客中心-無障礙廁所",
         "url": "https://data.gov.tw/dataset/30794",
-        "note": "無障礙廁所・距景點約 46 公尺"
+        "note": "無障礙廁所・距景點約 37 公尺"
       }
     ],
     "qualityScoreV2": 100,
@@ -1892,11 +1902,11 @@
       "停車場"
     ],
     "familyAmenities": {
-      "accessibility": "confirmed",
+      "accessibility": "notListed",
       "ramp": "notListed",
       "nursingRoom": "confirmed",
       "diaperTable": "confirmed",
-      "familyRestroom": "notListed",
+      "familyRestroom": "confirmed",
       "parking": "confirmed",
       "strollerFriendly": "notListed",
       "parkingInfo": "於高架橋中央左轉銅鑼外環道(台13省道)->直行約3.5公里->銅鑼科學園區->直行1.5公里->由道路右側進入本中心洽公停車場P2車道口。車位與費用請出發前確認。",
@@ -1912,13 +1922,13 @@
         },
         {
           "amenities": [
-            "accessibility",
+            "familyRestroom",
             "diaperTable"
           ],
           "source": "全國公廁建檔資料",
-          "label": "臺灣客家文化館-遊客中心無障礙廁",
+          "label": "臺灣客家文化館-哺乳室親子廁",
           "url": "https://data.gov.tw/dataset/30794",
-          "note": "無障礙廁所・尿布檯 1 組・距景點約 54 公尺"
+          "note": "親子廁所・尿布檯 1 組・距景點約 88 公尺"
         }
       ]
     },
@@ -1961,22 +1971,22 @@
         "note": "苗栗縣銅鑼鄉九湖村銅科南路6號1樓 | (家特色產業展售區旁)・週一及週三至週日 | 9:00~17:00（週二公休）"
       },
       {
-        "type": "accessibility",
+        "type": "familyRestroom",
         "status": "nearby",
-        "distanceMeters": 54,
+        "distanceMeters": 88,
         "source": "全國公廁建檔資料",
-        "label": "臺灣客家文化館-遊客中心無障礙廁",
+        "label": "臺灣客家文化館-哺乳室親子廁",
         "url": "https://data.gov.tw/dataset/30794",
-        "note": "無障礙廁所・尿布檯 1 組・距景點約 54 公尺"
+        "note": "親子廁所・尿布檯 1 組・距景點約 88 公尺"
       },
       {
         "type": "diaperTable",
         "status": "nearby",
-        "distanceMeters": 54,
+        "distanceMeters": 88,
         "source": "全國公廁建檔資料",
-        "label": "臺灣客家文化館-遊客中心無障礙廁",
+        "label": "臺灣客家文化館-哺乳室親子廁",
         "url": "https://data.gov.tw/dataset/30794",
-        "note": "無障礙廁所・尿布檯 1 組・距景點約 54 公尺"
+        "note": "親子廁所・尿布檯 1 組・距景點約 88 公尺"
       }
     ],
     "qualityScoreV2": 100,
@@ -3782,7 +3792,7 @@
       "accessibility": "notListed",
       "ramp": "notListed",
       "nursingRoom": "notListed",
-      "diaperTable": "confirmed",
+      "diaperTable": "notListed",
       "familyRestroom": "confirmed",
       "parking": "confirmed",
       "strollerFriendly": "notListed",
@@ -3790,13 +3800,12 @@
       "evidence": [
         {
           "amenities": [
-            "familyRestroom",
-            "diaperTable"
+            "familyRestroom"
           ],
           "source": "全國公廁建檔資料",
-          "label": "苗栗市貓裏喵親子公園-親子廁",
+          "label": "貓裏喵親子公園-男廁",
           "url": "https://data.gov.tw/dataset/30794",
-          "note": "親子廁所・尿布檯 1 組・距景點約 107 公尺"
+          "note": "男廁所・距景點約 107 公尺"
         }
       ]
     },
@@ -3825,18 +3834,9 @@
         "status": "nearby",
         "distanceMeters": 107,
         "source": "全國公廁建檔資料",
-        "label": "苗栗市貓裏喵親子公園-親子廁",
+        "label": "貓裏喵親子公園-男廁",
         "url": "https://data.gov.tw/dataset/30794",
-        "note": "親子廁所・尿布檯 1 組・距景點約 107 公尺"
-      },
-      {
-        "type": "diaperTable",
-        "status": "nearby",
-        "distanceMeters": 107,
-        "source": "全國公廁建檔資料",
-        "label": "苗栗市貓裏喵親子公園-親子廁",
-        "url": "https://data.gov.tw/dataset/30794",
-        "note": "親子廁所・尿布檯 1 組・距景點約 107 公尺"
+        "note": "男廁所・距景點約 107 公尺"
       }
     ],
     "qualityScoreV2": 100,
@@ -3906,9 +3906,9 @@
             "diaperTable"
           ],
           "source": "全國公廁建檔資料",
-          "label": "西湖渡假村維多利亞館-女廁",
+          "label": "西湖渡假村叢林生態館-女廁",
           "url": "https://data.gov.tw/dataset/30794",
-          "note": "女廁所・尿布檯 1 組・距景點約 116 公尺"
+          "note": "女廁所・尿布檯 1 組・距景點約 115 公尺"
         }
       ]
     },
@@ -3953,11 +3953,11 @@
       {
         "type": "diaperTable",
         "status": "nearby",
-        "distanceMeters": 116,
+        "distanceMeters": 115,
         "source": "全國公廁建檔資料",
-        "label": "西湖渡假村維多利亞館-女廁",
+        "label": "西湖渡假村叢林生態館-女廁",
         "url": "https://data.gov.tw/dataset/30794",
-        "note": "女廁所・尿布檯 1 組・距景點約 116 公尺"
+        "note": "女廁所・尿布檯 1 組・距景點約 115 公尺"
       }
     ],
     "qualityScoreV2": 100,
@@ -6769,24 +6769,23 @@
       "出發前請確認設施"
     ],
     "familyAmenities": {
-      "accessibility": "notListed",
+      "accessibility": "confirmed",
       "ramp": "notListed",
       "nursingRoom": "notListed",
-      "diaperTable": "confirmed",
-      "familyRestroom": "confirmed",
+      "diaperTable": "notListed",
+      "familyRestroom": "notListed",
       "parking": "notListed",
       "strollerFriendly": "notListed",
       "parkingInfo": "官方資料尚未提供停車資訊。",
       "evidence": [
         {
           "amenities": [
-            "familyRestroom",
-            "diaperTable"
+            "accessibility"
           ],
           "source": "全國公廁建檔資料",
-          "label": "南寮運動公園停車場旁親子廁所",
+          "label": "南寮運動公園停車場旁無障礙廁所",
           "url": "https://data.gov.tw/dataset/30794",
-          "note": "親子廁所・尿布檯 1 組・距景點約 152 公尺"
+          "note": "無障礙廁所・距景點約 152 公尺"
         }
       ]
     },
@@ -6816,22 +6815,13 @@
     "placeType": "景點",
     "familyEvidence": [
       {
-        "type": "familyRestroom",
+        "type": "accessibility",
         "status": "nearby",
         "distanceMeters": 152,
         "source": "全國公廁建檔資料",
-        "label": "南寮運動公園停車場旁親子廁所",
+        "label": "南寮運動公園停車場旁無障礙廁所",
         "url": "https://data.gov.tw/dataset/30794",
-        "note": "親子廁所・尿布檯 1 組・距景點約 152 公尺"
-      },
-      {
-        "type": "diaperTable",
-        "status": "nearby",
-        "distanceMeters": 152,
-        "source": "全國公廁建檔資料",
-        "label": "南寮運動公園停車場旁親子廁所",
-        "url": "https://data.gov.tw/dataset/30794",
-        "note": "親子廁所・尿布檯 1 組・距景點約 152 公尺"
+        "note": "無障礙廁所・距景點約 152 公尺"
       }
     ],
     "qualityScoreV2": 100,
@@ -11306,7 +11296,7 @@
           "source": "全國公廁建檔資料",
           "label": "野柳地質公園(出口)-無障礙廁所",
           "url": "https://data.gov.tw/dataset/30794",
-          "note": "無障礙廁所・距景點約 3 公尺"
+          "note": "無障礙廁所・距景點約 282 公尺"
         }
       ]
     },
@@ -11338,11 +11328,11 @@
       {
         "type": "accessibility",
         "status": "nearby",
-        "distanceMeters": 3,
+        "distanceMeters": 282,
         "source": "全國公廁建檔資料",
         "label": "野柳地質公園(出口)-無障礙廁所",
         "url": "https://data.gov.tw/dataset/30794",
-        "note": "無障礙廁所・距景點約 3 公尺"
+        "note": "無障礙廁所・距景點約 282 公尺"
       }
     ],
     "qualityScoreV2": 100,
@@ -11701,7 +11691,7 @@
       "accessibility": "confirmed",
       "ramp": "notListed",
       "nursingRoom": "confirmed",
-      "diaperTable": "confirmed",
+      "diaperTable": "notListed",
       "familyRestroom": "notListed",
       "parking": "notListed",
       "strollerFriendly": "notListed",
@@ -11718,13 +11708,12 @@
         },
         {
           "amenities": [
-            "accessibility",
-            "diaperTable"
+            "accessibility"
           ],
           "source": "全國公廁建檔資料",
-          "label": "臺南都會公園辦公室東側無障礙廁",
+          "label": "臺南都會公園辦公室西側無障礙廁",
           "url": "https://data.gov.tw/dataset/30794",
-          "note": "無障礙廁所・尿布檯 1 組・距景點約 95 公尺"
+          "note": "無障礙廁所・距景點約 95 公尺"
         }
       ]
     },
@@ -11761,18 +11750,9 @@
         "status": "nearby",
         "distanceMeters": 95,
         "source": "全國公廁建檔資料",
-        "label": "臺南都會公園辦公室東側無障礙廁",
+        "label": "臺南都會公園辦公室西側無障礙廁",
         "url": "https://data.gov.tw/dataset/30794",
-        "note": "無障礙廁所・尿布檯 1 組・距景點約 95 公尺"
-      },
-      {
-        "type": "diaperTable",
-        "status": "nearby",
-        "distanceMeters": 95,
-        "source": "全國公廁建檔資料",
-        "label": "臺南都會公園辦公室東側無障礙廁",
-        "url": "https://data.gov.tw/dataset/30794",
-        "note": "無障礙廁所・尿布檯 1 組・距景點約 95 公尺"
+        "note": "無障礙廁所・距景點約 95 公尺"
       }
     ],
     "qualityScoreV2": 100,
@@ -11917,10 +11897,10 @@
       "出發前請確認設施"
     ],
     "familyAmenities": {
-      "accessibility": "confirmed",
+      "accessibility": "notListed",
       "ramp": "notListed",
       "nursingRoom": "confirmed",
-      "diaperTable": "confirmed",
+      "diaperTable": "notListed",
       "familyRestroom": "notListed",
       "parking": "notListed",
       "strollerFriendly": "notListed",
@@ -11934,16 +11914,6 @@
           "label": "國立海洋科技博物館 | 一.主題館*8 | 二.海洋劇場館*2 | 三.區域探索館*1 | 四.潮境智能海洋館*2",
           "url": "https://data.gov.tw/dataset/23750",
           "note": "基隆市中正區北寧路367號一.1樓(2間)、3樓(2間)、 5樓(1間)、7樓(1間)、行政中心3樓(1間)、教育中心1樓(1間) | 二.1、2樓 | 三.3樓・週二至週日09:00~17:00"
-        },
-        {
-          "amenities": [
-            "accessibility",
-            "diaperTable"
-          ],
-          "source": "全國公廁建檔資料",
-          "label": "國立海洋科技博物館-區域探索館停車場-無障礙廁所",
-          "url": "https://data.gov.tw/dataset/30794",
-          "note": "無障礙廁所・尿布檯 1 組・距景點約 117 公尺"
         }
       ]
     },
@@ -11979,24 +11949,6 @@
         "label": "國立海洋科技博物館 | 一.主題館*8 | 二.海洋劇場館*2 | 三.區域探索館*1 | 四.潮境智能海洋館*2",
         "url": "https://data.gov.tw/dataset/23750",
         "note": "基隆市中正區北寧路367號一.1樓(2間)、3樓(2間)、 5樓(1間)、7樓(1間)、行政中心3樓(1間)、教育中心1樓(1間) | 二.1、2樓 | 三.3樓・週二至週日09:00~17:00"
-      },
-      {
-        "type": "accessibility",
-        "status": "nearby",
-        "distanceMeters": 117,
-        "source": "全國公廁建檔資料",
-        "label": "國立海洋科技博物館-區域探索館停車場-無障礙廁所",
-        "url": "https://data.gov.tw/dataset/30794",
-        "note": "無障礙廁所・尿布檯 1 組・距景點約 117 公尺"
-      },
-      {
-        "type": "diaperTable",
-        "status": "nearby",
-        "distanceMeters": 117,
-        "source": "全國公廁建檔資料",
-        "label": "國立海洋科技博物館-區域探索館停車場-無障礙廁所",
-        "url": "https://data.gov.tw/dataset/30794",
-        "note": "無障礙廁所・尿布檯 1 組・距景點約 117 公尺"
       }
     ],
     "qualityScoreV2": 100,
@@ -14730,6 +14682,107 @@
     }
   },
   {
+    "id": "Attraction_376440000A_000170",
+    "name": "關西鎮農會仙草加工廠",
+    "region": "北部",
+    "city": "新竹縣",
+    "district": "關西鎮",
+    "ageMin": 3,
+    "ageMax": 12,
+    "setting": "室內",
+    "duration": "半日",
+    "category": "農場體驗",
+    "rating": null,
+    "reviews": 0,
+    "priceLabel": "請查官網",
+    "address": "新竹縣關西鎮北山里10鄰高橋坑6號",
+    "hours": "請至官方網站確認",
+    "lat": 24.8033546448461,
+    "lng": 121.16267925539,
+    "image": "https://travel.hsinchu.gov.tw/admin/Content/Upload/image/20250212/6689b1af-ed94-40a2-9a96-4e4f117cea99.jpg",
+    "imageCandidates": [],
+    "accent": "#68b984",
+    "description": "關西鎮因仙草產業蓬勃發展，讓逐漸沒落的農業生產重新找到具特色的發展契機，成為台灣仙草的代表產地。仙草不僅廣泛栽種於新竹縣關西鎮、芎林鄉，還延伸至苗栗縣銅鑼、三義，桃園市新屋，以及花蓮縣鳳林等地。其中，關西鎮擁有全台最大的仙草種植面積，加上桃園農業改良場的技術指導，不斷改進加工工法，研發出多樣化的仙草產品，讓傳統產業轉型升級。仙草是一種外型似薄荷葉、小巧翠綠、…",
+    "highlights": [
+      "農場體驗",
+      "親近自然",
+      "動手玩"
+    ],
+    "facilities": [
+      "出發前請確認設施"
+    ],
+    "familyAmenities": {
+      "accessibility": "notListed",
+      "ramp": "notListed",
+      "nursingRoom": "notListed",
+      "diaperTable": "confirmed",
+      "familyRestroom": "confirmed",
+      "parking": "notListed",
+      "strollerFriendly": "notListed",
+      "parkingInfo": "官方資料尚未提供停車資訊。",
+      "evidence": [
+        {
+          "amenities": [
+            "familyRestroom",
+            "diaperTable"
+          ],
+          "source": "全國公廁建檔資料",
+          "label": "關西鎮農會仙草加工廠-親子廁所",
+          "url": "https://data.gov.tw/dataset/30794",
+          "note": "親子廁所・尿布檯 1 組・距景點約 53 公尺"
+        }
+      ]
+    },
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%97%9C%E8%A5%BF%E9%8E%AE%E8%BE%B2%E6%9C%83%E4%BB%99%E8%8D%89%E5%8A%A0%E5%B7%A5%E5%BB%A0%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E9%97%9C%E8%A5%BF%E9%8E%AE%E5%8C%97%E5%B1%B1%E9%87%8C10%E9%84%B0%E9%AB%98%E6%A9%8B%E5%9D%916%E8%99%9F",
+    "sources": [
+      {
+        "type": "Instagram",
+        "label": "查看 #關西鎮農會仙草加工廠",
+        "url": "https://www.instagram.com/explore/tags/%E9%97%9C%E8%A5%BF%E9%8E%AE%E8%BE%B2%E6%9C%83%E4%BB%99%E8%8D%89%E5%8A%A0%E5%B7%A5%E5%BB%A0/"
+      },
+      {
+        "type": "部落格",
+        "label": "搜尋親子遊記",
+        "url": "https://www.google.com/search?q=%E9%97%9C%E8%A5%BF%E9%8E%AE%E8%BE%B2%E6%9C%83%E4%BB%99%E8%8D%89%E5%8A%A0%E5%B7%A5%E5%BB%A0%20%E8%A6%AA%E5%AD%90%20%E9%83%A8%E8%90%BD%E6%A0%BC"
+      }
+    ],
+    "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
+    "sourceId": "Attraction_376440000A_000170",
+    "qualityScore": 11,
+    "updatedAt": "2026-08-04T03:23:06+08:00",
+    "rainyDay": true,
+    "placeType": "景點",
+    "familyEvidence": [
+      {
+        "type": "familyRestroom",
+        "status": "nearby",
+        "distanceMeters": 53,
+        "source": "全國公廁建檔資料",
+        "label": "關西鎮農會仙草加工廠-親子廁所",
+        "url": "https://data.gov.tw/dataset/30794",
+        "note": "親子廁所・尿布檯 1 組・距景點約 53 公尺"
+      },
+      {
+        "type": "diaperTable",
+        "status": "nearby",
+        "distanceMeters": 53,
+        "source": "全國公廁建檔資料",
+        "label": "關西鎮農會仙草加工廠-親子廁所",
+        "url": "https://data.gov.tw/dataset/30794",
+        "note": "親子廁所・尿布檯 1 組・距景點約 53 公尺"
+      }
+    ],
+    "qualityScoreV2": 100,
+    "completeness": {
+      "score": 50,
+      "missing": [
+        "官方網站",
+        "明確開放時間",
+        "票價資訊"
+      ]
+    }
+  },
+  {
     "id": "Attraction_376580000A_000064",
     "name": "竹光國民運動中心",
     "region": "北部",
@@ -15529,7 +15582,7 @@
       "出發前請確認設施"
     ],
     "familyAmenities": {
-      "accessibility": "confirmed",
+      "accessibility": "notListed",
       "ramp": "notListed",
       "nursingRoom": "confirmed",
       "diaperTable": "confirmed",
@@ -15549,13 +15602,12 @@
         },
         {
           "amenities": [
-            "accessibility",
             "diaperTable"
           ],
           "source": "全國公廁建檔資料",
-          "label": "林業及自然保育署屏東分署雙流國家森林遊樂區-森林教室公廁(無障礙及性別友善)",
+          "label": "林業及自然保育署屏東分署雙流國家森林遊樂區-森林教室公廁(女廁所)",
           "url": "https://data.gov.tw/dataset/30794",
-          "note": "性別友善廁所・尿布檯 1 組・距景點約 748 公尺"
+          "note": "女廁所・尿布檯 1 組・距景點約 748 公尺"
         }
       ]
     },
@@ -15593,22 +15645,13 @@
         "note": "屏東縣獅子鄉丹路村丹路2巷23號・週一~週日0800-1700"
       },
       {
-        "type": "accessibility",
-        "status": "nearby",
-        "distanceMeters": 748,
-        "source": "全國公廁建檔資料",
-        "label": "林業及自然保育署屏東分署雙流國家森林遊樂區-森林教室公廁(無障礙及性別友善)",
-        "url": "https://data.gov.tw/dataset/30794",
-        "note": "性別友善廁所・尿布檯 1 組・距景點約 748 公尺"
-      },
-      {
         "type": "diaperTable",
         "status": "nearby",
         "distanceMeters": 748,
         "source": "全國公廁建檔資料",
-        "label": "林業及自然保育署屏東分署雙流國家森林遊樂區-森林教室公廁(無障礙及性別友善)",
+        "label": "林業及自然保育署屏東分署雙流國家森林遊樂區-森林教室公廁(女廁所)",
         "url": "https://data.gov.tw/dataset/30794",
-        "note": "性別友善廁所・尿布檯 1 組・距景點約 748 公尺"
+        "note": "女廁所・尿布檯 1 組・距景點約 748 公尺"
       }
     ],
     "qualityScoreV2": 100,
@@ -15886,9 +15929,9 @@
             "diaperTable"
           ],
           "source": "全國公廁建檔資料",
-          "label": "國立臺灣圖書館B3停車場-男廁",
+          "label": "國立臺灣圖書館B3停車場-女廁",
           "url": "https://data.gov.tw/dataset/30794",
-          "note": "男廁所・尿布檯 1 組・距景點約 31 公尺"
+          "note": "女廁所・尿布檯 1 組・距景點約 31 公尺"
         }
       ]
     },
@@ -15930,9 +15973,9 @@
         "status": "nearby",
         "distanceMeters": 31,
         "source": "全國公廁建檔資料",
-        "label": "國立臺灣圖書館B3停車場-男廁",
+        "label": "國立臺灣圖書館B3停車場-女廁",
         "url": "https://data.gov.tw/dataset/30794",
-        "note": "男廁所・尿布檯 1 組・距景點約 31 公尺"
+        "note": "女廁所・尿布檯 1 組・距景點約 31 公尺"
       }
     ],
     "qualityScoreV2": 100,
@@ -17215,9 +17258,9 @@
             "diaperTable"
           ],
           "source": "全國公廁建檔資料",
-          "label": "三義木雕博物館(館外)-性別友善廁",
+          "label": "三義木雕博物館(一樓)-性別友善廁",
           "url": "https://data.gov.tw/dataset/30794",
-          "note": "性別友善廁所・尿布檯 1 組・距景點約 15 公尺"
+          "note": "性別友善廁所・尿布檯 1 組・距景點約 13 公尺"
         }
       ]
     },
@@ -17262,11 +17305,11 @@
       {
         "type": "diaperTable",
         "status": "nearby",
-        "distanceMeters": 15,
+        "distanceMeters": 13,
         "source": "全國公廁建檔資料",
-        "label": "三義木雕博物館(館外)-性別友善廁",
+        "label": "三義木雕博物館(一樓)-性別友善廁",
         "url": "https://data.gov.tw/dataset/30794",
-        "note": "性別友善廁所・尿布檯 1 組・距景點約 15 公尺"
+        "note": "性別友善廁所・尿布檯 1 組・距景點約 13 公尺"
       }
     ],
     "qualityScoreV2": 100,
@@ -17792,7 +17835,7 @@
           "source": "全國公廁建檔資料",
           "label": "十分瀑布公園觀景台-無障礙廁所",
           "url": "https://data.gov.tw/dataset/30794",
-          "note": "無障礙廁所・尿布檯 1 組・距景點約 153 公尺"
+          "note": "無障礙廁所・尿布檯 1 組・距景點約 22 公尺"
         }
       ]
     },
@@ -17824,20 +17867,20 @@
       {
         "type": "accessibility",
         "status": "nearby",
-        "distanceMeters": 153,
+        "distanceMeters": 22,
         "source": "全國公廁建檔資料",
         "label": "十分瀑布公園觀景台-無障礙廁所",
         "url": "https://data.gov.tw/dataset/30794",
-        "note": "無障礙廁所・尿布檯 1 組・距景點約 153 公尺"
+        "note": "無障礙廁所・尿布檯 1 組・距景點約 22 公尺"
       },
       {
         "type": "diaperTable",
         "status": "nearby",
-        "distanceMeters": 153,
+        "distanceMeters": 22,
         "source": "全國公廁建檔資料",
         "label": "十分瀑布公園觀景台-無障礙廁所",
         "url": "https://data.gov.tw/dataset/30794",
-        "note": "無障礙廁所・尿布檯 1 組・距景點約 153 公尺"
+        "note": "無障礙廁所・尿布檯 1 組・距景點約 22 公尺"
       }
     ],
     "qualityScoreV2": 100,
@@ -18150,107 +18193,6 @@
         "label": "東管處成功海濱公園無障礙廁",
         "url": "https://data.gov.tw/dataset/30794",
         "note": "無障礙廁所・尿布檯 1 組・距景點約 237 公尺"
-      }
-    ],
-    "qualityScoreV2": 100,
-    "completeness": {
-      "score": 50,
-      "missing": [
-        "官方網站",
-        "明確開放時間",
-        "票價資訊"
-      ]
-    }
-  },
-  {
-    "id": "Attraction_371020000A_000481",
-    "name": "東林海濱公園",
-    "region": "離島",
-    "city": "金門縣",
-    "district": "烈嶼鄉",
-    "ageMin": 3,
-    "ageMax": 12,
-    "setting": "室外",
-    "duration": "半日",
-    "category": "自然放電",
-    "rating": null,
-    "reviews": 0,
-    "priceLabel": "請查官網",
-    "address": "金門縣烈嶼鄉東林村",
-    "hours": "請至官方網站確認",
-    "lat": 24.42508,
-    "lng": 118.25177,
-    "image": "https://kinmen.travel/image/33579/640x480",
-    "imageCandidates": [],
-    "accent": "#42b883",
-    "description": "東林海濱公園前方的金色沙灘，原本和所有金門海域沙灘一樣，佈滿地雷與軌條砦，如今兩岸緊張關係趨緩，當年這些軍事防衛設施已經拆除，東林聚落東南海濱的這片優質的金色沙灘，是遊客看海踏浪的好去處，乾淨無污染，成為小金門一大吸引力。",
-    "highlights": [
-      "戶外散步",
-      "自然觀察",
-      "親子放電"
-    ],
-    "facilities": [
-      "出發前請確認設施"
-    ],
-    "familyAmenities": {
-      "accessibility": "confirmed",
-      "ramp": "notListed",
-      "nursingRoom": "notListed",
-      "diaperTable": "confirmed",
-      "familyRestroom": "notListed",
-      "parking": "notListed",
-      "strollerFriendly": "notListed",
-      "parkingInfo": "官方資料尚未提供停車資訊。",
-      "evidence": [
-        {
-          "amenities": [
-            "accessibility",
-            "diaperTable"
-          ],
-          "source": "全國公廁建檔資料",
-          "label": "東林海濱公園無障礙廁所",
-          "url": "https://data.gov.tw/dataset/30794",
-          "note": "無障礙廁所・尿布檯 1 組・距景點約 73 公尺"
-        }
-      ]
-    },
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E6%9E%97%E6%B5%B7%E6%BF%B1%E5%85%AC%E5%9C%92%20%E9%87%91%E9%96%80%E7%B8%A3%E7%83%88%E5%B6%BC%E9%84%89%E6%9D%B1%E6%9E%97%E6%9D%91",
-    "sources": [
-      {
-        "type": "Instagram",
-        "label": "查看 #東林海濱公園",
-        "url": "https://www.instagram.com/explore/tags/%E6%9D%B1%E6%9E%97%E6%B5%B7%E6%BF%B1%E5%85%AC%E5%9C%92/"
-      },
-      {
-        "type": "部落格",
-        "label": "搜尋親子遊記",
-        "url": "https://www.google.com/search?q=%E6%9D%B1%E6%9E%97%E6%B5%B7%E6%BF%B1%E5%85%AC%E5%9C%92%20%E8%A6%AA%E5%AD%90%20%E9%83%A8%E8%90%BD%E6%A0%BC"
-      }
-    ],
-    "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
-    "sourceId": "Attraction_371020000A_000481",
-    "qualityScore": 11,
-    "updatedAt": "2024-06-17T09:09:04+08:00",
-    "rainyDay": false,
-    "placeType": "景點",
-    "familyEvidence": [
-      {
-        "type": "accessibility",
-        "status": "nearby",
-        "distanceMeters": 73,
-        "source": "全國公廁建檔資料",
-        "label": "東林海濱公園無障礙廁所",
-        "url": "https://data.gov.tw/dataset/30794",
-        "note": "無障礙廁所・尿布檯 1 組・距景點約 73 公尺"
-      },
-      {
-        "type": "diaperTable",
-        "status": "nearby",
-        "distanceMeters": 73,
-        "source": "全國公廁建檔資料",
-        "label": "東林海濱公園無障礙廁所",
-        "url": "https://data.gov.tw/dataset/30794",
-        "note": "無障礙廁所・尿布檯 1 組・距景點約 73 公尺"
       }
     ],
     "qualityScoreV2": 100,
@@ -22222,7 +22164,7 @@
           "source": "全國公廁建檔資料",
           "label": "野柳地質公園(出口)-無障礙廁所",
           "url": "https://data.gov.tw/dataset/30794",
-          "note": "無障礙廁所・距景點約 17 公尺"
+          "note": "無障礙廁所・距景點約 266 公尺"
         }
       ]
     },
@@ -22257,11 +22199,11 @@
       {
         "type": "accessibility",
         "status": "nearby",
-        "distanceMeters": 17,
+        "distanceMeters": 266,
         "source": "全國公廁建檔資料",
         "label": "野柳地質公園(出口)-無障礙廁所",
         "url": "https://data.gov.tw/dataset/30794",
-        "note": "無障礙廁所・距景點約 17 公尺"
+        "note": "無障礙廁所・距景點約 266 公尺"
       }
     ],
     "qualityScoreV2": 100,
@@ -24328,7 +24270,7 @@
       "出發前請確認設施"
     ],
     "familyAmenities": {
-      "accessibility": "confirmed",
+      "accessibility": "notListed",
       "ramp": "notListed",
       "nursingRoom": "notListed",
       "diaperTable": "notListed",
@@ -24336,17 +24278,7 @@
       "parking": "notListed",
       "strollerFriendly": "notListed",
       "parkingInfo": "官方資料尚未提供停車資訊。",
-      "evidence": [
-        {
-          "amenities": [
-            "accessibility"
-          ],
-          "source": "全國公廁建檔資料",
-          "label": "澎湖水族館外無障礙廁",
-          "url": "https://data.gov.tw/dataset/30794",
-          "note": "無障礙廁所・距景點約 422 公尺"
-        }
-      ]
+      "evidence": []
     },
     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%BE%8E%E6%B9%96%E6%B0%B4%E6%97%8F%E9%A4%A8%20%E6%BE%8E%E6%B9%96%E7%B8%A3%E7%99%BD%E6%B2%99%E9%84%89%E5%B2%90%E9%A0%AD%E6%9D%9158%E8%99%9F",
     "sources": [
@@ -24372,24 +24304,15 @@
     "updatedAt": "2023-02-01T17:22:20+08:00",
     "rainyDay": true,
     "placeType": "景點",
-    "familyEvidence": [
-      {
-        "type": "accessibility",
-        "status": "nearby",
-        "distanceMeters": 422,
-        "source": "全國公廁建檔資料",
-        "label": "澎湖水族館外無障礙廁",
-        "url": "https://data.gov.tw/dataset/30794",
-        "note": "無障礙廁所・距景點約 422 公尺"
-      }
-    ],
-    "qualityScoreV2": 93,
+    "familyEvidence": [],
+    "qualityScoreV2": 79,
     "completeness": {
-      "score": 50,
+      "score": 33,
       "missing": [
         "官方網站",
         "明確開放時間",
-        "票價資訊"
+        "票價資訊",
+        "親子設施"
       ]
     }
   },

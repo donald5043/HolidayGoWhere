@@ -8964,7 +8964,7 @@
       "accessibility": "confirmed",
       "ramp": "notListed",
       "nursingRoom": "confirmed",
-      "diaperTable": "confirmed",
+      "diaperTable": "notListed",
       "familyRestroom": "notListed",
       "parking": "notListed",
       "strollerFriendly": "notListed",
@@ -8981,13 +8981,12 @@
         },
         {
           "amenities": [
-            "accessibility",
-            "diaperTable"
+            "accessibility"
           ],
           "source": "全國公廁建檔資料",
-          "label": "臺南都會公園辦公室東側無障礙廁",
+          "label": "臺南都會公園辦公室西側無障礙廁",
           "url": "https://data.gov.tw/dataset/30794",
-          "note": "無障礙廁所・尿布檯 1 組・距景點約 95 公尺"
+          "note": "無障礙廁所・距景點約 95 公尺"
         }
       ]
     },
@@ -9024,18 +9023,9 @@
         "status": "nearby",
         "distanceMeters": 95,
         "source": "全國公廁建檔資料",
-        "label": "臺南都會公園辦公室東側無障礙廁",
+        "label": "臺南都會公園辦公室西側無障礙廁",
         "url": "https://data.gov.tw/dataset/30794",
-        "note": "無障礙廁所・尿布檯 1 組・距景點約 95 公尺"
-      },
-      {
-        "type": "diaperTable",
-        "status": "nearby",
-        "distanceMeters": 95,
-        "source": "全國公廁建檔資料",
-        "label": "臺南都會公園辦公室東側無障礙廁",
-        "url": "https://data.gov.tw/dataset/30794",
-        "note": "無障礙廁所・尿布檯 1 組・距景點約 95 公尺"
+        "note": "無障礙廁所・距景點約 95 公尺"
       }
     ],
     "qualityScoreV2": 100,
@@ -13549,7 +13539,7 @@
       "出發前請確認設施"
     ],
     "familyAmenities": {
-      "accessibility": "confirmed",
+      "accessibility": "notListed",
       "ramp": "notListed",
       "nursingRoom": "confirmed",
       "diaperTable": "confirmed",
@@ -13569,13 +13559,12 @@
         },
         {
           "amenities": [
-            "accessibility",
             "diaperTable"
           ],
           "source": "全國公廁建檔資料",
-          "label": "林業及自然保育署屏東分署雙流國家森林遊樂區-森林教室公廁(無障礙及性別友善)",
+          "label": "林業及自然保育署屏東分署雙流國家森林遊樂區-森林教室公廁(女廁所)",
           "url": "https://data.gov.tw/dataset/30794",
-          "note": "性別友善廁所・尿布檯 1 組・距景點約 748 公尺"
+          "note": "女廁所・尿布檯 1 組・距景點約 748 公尺"
         }
       ]
     },
@@ -13613,22 +13602,13 @@
         "note": "屏東縣獅子鄉丹路村丹路2巷23號・週一~週日0800-1700"
       },
       {
-        "type": "accessibility",
-        "status": "nearby",
-        "distanceMeters": 748,
-        "source": "全國公廁建檔資料",
-        "label": "林業及自然保育署屏東分署雙流國家森林遊樂區-森林教室公廁(無障礙及性別友善)",
-        "url": "https://data.gov.tw/dataset/30794",
-        "note": "性別友善廁所・尿布檯 1 組・距景點約 748 公尺"
-      },
-      {
         "type": "diaperTable",
         "status": "nearby",
         "distanceMeters": 748,
         "source": "全國公廁建檔資料",
-        "label": "林業及自然保育署屏東分署雙流國家森林遊樂區-森林教室公廁(無障礙及性別友善)",
+        "label": "林業及自然保育署屏東分署雙流國家森林遊樂區-森林教室公廁(女廁所)",
         "url": "https://data.gov.tw/dataset/30794",
-        "note": "性別友善廁所・尿布檯 1 組・距景點約 748 公尺"
+        "note": "女廁所・尿布檯 1 組・距景點約 748 公尺"
       }
     ],
     "qualityScoreV2": 100,
@@ -14031,7 +14011,7 @@
       "出發前請確認設施"
     ],
     "familyAmenities": {
-      "accessibility": "notListed",
+      "accessibility": "confirmed",
       "ramp": "notListed",
       "nursingRoom": "notListed",
       "diaperTable": "confirmed",
@@ -14042,12 +14022,13 @@
       "evidence": [
         {
           "amenities": [
+            "accessibility",
             "diaperTable"
           ],
           "source": "全國公廁建檔資料",
-          "label": "(三東)金獅湖風景區(湖公2)-女廁",
+          "label": "(三東)金獅湖風景區(湖公2)-無障礙廁所",
           "url": "https://data.gov.tw/dataset/30794",
-          "note": "女廁所・尿布檯 1 組・距景點約 160 公尺"
+          "note": "無障礙廁所・尿布檯 1 組・距景點約 160 公尺"
         }
       ]
     },
@@ -14072,16 +14053,25 @@
     "placeType": "景點",
     "familyEvidence": [
       {
+        "type": "accessibility",
+        "status": "nearby",
+        "distanceMeters": 160,
+        "source": "全國公廁建檔資料",
+        "label": "(三東)金獅湖風景區(湖公2)-無障礙廁所",
+        "url": "https://data.gov.tw/dataset/30794",
+        "note": "無障礙廁所・尿布檯 1 組・距景點約 160 公尺"
+      },
+      {
         "type": "diaperTable",
         "status": "nearby",
         "distanceMeters": 160,
         "source": "全國公廁建檔資料",
-        "label": "(三東)金獅湖風景區(湖公2)-女廁",
+        "label": "(三東)金獅湖風景區(湖公2)-無障礙廁所",
         "url": "https://data.gov.tw/dataset/30794",
-        "note": "女廁所・尿布檯 1 組・距景點約 160 公尺"
+        "note": "無障礙廁所・尿布檯 1 組・距景點約 160 公尺"
       }
     ],
-    "qualityScoreV2": 74,
+    "qualityScoreV2": 88,
     "completeness": {
       "score": 33,
       "missing": [
@@ -23671,7 +23661,7 @@
             "accessibility"
           ],
           "source": "全國公廁建檔資料",
-          "label": "嘉義市立美術館本館1F無障礙廁",
+          "label": "嘉義市立美術館本館3F無障礙廁",
           "url": "https://data.gov.tw/dataset/30794",
           "note": "無障礙廁所・距景點約 23 公尺"
         }
@@ -23710,7 +23700,7 @@
         "status": "nearby",
         "distanceMeters": 23,
         "source": "全國公廁建檔資料",
-        "label": "嘉義市立美術館本館1F無障礙廁",
+        "label": "嘉義市立美術館本館3F無障礙廁",
         "url": "https://data.gov.tw/dataset/30794",
         "note": "無障礙廁所・距景點約 23 公尺"
       }
@@ -27118,11 +27108,11 @@
       "出發前請確認設施"
     ],
     "familyAmenities": {
-      "accessibility": "confirmed",
+      "accessibility": "notListed",
       "ramp": "notListed",
       "nursingRoom": "confirmed",
-      "diaperTable": "notListed",
-      "familyRestroom": "notListed",
+      "diaperTable": "confirmed",
+      "familyRestroom": "confirmed",
       "parking": "notListed",
       "strollerFriendly": "notListed",
       "parkingInfo": "官方資料尚未提供停車資訊。",
@@ -27138,12 +27128,13 @@
         },
         {
           "amenities": [
-            "accessibility"
+            "familyRestroom",
+            "diaperTable"
           ],
           "source": "全國公廁建檔資料",
-          "label": "臺南市美術館一館新棟1F無障礙廁",
+          "label": "臺南市美術館一館新棟3F親子廁",
           "url": "https://data.gov.tw/dataset/30794",
-          "note": "無障礙廁所・距景點約 4 公尺"
+          "note": "親子廁所・尿布檯 1 組・距景點約 4 公尺"
         }
       ]
     },
@@ -27181,13 +27172,22 @@
         "note": "臺南市中西區南門路37號・開館時間"
       },
       {
-        "type": "accessibility",
+        "type": "familyRestroom",
         "status": "nearby",
         "distanceMeters": 4,
         "source": "全國公廁建檔資料",
-        "label": "臺南市美術館一館新棟1F無障礙廁",
+        "label": "臺南市美術館一館新棟3F親子廁",
         "url": "https://data.gov.tw/dataset/30794",
-        "note": "無障礙廁所・距景點約 4 公尺"
+        "note": "親子廁所・尿布檯 1 組・距景點約 4 公尺"
+      },
+      {
+        "type": "diaperTable",
+        "status": "nearby",
+        "distanceMeters": 4,
+        "source": "全國公廁建檔資料",
+        "label": "臺南市美術館一館新棟3F親子廁",
+        "url": "https://data.gov.tw/dataset/30794",
+        "note": "親子廁所・尿布檯 1 組・距景點約 4 公尺"
       }
     ],
     "qualityScoreV2": 100,
@@ -105768,7 +105768,7 @@
     "dataSource": "人工精選景點",
     "sourceId": "curated-seed-80",
     "qualityScore": 10,
-    "updatedAt": "2026-12-16T09:55:18.487Z",
+    "updatedAt": "2026-12-17T02:28:08.763Z",
     "rainyDay": false,
     "placeType": "景點",
     "completeness": {
@@ -105827,7 +105827,7 @@
     "dataSource": "人工精選景點",
     "sourceId": "curated-seed-81",
     "qualityScore": 10,
-    "updatedAt": "2026-12-16T09:55:18.488Z",
+    "updatedAt": "2026-12-17T02:28:08.764Z",
     "rainyDay": false,
     "placeType": "景點",
     "completeness": {
@@ -105886,7 +105886,7 @@
     "dataSource": "人工精選景點",
     "sourceId": "curated-seed-83",
     "qualityScore": 10,
-    "updatedAt": "2026-12-16T09:55:18.488Z",
+    "updatedAt": "2026-12-17T02:28:08.764Z",
     "rainyDay": false,
     "placeType": "景點",
     "completeness": {
@@ -105945,7 +105945,7 @@
     "dataSource": "人工精選景點",
     "sourceId": "curated-seed-109",
     "qualityScore": 10,
-    "updatedAt": "2026-12-16T09:55:18.493Z",
+    "updatedAt": "2026-12-17T02:28:08.773Z",
     "rainyDay": false,
     "placeType": "景點",
     "completeness": {
@@ -106004,7 +106004,7 @@
     "dataSource": "人工精選景點",
     "sourceId": "curated-seed-115",
     "qualityScore": 10,
-    "updatedAt": "2026-12-16T09:55:18.494Z",
+    "updatedAt": "2026-12-17T02:28:08.775Z",
     "rainyDay": false,
     "placeType": "景點",
     "completeness": {
@@ -106063,7 +106063,7 @@
     "dataSource": "人工精選景點",
     "sourceId": "curated-seed-180",
     "qualityScore": 10,
-    "updatedAt": "2026-12-16T09:55:18.507Z",
+    "updatedAt": "2026-12-17T02:28:08.793Z",
     "rainyDay": true,
     "placeType": "景點",
     "completeness": {
@@ -106122,7 +106122,7 @@
     "dataSource": "人工精選景點",
     "sourceId": "curated-seed-181",
     "qualityScore": 10,
-    "updatedAt": "2026-12-16T09:55:18.508Z",
+    "updatedAt": "2026-12-17T02:28:08.795Z",
     "rainyDay": false,
     "placeType": "景點",
     "completeness": {
@@ -106181,7 +106181,7 @@
     "dataSource": "人工精選景點",
     "sourceId": "curated-seed-183",
     "qualityScore": 10,
-    "updatedAt": "2026-12-16T09:55:18.508Z",
+    "updatedAt": "2026-12-17T02:28:08.796Z",
     "rainyDay": true,
     "placeType": "景點",
     "completeness": {
@@ -106240,7 +106240,7 @@
     "dataSource": "人工精選景點",
     "sourceId": "curated-seed-195",
     "qualityScore": 10,
-    "updatedAt": "2026-12-16T09:55:18.511Z",
+    "updatedAt": "2026-12-17T02:28:08.800Z",
     "rainyDay": false,
     "placeType": "景點",
     "completeness": {
@@ -106299,7 +106299,7 @@
     "dataSource": "人工精選景點",
     "sourceId": "curated-seed-197",
     "qualityScore": 10,
-    "updatedAt": "2026-12-16T09:55:18.512Z",
+    "updatedAt": "2026-12-17T02:28:08.801Z",
     "rainyDay": false,
     "placeType": "景點",
     "completeness": {
@@ -106358,7 +106358,7 @@
     "dataSource": "人工精選景點",
     "sourceId": "curated-seed-200",
     "qualityScore": 10,
-    "updatedAt": "2026-12-16T09:55:18.513Z",
+    "updatedAt": "2026-12-17T02:28:08.803Z",
     "rainyDay": false,
     "placeType": "景點",
     "completeness": {
@@ -106417,7 +106417,7 @@
     "dataSource": "人工精選景點",
     "sourceId": "curated-seed-203",
     "qualityScore": 10,
-    "updatedAt": "2026-12-16T09:55:18.514Z",
+    "updatedAt": "2026-12-17T02:28:08.804Z",
     "rainyDay": false,
     "placeType": "景點",
     "completeness": {
@@ -106476,7 +106476,7 @@
     "dataSource": "人工精選景點",
     "sourceId": "curated-seed-205",
     "qualityScore": 10,
-    "updatedAt": "2026-12-16T09:55:18.514Z",
+    "updatedAt": "2026-12-17T02:28:08.804Z",
     "rainyDay": true,
     "placeType": "景點",
     "completeness": {
@@ -106534,7 +106534,7 @@
     "dataSource": "人工精選景點",
     "sourceId": "curated-seed-206",
     "qualityScore": 10,
-    "updatedAt": "2026-12-16T09:55:18.515Z",
+    "updatedAt": "2026-12-17T02:28:08.805Z",
     "rainyDay": false,
     "placeType": "景點",
     "completeness": {
@@ -106592,7 +106592,7 @@
     "dataSource": "人工精選景點",
     "sourceId": "curated-seed-217",
     "qualityScore": 10,
-    "updatedAt": "2026-12-16T09:55:18.516Z",
+    "updatedAt": "2026-12-17T02:28:08.807Z",
     "rainyDay": false,
     "placeType": "景點",
     "completeness": {
@@ -106651,7 +106651,7 @@
     "dataSource": "人工精選景點",
     "sourceId": "curated-seed-229",
     "qualityScore": 10,
-    "updatedAt": "2026-12-16T09:55:18.518Z",
+    "updatedAt": "2026-12-17T02:28:08.810Z",
     "rainyDay": true,
     "placeType": "景點",
     "completeness": {
@@ -106709,7 +106709,7 @@
     "dataSource": "人工精選景點",
     "sourceId": "curated-seed-235",
     "qualityScore": 10,
-    "updatedAt": "2026-12-16T09:55:18.521Z",
+    "updatedAt": "2026-12-17T02:28:08.814Z",
     "rainyDay": false,
     "placeType": "景點",
     "completeness": {
@@ -106768,7 +106768,7 @@
     "dataSource": "人工精選景點",
     "sourceId": "curated-seed-256",
     "qualityScore": 10,
-    "updatedAt": "2026-12-16T09:55:18.522Z",
+    "updatedAt": "2026-12-17T02:28:08.818Z",
     "rainyDay": false,
     "placeType": "景點",
     "completeness": {
@@ -106827,7 +106827,7 @@
     "dataSource": "人工精選景點",
     "sourceId": "curated-seed-262",
     "qualityScore": 10,
-    "updatedAt": "2026-12-16T09:55:18.523Z",
+    "updatedAt": "2026-12-17T02:28:08.819Z",
     "rainyDay": false,
     "placeType": "景點",
     "completeness": {
@@ -106887,7 +106887,7 @@
     "dataSource": "人工精選景點",
     "sourceId": "curated-seed-273",
     "qualityScore": 10,
-    "updatedAt": "2026-12-16T09:55:18.527Z",
+    "updatedAt": "2026-12-17T02:28:08.825Z",
     "rainyDay": false,
     "placeType": "景點",
     "completeness": {
@@ -106946,7 +106946,7 @@
     "dataSource": "人工精選景點",
     "sourceId": "curated-seed-297",
     "qualityScore": 10,
-    "updatedAt": "2026-12-16T09:55:18.533Z",
+    "updatedAt": "2026-12-17T02:28:08.834Z",
     "rainyDay": false,
     "placeType": "景點",
     "completeness": {
@@ -107005,7 +107005,7 @@
     "dataSource": "人工精選景點",
     "sourceId": "curated-seed-299",
     "qualityScore": 10,
-    "updatedAt": "2026-12-16T09:55:18.534Z",
+    "updatedAt": "2026-12-17T02:28:08.835Z",
     "rainyDay": false,
     "placeType": "景點",
     "completeness": {
@@ -107064,7 +107064,7 @@
     "dataSource": "人工精選景點",
     "sourceId": "curated-seed-306",
     "qualityScore": 10,
-    "updatedAt": "2026-12-16T09:55:18.536Z",
+    "updatedAt": "2026-12-17T02:28:08.839Z",
     "rainyDay": true,
     "placeType": "景點",
     "completeness": {
@@ -107123,7 +107123,7 @@
     "dataSource": "人工精選景點",
     "sourceId": "curated-seed-316",
     "qualityScore": 10,
-    "updatedAt": "2026-12-16T09:55:18.537Z",
+    "updatedAt": "2026-12-17T02:28:08.841Z",
     "rainyDay": true,
     "placeType": "景點",
     "completeness": {
@@ -107182,7 +107182,7 @@
     "dataSource": "人工精選景點",
     "sourceId": "curated-seed-319",
     "qualityScore": 10,
-    "updatedAt": "2026-12-16T09:55:18.538Z",
+    "updatedAt": "2026-12-17T02:28:08.842Z",
     "rainyDay": false,
     "placeType": "景點",
     "completeness": {
@@ -107241,7 +107241,7 @@
     "dataSource": "人工精選景點",
     "sourceId": "curated-seed-320",
     "qualityScore": 10,
-    "updatedAt": "2026-12-16T09:55:18.539Z",
+    "updatedAt": "2026-12-17T02:28:08.843Z",
     "rainyDay": true,
     "placeType": "景點",
     "completeness": {
@@ -107750,7 +107750,7 @@
     "dataSource": "文化部開放資料",
     "sourceId": "culture-4808ac2f-e225-455a-aa61-462d65f7997b",
     "qualityScore": 22,
-    "updatedAt": "2026-12-16T09:57:32.532Z",
+    "updatedAt": "2026-12-17T02:30:23.091Z",
     "rainyDay": true,
     "placeType": "景點",
     "completeness": {
@@ -107800,7 +107800,7 @@
     "dataSource": "文化部開放資料",
     "sourceId": "culture-398c5928-7e33-4263-a91a-8d751c96e93f",
     "qualityScore": 22,
-    "updatedAt": "2026-12-16T09:57:32.537Z",
+    "updatedAt": "2026-12-17T02:30:23.100Z",
     "rainyDay": true,
     "placeType": "景點",
     "completeness": {
@@ -107850,7 +107850,7 @@
     "dataSource": "文化部開放資料",
     "sourceId": "culture-5bb7ae59-a7b2-46d0-a66f-69da13fd099f",
     "qualityScore": 22,
-    "updatedAt": "2026-12-16T09:57:32.537Z",
+    "updatedAt": "2026-12-17T02:30:23.101Z",
     "rainyDay": true,
     "placeType": "景點",
     "completeness": {
@@ -107900,7 +107900,7 @@
     "dataSource": "文化部開放資料",
     "sourceId": "culture-bb075bbe-b7a5-4c56-b06d-9186db71fb3f",
     "qualityScore": 22,
-    "updatedAt": "2026-12-16T09:57:32.540Z",
+    "updatedAt": "2026-12-17T02:30:23.103Z",
     "rainyDay": true,
     "placeType": "景點",
     "completeness": {
@@ -107950,7 +107950,7 @@
     "dataSource": "文化部開放資料",
     "sourceId": "culture-5aaba2fbaaa31a948b9c37f0",
     "qualityScore": 22,
-    "updatedAt": "2026-12-16T09:57:32.560Z",
+    "updatedAt": "2026-12-17T02:30:23.123Z",
     "rainyDay": true,
     "placeType": "景點",
     "completeness": {
@@ -108000,7 +108000,7 @@
     "dataSource": "文化部開放資料",
     "sourceId": "culture-5ac31ef56e5e541f9d5c557d",
     "qualityScore": 22,
-    "updatedAt": "2026-12-16T09:57:32.563Z",
+    "updatedAt": "2026-12-17T02:30:23.128Z",
     "rainyDay": true,
     "placeType": "景點",
     "completeness": {
@@ -108050,7 +108050,7 @@
     "dataSource": "文化部開放資料",
     "sourceId": "culture-5ac329136e5e541f9d5c557e",
     "qualityScore": 22,
-    "updatedAt": "2026-12-16T09:57:32.565Z",
+    "updatedAt": "2026-12-17T02:30:23.129Z",
     "rainyDay": true,
     "placeType": "景點",
     "completeness": {
@@ -108100,7 +108100,7 @@
     "dataSource": "文化部開放資料",
     "sourceId": "culture-5ac32effaaa36011b2e93c8e",
     "qualityScore": 22,
-    "updatedAt": "2026-12-16T09:57:32.565Z",
+    "updatedAt": "2026-12-17T02:30:23.130Z",
     "rainyDay": true,
     "placeType": "景點",
     "completeness": {
@@ -108160,7 +108160,7 @@
     "dataSource": "osm",
     "sourceId": "node/6936307876",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -108212,7 +108212,7 @@
     "dataSource": "osm",
     "sourceId": "node/6253481580",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -108261,7 +108261,7 @@
     "dataSource": "osm",
     "sourceId": "node/9387330769",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -108313,7 +108313,7 @@
     "dataSource": "osm",
     "sourceId": "node/10632321928",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -108362,7 +108362,7 @@
     "dataSource": "osm",
     "sourceId": "way/1540265653",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -108411,7 +108411,7 @@
     "dataSource": "osm",
     "sourceId": "node/5356694936",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -108460,7 +108460,7 @@
     "dataSource": "osm",
     "sourceId": "node/5757640402",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -108509,7 +108509,7 @@
     "dataSource": "osm",
     "sourceId": "node/6050925409",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -108558,7 +108558,7 @@
     "dataSource": "osm",
     "sourceId": "node/6226801091",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -108607,7 +108607,7 @@
     "dataSource": "osm",
     "sourceId": "node/6255159138",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -108656,7 +108656,7 @@
     "dataSource": "osm",
     "sourceId": "node/7389842370",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -108705,7 +108705,7 @@
     "dataSource": "osm",
     "sourceId": "node/7669532313",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -108754,7 +108754,7 @@
     "dataSource": "osm",
     "sourceId": "node/7931040021",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -108803,7 +108803,7 @@
     "dataSource": "osm",
     "sourceId": "node/9387314442",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -108852,7 +108852,7 @@
     "dataSource": "osm",
     "sourceId": "node/10236686349",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -108901,7 +108901,7 @@
     "dataSource": "osm",
     "sourceId": "node/11237500838",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -108950,7 +108950,7 @@
     "dataSource": "osm",
     "sourceId": "node/12014822590",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -108999,7 +108999,7 @@
     "dataSource": "osm",
     "sourceId": "node/12412723540",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -109048,7 +109048,7 @@
     "dataSource": "osm",
     "sourceId": "node/12422885001",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -109097,7 +109097,7 @@
     "dataSource": "osm",
     "sourceId": "node/12841638492",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -109146,7 +109146,7 @@
     "dataSource": "osm",
     "sourceId": "node/13020729735",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -109195,7 +109195,7 @@
     "dataSource": "osm",
     "sourceId": "node/13784538401",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -109244,7 +109244,7 @@
     "dataSource": "osm",
     "sourceId": "node/14243171060",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -109283,7 +109283,7 @@
     "dataSource": "osm",
     "sourceId": "node/4121414002",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -109322,7 +109322,7 @@
     "dataSource": "osm",
     "sourceId": "node/4359918340",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -109361,7 +109361,7 @@
     "dataSource": "osm",
     "sourceId": "node/4417214788",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -109400,7 +109400,7 @@
     "dataSource": "osm",
     "sourceId": "node/4601391875",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -109439,7 +109439,7 @@
     "dataSource": "osm",
     "sourceId": "node/4601399289",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -109478,7 +109478,7 @@
     "dataSource": "osm",
     "sourceId": "node/4615916857",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -109517,7 +109517,7 @@
     "dataSource": "osm",
     "sourceId": "node/4663572004",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -109556,7 +109556,7 @@
     "dataSource": "osm",
     "sourceId": "node/4769536016",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -109595,7 +109595,7 @@
     "dataSource": "osm",
     "sourceId": "node/5721411376",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -109634,7 +109634,7 @@
     "dataSource": "osm",
     "sourceId": "node/5755074956",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -109673,7 +109673,7 @@
     "dataSource": "osm",
     "sourceId": "node/6050952738",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -109712,7 +109712,7 @@
     "dataSource": "osm",
     "sourceId": "node/6050952739",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -109751,7 +109751,7 @@
     "dataSource": "osm",
     "sourceId": "node/6124724846",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -109790,7 +109790,7 @@
     "dataSource": "osm",
     "sourceId": "node/6155641775",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -109829,7 +109829,7 @@
     "dataSource": "osm",
     "sourceId": "node/6939426281",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -109868,7 +109868,7 @@
     "dataSource": "osm",
     "sourceId": "node/7202976336",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -109907,7 +109907,7 @@
     "dataSource": "osm",
     "sourceId": "node/7669525551",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -109946,7 +109946,7 @@
     "dataSource": "osm",
     "sourceId": "node/7700893684",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -109985,7 +109985,7 @@
     "dataSource": "osm",
     "sourceId": "node/7825854096",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -110024,7 +110024,7 @@
     "dataSource": "osm",
     "sourceId": "node/7904774474",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -110063,7 +110063,7 @@
     "dataSource": "osm",
     "sourceId": "node/7965783461",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -110102,7 +110102,7 @@
     "dataSource": "osm",
     "sourceId": "node/7976130370",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -110141,7 +110141,7 @@
     "dataSource": "osm",
     "sourceId": "node/9833321886",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -110180,7 +110180,7 @@
     "dataSource": "osm",
     "sourceId": "node/11299126193",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -110219,7 +110219,7 @@
     "dataSource": "osm",
     "sourceId": "node/11591399270",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -110258,7 +110258,7 @@
     "dataSource": "osm",
     "sourceId": "node/11630089487",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -110297,7 +110297,7 @@
     "dataSource": "osm",
     "sourceId": "node/12174803882",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -110336,7 +110336,7 @@
     "dataSource": "osm",
     "sourceId": "node/12412737693",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -110375,7 +110375,7 @@
     "dataSource": "osm",
     "sourceId": "node/12426083281",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -110414,7 +110414,7 @@
     "dataSource": "osm",
     "sourceId": "node/12662665962",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -110453,7 +110453,7 @@
     "dataSource": "osm",
     "sourceId": "node/12662694457",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -110492,7 +110492,7 @@
     "dataSource": "osm",
     "sourceId": "node/12662706487",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -110531,7 +110531,7 @@
     "dataSource": "osm",
     "sourceId": "node/12662708584",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -110570,7 +110570,7 @@
     "dataSource": "osm",
     "sourceId": "node/12662711838",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -110609,7 +110609,7 @@
     "dataSource": "osm",
     "sourceId": "node/12662715724",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -110648,7 +110648,7 @@
     "dataSource": "osm",
     "sourceId": "node/12663634746",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -110687,7 +110687,7 @@
     "dataSource": "osm",
     "sourceId": "node/12664938586",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -110726,7 +110726,7 @@
     "dataSource": "osm",
     "sourceId": "node/12666591757",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -110765,7 +110765,7 @@
     "dataSource": "osm",
     "sourceId": "node/12669167219",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -110804,7 +110804,7 @@
     "dataSource": "osm",
     "sourceId": "node/12673814628",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -110853,7 +110853,7 @@
     "dataSource": "osm",
     "sourceId": "node/4621777392",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -110902,7 +110902,7 @@
     "dataSource": "osm",
     "sourceId": "node/5662465109",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -110951,7 +110951,7 @@
     "dataSource": "osm",
     "sourceId": "node/5662465110",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -111000,7 +111000,7 @@
     "dataSource": "osm",
     "sourceId": "node/6304972886",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -111049,7 +111049,7 @@
     "dataSource": "osm",
     "sourceId": "node/7940899423",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -111098,7 +111098,7 @@
     "dataSource": "osm",
     "sourceId": "node/7965784894",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -111147,7 +111147,7 @@
     "dataSource": "osm",
     "sourceId": "node/8263769327",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -111196,7 +111196,7 @@
     "dataSource": "osm",
     "sourceId": "node/9480831013",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -111245,7 +111245,7 @@
     "dataSource": "osm",
     "sourceId": "node/11003412020",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -111294,7 +111294,7 @@
     "dataSource": "osm",
     "sourceId": "node/11289991160",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -111345,7 +111345,7 @@
     "dataSource": "osm",
     "sourceId": "node/11365830675",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -111394,7 +111394,7 @@
     "dataSource": "osm",
     "sourceId": "node/13011563201",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -111443,7 +111443,7 @@
     "dataSource": "osm",
     "sourceId": "node/13031373802",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -111494,7 +111494,7 @@
     "dataSource": "osm",
     "sourceId": "node/13851856079",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -111543,7 +111543,7 @@
     "dataSource": "osm",
     "sourceId": "node/14074348622",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -111592,7 +111592,7 @@
     "dataSource": "osm",
     "sourceId": "way/916379247",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -111641,7 +111641,7 @@
     "dataSource": "osm",
     "sourceId": "way/1096073678",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -111690,7 +111690,7 @@
     "dataSource": "osm",
     "sourceId": "node/4393601018",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -111739,7 +111739,7 @@
     "dataSource": "osm",
     "sourceId": "node/4393601019",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -111788,7 +111788,7 @@
     "dataSource": "osm",
     "sourceId": "node/4393601021",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -111837,7 +111837,7 @@
     "dataSource": "osm",
     "sourceId": "node/4406642490",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -111886,7 +111886,7 @@
     "dataSource": "osm",
     "sourceId": "node/4663253098",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -111935,7 +111935,7 @@
     "dataSource": "osm",
     "sourceId": "node/4748078221",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -111984,7 +111984,7 @@
     "dataSource": "osm",
     "sourceId": "node/5209859933",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -112033,7 +112033,7 @@
     "dataSource": "osm",
     "sourceId": "node/5268961424",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -112082,7 +112082,7 @@
     "dataSource": "osm",
     "sourceId": "node/5662465108",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -112131,7 +112131,7 @@
     "dataSource": "osm",
     "sourceId": "node/5690157442",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -112180,7 +112180,7 @@
     "dataSource": "osm",
     "sourceId": "node/6304973288",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -112229,7 +112229,7 @@
     "dataSource": "osm",
     "sourceId": "node/6747364085",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -112278,7 +112278,7 @@
     "dataSource": "osm",
     "sourceId": "node/7222210581",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -112327,7 +112327,7 @@
     "dataSource": "osm",
     "sourceId": "node/7672729704",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -112376,7 +112376,7 @@
     "dataSource": "osm",
     "sourceId": "node/7811813211",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -112425,7 +112425,7 @@
     "dataSource": "osm",
     "sourceId": "node/7875461388",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -112474,7 +112474,7 @@
     "dataSource": "osm",
     "sourceId": "node/8711948040",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -112523,7 +112523,7 @@
     "dataSource": "osm",
     "sourceId": "node/9789596722",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -112572,7 +112572,7 @@
     "dataSource": "osm",
     "sourceId": "node/10132693217",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -112621,7 +112621,7 @@
     "dataSource": "osm",
     "sourceId": "node/10269328309",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -112670,7 +112670,7 @@
     "dataSource": "osm",
     "sourceId": "node/10590335253",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -112719,7 +112719,7 @@
     "dataSource": "osm",
     "sourceId": "node/10683141005",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -112768,7 +112768,7 @@
     "dataSource": "osm",
     "sourceId": "node/11250482838",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -112817,7 +112817,7 @@
     "dataSource": "osm",
     "sourceId": "node/11436552669",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -112866,7 +112866,7 @@
     "dataSource": "osm",
     "sourceId": "node/11630327328",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -112915,7 +112915,7 @@
     "dataSource": "osm",
     "sourceId": "node/11906725457",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -112964,7 +112964,7 @@
     "dataSource": "osm",
     "sourceId": "node/12037641521",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -113013,7 +113013,7 @@
     "dataSource": "osm",
     "sourceId": "node/12330750901",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -113062,7 +113062,7 @@
     "dataSource": "osm",
     "sourceId": "node/12347754901",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -113111,7 +113111,7 @@
     "dataSource": "osm",
     "sourceId": "node/12360662501",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -113160,7 +113160,7 @@
     "dataSource": "osm",
     "sourceId": "node/12466397426",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -113209,7 +113209,7 @@
     "dataSource": "osm",
     "sourceId": "node/12548016870",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -113258,7 +113258,7 @@
     "dataSource": "osm",
     "sourceId": "node/12548016872",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -113307,7 +113307,7 @@
     "dataSource": "osm",
     "sourceId": "node/12652271180",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -113356,7 +113356,7 @@
     "dataSource": "osm",
     "sourceId": "node/13581417701",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -113405,56 +113405,7 @@
     "dataSource": "osm",
     "sourceId": "node/13581560806",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
-    "placeType": "餐飲"
-  },
-  {
-    "id": "osm-node-13581560807",
-    "name": "拉亞漢堡",
-    "region": "南部",
-    "city": "嘉義縣",
-    "district": "民雄鄉",
-    "ageMin": 0,
-    "ageMax": 12,
-    "setting": "室內",
-    "duration": "半日",
-    "category": "室內餐廳",
-    "rating": null,
-    "reviews": 0,
-    "priceLabel": "請查店家",
-    "address": "嘉義縣民雄鄉文化路1",
-    "hours": "請以商家公告為準",
-    "lat": 23.5504375,
-    "lng": 120.4278125,
-    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80",
-    "accent": "#d88962",
-    "description": "拉亞漢堡，位於台灣的餐廳。更多資訊請參考 OpenStreetMap。",
-    "highlights": [],
-    "facilities": [
-      "出發前請確認設施"
-    ],
-    "familyAmenities": {
-      "accessibility": "notListed",
-      "ramp": "notListed",
-      "nursingRoom": "notListed",
-      "diaperTable": "notListed",
-      "familyRestroom": "notListed",
-      "parking": "notListed",
-      "strollerFriendly": "notListed",
-      "parkingInfo": "停車資訊請向店家確認。"
-    },
-    "mapsUrl": "https://www.google.com/maps/search/%E6%8B%89%E4%BA%9E%E6%BC%A2%E5%A0%A1/@23.550438,120.427813,17z",
-    "sources": [
-      {
-        "type": "開放資料",
-        "label": "OpenStreetMap",
-        "url": "https://www.openstreetmap.org/node/13581560807"
-      }
-    ],
-    "dataSource": "osm",
-    "sourceId": "node/13581560807",
-    "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -113503,7 +113454,7 @@
     "dataSource": "osm",
     "sourceId": "node/14091729927",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -113552,7 +113503,7 @@
     "dataSource": "osm",
     "sourceId": "node/14142663701",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -113601,7 +113552,7 @@
     "dataSource": "osm",
     "sourceId": "node/14142668901",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -113650,7 +113601,7 @@
     "dataSource": "osm",
     "sourceId": "node/14142672901",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -113699,7 +113650,7 @@
     "dataSource": "osm",
     "sourceId": "way/320966678",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -113748,7 +113699,7 @@
     "dataSource": "osm",
     "sourceId": "way/600080882",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -113787,7 +113738,7 @@
     "dataSource": "osm",
     "sourceId": "node/903821641",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -113826,7 +113777,7 @@
     "dataSource": "osm",
     "sourceId": "node/903821646",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -113865,7 +113816,7 @@
     "dataSource": "osm",
     "sourceId": "node/2757745186",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -113904,7 +113855,7 @@
     "dataSource": "osm",
     "sourceId": "node/2757745189",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -113943,7 +113894,7 @@
     "dataSource": "osm",
     "sourceId": "node/2757745190",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -113982,7 +113933,7 @@
     "dataSource": "osm",
     "sourceId": "node/2757745191",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -114021,7 +113972,7 @@
     "dataSource": "osm",
     "sourceId": "node/2776753081",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -114060,7 +114011,7 @@
     "dataSource": "osm",
     "sourceId": "node/3708119718",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -114099,7 +114050,7 @@
     "dataSource": "osm",
     "sourceId": "node/3759884460",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -114138,7 +114089,7 @@
     "dataSource": "osm",
     "sourceId": "node/4092136062",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -114177,7 +114128,7 @@
     "dataSource": "osm",
     "sourceId": "node/4346246801",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -114216,7 +114167,7 @@
     "dataSource": "osm",
     "sourceId": "node/4393601023",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -114255,7 +114206,7 @@
     "dataSource": "osm",
     "sourceId": "node/4725584592",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -114294,7 +114245,7 @@
     "dataSource": "osm",
     "sourceId": "node/5612951021",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -114333,7 +114284,7 @@
     "dataSource": "osm",
     "sourceId": "node/5643568439",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -114372,7 +114323,7 @@
     "dataSource": "osm",
     "sourceId": "node/6747365086",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -114411,7 +114362,7 @@
     "dataSource": "osm",
     "sourceId": "node/6992547998",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -114450,7 +114401,7 @@
     "dataSource": "osm",
     "sourceId": "node/7284338585",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -114489,7 +114440,7 @@
     "dataSource": "osm",
     "sourceId": "node/7940862805",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -114528,7 +114479,7 @@
     "dataSource": "osm",
     "sourceId": "node/8265823652",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -114567,7 +114518,7 @@
     "dataSource": "osm",
     "sourceId": "node/8442161017",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -114606,7 +114557,7 @@
     "dataSource": "osm",
     "sourceId": "node/8490731217",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -114645,7 +114596,7 @@
     "dataSource": "osm",
     "sourceId": "node/9480931151",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -114684,7 +114635,7 @@
     "dataSource": "osm",
     "sourceId": "node/9480944944",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -114723,7 +114674,7 @@
     "dataSource": "osm",
     "sourceId": "node/9481587821",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -114762,7 +114713,7 @@
     "dataSource": "osm",
     "sourceId": "node/9789575414",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -114801,7 +114752,7 @@
     "dataSource": "osm",
     "sourceId": "node/9789596717",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -114840,7 +114791,7 @@
     "dataSource": "osm",
     "sourceId": "node/10591154361",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -114879,7 +114830,7 @@
     "dataSource": "osm",
     "sourceId": "node/11630405585",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -114918,7 +114869,7 @@
     "dataSource": "osm",
     "sourceId": "node/11932486269",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -114957,7 +114908,7 @@
     "dataSource": "osm",
     "sourceId": "node/12630072501",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -114996,7 +114947,7 @@
     "dataSource": "osm",
     "sourceId": "node/12632523473",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -115035,7 +114986,7 @@
     "dataSource": "osm",
     "sourceId": "node/12649533782",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -115074,7 +115025,7 @@
     "dataSource": "osm",
     "sourceId": "node/12649533812",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -115113,7 +115064,7 @@
     "dataSource": "osm",
     "sourceId": "node/12652324701",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -115152,7 +115103,7 @@
     "dataSource": "osm",
     "sourceId": "node/12662942964",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -115191,7 +115142,7 @@
     "dataSource": "osm",
     "sourceId": "node/12663536968",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -115230,7 +115181,7 @@
     "dataSource": "osm",
     "sourceId": "node/12663618366",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -115269,7 +115220,7 @@
     "dataSource": "osm",
     "sourceId": "node/12793806119",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -115308,7 +115259,7 @@
     "dataSource": "osm",
     "sourceId": "node/13580901302",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -115347,7 +115298,7 @@
     "dataSource": "osm",
     "sourceId": "node/13580941601",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -115386,7 +115337,7 @@
     "dataSource": "osm",
     "sourceId": "node/13581101201",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -115425,7 +115376,7 @@
     "dataSource": "osm",
     "sourceId": "node/13581120603",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -115464,7 +115415,7 @@
     "dataSource": "osm",
     "sourceId": "node/13581121901",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -115503,7 +115454,7 @@
     "dataSource": "osm",
     "sourceId": "node/13581142901",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -115542,7 +115493,7 @@
     "dataSource": "osm",
     "sourceId": "node/13581267202",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -115581,7 +115532,7 @@
     "dataSource": "osm",
     "sourceId": "node/13581400401",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -115620,7 +115571,7 @@
     "dataSource": "osm",
     "sourceId": "node/13581413501",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -115659,7 +115610,7 @@
     "dataSource": "osm",
     "sourceId": "node/13581416801",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -115698,7 +115649,7 @@
     "dataSource": "osm",
     "sourceId": "node/13581426901",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -115737,7 +115688,7 @@
     "dataSource": "osm",
     "sourceId": "node/13581558301",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -115776,7 +115727,7 @@
     "dataSource": "osm",
     "sourceId": "node/13647869798",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -115815,7 +115766,7 @@
     "dataSource": "osm",
     "sourceId": "node/13774060364",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -115854,7 +115805,7 @@
     "dataSource": "osm",
     "sourceId": "node/13776271407",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -115893,7 +115844,7 @@
     "dataSource": "osm",
     "sourceId": "node/13776271408",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -115932,7 +115883,7 @@
     "dataSource": "osm",
     "sourceId": "node/13776271409",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -115971,7 +115922,7 @@
     "dataSource": "osm",
     "sourceId": "node/13776271410",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -116010,7 +115961,7 @@
     "dataSource": "osm",
     "sourceId": "node/13778978566",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -116049,7 +116000,7 @@
     "dataSource": "osm",
     "sourceId": "node/14091729928",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -116088,7 +116039,7 @@
     "dataSource": "osm",
     "sourceId": "node/14350403014",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -116127,7 +116078,7 @@
     "dataSource": "osm",
     "sourceId": "way/547460479",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -116166,7 +116117,7 @@
     "dataSource": "osm",
     "sourceId": "way/547460480",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -116205,7 +116156,7 @@
     "dataSource": "osm",
     "sourceId": "way/823249471",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -116244,7 +116195,7 @@
     "dataSource": "osm",
     "sourceId": "way/844151677",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -116283,7 +116234,7 @@
     "dataSource": "osm",
     "sourceId": "way/1097944685",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -116322,7 +116273,7 @@
     "dataSource": "osm",
     "sourceId": "way/1333423421",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -116372,7 +116323,7 @@
     "dataSource": "osm",
     "sourceId": "node/11794902086",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -116424,7 +116375,7 @@
     "dataSource": "osm",
     "sourceId": "node/3511096384",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -116476,7 +116427,7 @@
     "dataSource": "osm",
     "sourceId": "way/1317077251",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -116525,7 +116476,7 @@
     "dataSource": "osm",
     "sourceId": "node/5216348601",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -116575,7 +116526,7 @@
     "dataSource": "osm",
     "sourceId": "node/7479365160",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -116624,7 +116575,7 @@
     "dataSource": "osm",
     "sourceId": "node/4172300689",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -116673,7 +116624,7 @@
     "dataSource": "osm",
     "sourceId": "node/5413586321",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -116722,7 +116673,7 @@
     "dataSource": "osm",
     "sourceId": "node/6460169285",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -116771,7 +116722,7 @@
     "dataSource": "osm",
     "sourceId": "node/6845063465",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -116822,7 +116773,7 @@
     "dataSource": "osm",
     "sourceId": "node/7450762135",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -116873,7 +116824,7 @@
     "dataSource": "osm",
     "sourceId": "node/7450762138",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -116922,7 +116873,7 @@
     "dataSource": "osm",
     "sourceId": "node/8851658117",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -116971,7 +116922,7 @@
     "dataSource": "osm",
     "sourceId": "node/9568731550",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -117020,7 +116971,7 @@
     "dataSource": "osm",
     "sourceId": "node/9568746070",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -117069,7 +117020,7 @@
     "dataSource": "osm",
     "sourceId": "node/12701485486",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -117118,7 +117069,7 @@
     "dataSource": "osm",
     "sourceId": "node/12883636852",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -117167,7 +117118,7 @@
     "dataSource": "osm",
     "sourceId": "node/13417700949",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -117218,7 +117169,7 @@
     "dataSource": "osm",
     "sourceId": "node/13700524312",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -117267,7 +117218,7 @@
     "dataSource": "osm",
     "sourceId": "node/14169253351",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -117318,7 +117269,7 @@
     "dataSource": "osm",
     "sourceId": "way/538534594",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -117370,7 +117321,7 @@
     "dataSource": "osm",
     "sourceId": "way/1317077242",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -117422,7 +117373,7 @@
     "dataSource": "osm",
     "sourceId": "way/1317077243",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -117474,7 +117425,7 @@
     "dataSource": "osm",
     "sourceId": "way/1317077244",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -117526,7 +117477,7 @@
     "dataSource": "osm",
     "sourceId": "way/1317077245",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -117578,7 +117529,7 @@
     "dataSource": "osm",
     "sourceId": "way/1317077246",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -117630,7 +117581,7 @@
     "dataSource": "osm",
     "sourceId": "way/1317077247",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -117682,7 +117633,7 @@
     "dataSource": "osm",
     "sourceId": "way/1317077249",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -117734,7 +117685,7 @@
     "dataSource": "osm",
     "sourceId": "way/1317077250",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -117786,7 +117737,7 @@
     "dataSource": "osm",
     "sourceId": "way/1317077252",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -117835,7 +117786,7 @@
     "dataSource": "osm",
     "sourceId": "node/1553571167",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -117884,7 +117835,7 @@
     "dataSource": "osm",
     "sourceId": "node/1556719909",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -117933,7 +117884,7 @@
     "dataSource": "osm",
     "sourceId": "node/1581199703",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -117982,7 +117933,7 @@
     "dataSource": "osm",
     "sourceId": "node/2621730089",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -118031,7 +117982,7 @@
     "dataSource": "osm",
     "sourceId": "node/2712579900",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -118080,7 +118031,7 @@
     "dataSource": "osm",
     "sourceId": "node/3362088985",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -118129,7 +118080,7 @@
     "dataSource": "osm",
     "sourceId": "node/3516772318",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -118178,7 +118129,7 @@
     "dataSource": "osm",
     "sourceId": "node/3809412869",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -118227,7 +118178,7 @@
     "dataSource": "osm",
     "sourceId": "node/3842453786",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -118276,7 +118227,7 @@
     "dataSource": "osm",
     "sourceId": "node/3842588426",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -118325,7 +118276,7 @@
     "dataSource": "osm",
     "sourceId": "node/4220585698",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -118374,7 +118325,7 @@
     "dataSource": "osm",
     "sourceId": "node/4362231890",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -118423,7 +118374,7 @@
     "dataSource": "osm",
     "sourceId": "node/4408715101",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -118472,7 +118423,7 @@
     "dataSource": "osm",
     "sourceId": "node/4599483703",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -118521,7 +118472,7 @@
     "dataSource": "osm",
     "sourceId": "node/4610083792",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -118570,7 +118521,7 @@
     "dataSource": "osm",
     "sourceId": "node/4893876257",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -118619,7 +118570,7 @@
     "dataSource": "osm",
     "sourceId": "node/5160642636",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -118668,7 +118619,7 @@
     "dataSource": "osm",
     "sourceId": "node/5215540322",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -118717,7 +118668,7 @@
     "dataSource": "osm",
     "sourceId": "node/5219910880",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -118766,7 +118717,7 @@
     "dataSource": "osm",
     "sourceId": "node/5229515325",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -118815,7 +118766,7 @@
     "dataSource": "osm",
     "sourceId": "node/5229549433",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -118864,7 +118815,7 @@
     "dataSource": "osm",
     "sourceId": "node/5515732151",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -118913,7 +118864,7 @@
     "dataSource": "osm",
     "sourceId": "node/5539032363",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -118962,7 +118913,7 @@
     "dataSource": "osm",
     "sourceId": "node/5539032373",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -119011,7 +118962,7 @@
     "dataSource": "osm",
     "sourceId": "node/5539032385",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -119060,7 +119011,7 @@
     "dataSource": "osm",
     "sourceId": "node/6456529585",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -119109,7 +119060,7 @@
     "dataSource": "osm",
     "sourceId": "node/6456670187",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -119158,7 +119109,7 @@
     "dataSource": "osm",
     "sourceId": "node/6456703585",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -119207,7 +119158,7 @@
     "dataSource": "osm",
     "sourceId": "node/6460746487",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -119256,7 +119207,7 @@
     "dataSource": "osm",
     "sourceId": "node/6472941985",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -119305,7 +119256,7 @@
     "dataSource": "osm",
     "sourceId": "node/6571303585",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -119354,7 +119305,7 @@
     "dataSource": "osm",
     "sourceId": "node/6656564087",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -119403,7 +119354,7 @@
     "dataSource": "osm",
     "sourceId": "node/6905581690",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -119452,7 +119403,7 @@
     "dataSource": "osm",
     "sourceId": "node/6917308785",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -119501,7 +119452,7 @@
     "dataSource": "osm",
     "sourceId": "node/6930050651",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -119550,7 +119501,7 @@
     "dataSource": "osm",
     "sourceId": "node/7202400143",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -119599,7 +119550,7 @@
     "dataSource": "osm",
     "sourceId": "node/7249361885",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -119648,7 +119599,7 @@
     "dataSource": "osm",
     "sourceId": "node/7378912900",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -119697,7 +119648,7 @@
     "dataSource": "osm",
     "sourceId": "node/7814645026",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -119746,7 +119697,7 @@
     "dataSource": "osm",
     "sourceId": "node/7814645027",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -119795,7 +119746,7 @@
     "dataSource": "osm",
     "sourceId": "node/7814664096",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -119844,7 +119795,7 @@
     "dataSource": "osm",
     "sourceId": "node/7814664099",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -119893,7 +119844,7 @@
     "dataSource": "osm",
     "sourceId": "node/7814664105",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -119942,7 +119893,7 @@
     "dataSource": "osm",
     "sourceId": "node/7814664108",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -119991,7 +119942,7 @@
     "dataSource": "osm",
     "sourceId": "node/7814757997",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -120040,7 +119991,7 @@
     "dataSource": "osm",
     "sourceId": "node/7823863050",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -120089,7 +120040,7 @@
     "dataSource": "osm",
     "sourceId": "node/7828262485",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -120138,7 +120089,7 @@
     "dataSource": "osm",
     "sourceId": "node/8067777485",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -120189,7 +120140,7 @@
     "dataSource": "osm",
     "sourceId": "node/8507564697",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -120238,7 +120189,7 @@
     "dataSource": "osm",
     "sourceId": "node/9676398624",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -120287,7 +120238,7 @@
     "dataSource": "osm",
     "sourceId": "node/9694847993",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -120336,7 +120287,7 @@
     "dataSource": "osm",
     "sourceId": "node/9808665100",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -120385,7 +120336,7 @@
     "dataSource": "osm",
     "sourceId": "node/9859367017",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -120434,7 +120385,7 @@
     "dataSource": "osm",
     "sourceId": "node/10304671309",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -120483,7 +120434,7 @@
     "dataSource": "osm",
     "sourceId": "node/10304699109",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -120532,7 +120483,7 @@
     "dataSource": "osm",
     "sourceId": "node/10304712009",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -120581,7 +120532,7 @@
     "dataSource": "osm",
     "sourceId": "node/10305084772",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -120630,7 +120581,7 @@
     "dataSource": "osm",
     "sourceId": "node/10860369996",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -120679,7 +120630,7 @@
     "dataSource": "osm",
     "sourceId": "node/10863833625",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -120728,7 +120679,7 @@
     "dataSource": "osm",
     "sourceId": "node/10976981406",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -120777,7 +120728,7 @@
     "dataSource": "osm",
     "sourceId": "node/11273442104",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -120826,7 +120777,7 @@
     "dataSource": "osm",
     "sourceId": "node/11414265220",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -120875,7 +120826,7 @@
     "dataSource": "osm",
     "sourceId": "node/11671537677",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -120924,7 +120875,7 @@
     "dataSource": "osm",
     "sourceId": "node/11671537771",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -120973,7 +120924,7 @@
     "dataSource": "osm",
     "sourceId": "node/11671538035",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -121022,7 +120973,7 @@
     "dataSource": "osm",
     "sourceId": "node/11671538042",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -121071,7 +121022,7 @@
     "dataSource": "osm",
     "sourceId": "node/11671638800",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -121120,7 +121071,7 @@
     "dataSource": "osm",
     "sourceId": "node/11676188423",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -121169,7 +121120,7 @@
     "dataSource": "osm",
     "sourceId": "node/11676188424",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -121218,7 +121169,7 @@
     "dataSource": "osm",
     "sourceId": "node/11676188425",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -121267,7 +121218,7 @@
     "dataSource": "osm",
     "sourceId": "node/11676283377",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -121316,7 +121267,7 @@
     "dataSource": "osm",
     "sourceId": "node/11676283381",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -121365,7 +121316,7 @@
     "dataSource": "osm",
     "sourceId": "node/11676283382",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -121414,7 +121365,7 @@
     "dataSource": "osm",
     "sourceId": "node/11676283384",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -121463,7 +121414,7 @@
     "dataSource": "osm",
     "sourceId": "node/11676283386",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -121512,7 +121463,7 @@
     "dataSource": "osm",
     "sourceId": "node/11676283387",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -121561,7 +121512,7 @@
     "dataSource": "osm",
     "sourceId": "node/11676283388",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -121610,7 +121561,7 @@
     "dataSource": "osm",
     "sourceId": "node/11676283390",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -121659,7 +121610,7 @@
     "dataSource": "osm",
     "sourceId": "node/11676283392",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -121708,7 +121659,7 @@
     "dataSource": "osm",
     "sourceId": "node/11687789480",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -121757,7 +121708,7 @@
     "dataSource": "osm",
     "sourceId": "node/11750313961",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -121806,7 +121757,7 @@
     "dataSource": "osm",
     "sourceId": "node/11775021607",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -121855,7 +121806,7 @@
     "dataSource": "osm",
     "sourceId": "node/11775021610",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -121904,7 +121855,7 @@
     "dataSource": "osm",
     "sourceId": "node/11807219472",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -121953,7 +121904,7 @@
     "dataSource": "osm",
     "sourceId": "node/11813767904",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -122002,7 +121953,7 @@
     "dataSource": "osm",
     "sourceId": "node/11869252240",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -122051,7 +122002,7 @@
     "dataSource": "osm",
     "sourceId": "node/11869258394",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -122100,7 +122051,7 @@
     "dataSource": "osm",
     "sourceId": "node/11909230352",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -122149,7 +122100,7 @@
     "dataSource": "osm",
     "sourceId": "node/11951250614",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -122198,7 +122149,7 @@
     "dataSource": "osm",
     "sourceId": "node/11951822114",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -122247,7 +122198,7 @@
     "dataSource": "osm",
     "sourceId": "node/12198899333",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -122296,7 +122247,7 @@
     "dataSource": "osm",
     "sourceId": "node/12338866401",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -122345,7 +122296,7 @@
     "dataSource": "osm",
     "sourceId": "node/12407846858",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -122394,7 +122345,7 @@
     "dataSource": "osm",
     "sourceId": "node/12608827640",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -122443,7 +122394,7 @@
     "dataSource": "osm",
     "sourceId": "node/12625403901",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -122492,7 +122443,7 @@
     "dataSource": "osm",
     "sourceId": "node/12625519401",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -122541,7 +122492,7 @@
     "dataSource": "osm",
     "sourceId": "node/12652213175",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -122590,7 +122541,7 @@
     "dataSource": "osm",
     "sourceId": "node/12684427602",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -122639,7 +122590,7 @@
     "dataSource": "osm",
     "sourceId": "node/13089526870",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -122688,7 +122639,7 @@
     "dataSource": "osm",
     "sourceId": "node/13092465259",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -122737,7 +122688,7 @@
     "dataSource": "osm",
     "sourceId": "node/13417700947",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -122786,7 +122737,7 @@
     "dataSource": "osm",
     "sourceId": "way/938088604",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -122835,7 +122786,7 @@
     "dataSource": "osm",
     "sourceId": "way/1241623081",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -122884,7 +122835,7 @@
     "dataSource": "osm",
     "sourceId": "way/1256758527",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -122933,7 +122884,7 @@
     "dataSource": "osm",
     "sourceId": "way/1262598866",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -122982,7 +122933,7 @@
     "dataSource": "osm",
     "sourceId": "way/1278527334",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -123031,7 +122982,7 @@
     "dataSource": "osm",
     "sourceId": "way/1330835428",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -123070,7 +123021,7 @@
     "dataSource": "osm",
     "sourceId": "node/2774639617",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -123109,7 +123060,7 @@
     "dataSource": "osm",
     "sourceId": "node/3353447504",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -123148,7 +123099,7 @@
     "dataSource": "osm",
     "sourceId": "node/3353474055",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -123187,7 +123138,7 @@
     "dataSource": "osm",
     "sourceId": "node/3511091318",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -123226,7 +123177,7 @@
     "dataSource": "osm",
     "sourceId": "node/3516763443",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -123265,7 +123216,7 @@
     "dataSource": "osm",
     "sourceId": "node/3665823545",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -123304,7 +123255,7 @@
     "dataSource": "osm",
     "sourceId": "node/3836698857",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -123343,7 +123294,7 @@
     "dataSource": "osm",
     "sourceId": "node/3842428891",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -123382,7 +123333,7 @@
     "dataSource": "osm",
     "sourceId": "node/3918301319",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -123421,7 +123372,7 @@
     "dataSource": "osm",
     "sourceId": "node/4006582599",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -123460,7 +123411,7 @@
     "dataSource": "osm",
     "sourceId": "node/4362231891",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -123499,7 +123450,7 @@
     "dataSource": "osm",
     "sourceId": "node/4386876794",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -123538,7 +123489,7 @@
     "dataSource": "osm",
     "sourceId": "node/4445373689",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -123577,7 +123528,7 @@
     "dataSource": "osm",
     "sourceId": "node/4447351393",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -123616,7 +123567,7 @@
     "dataSource": "osm",
     "sourceId": "node/4513754489",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -123655,7 +123606,7 @@
     "dataSource": "osm",
     "sourceId": "node/4774045225",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -123694,7 +123645,7 @@
     "dataSource": "osm",
     "sourceId": "node/4774077343",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -123733,7 +123684,7 @@
     "dataSource": "osm",
     "sourceId": "node/4792011501",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -123772,7 +123723,7 @@
     "dataSource": "osm",
     "sourceId": "node/4879926026",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -123811,7 +123762,7 @@
     "dataSource": "osm",
     "sourceId": "node/4904702231",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -123850,7 +123801,7 @@
     "dataSource": "osm",
     "sourceId": "node/5156646025",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -123889,7 +123840,7 @@
     "dataSource": "osm",
     "sourceId": "node/5168561422",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -123928,7 +123879,7 @@
     "dataSource": "osm",
     "sourceId": "node/5211881240",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -123967,7 +123918,7 @@
     "dataSource": "osm",
     "sourceId": "node/5212130815",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -124006,7 +123957,7 @@
     "dataSource": "osm",
     "sourceId": "node/5216348910",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -124045,7 +123996,7 @@
     "dataSource": "osm",
     "sourceId": "node/5229439378",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -124084,7 +124035,7 @@
     "dataSource": "osm",
     "sourceId": "node/5539032360",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -124123,7 +124074,7 @@
     "dataSource": "osm",
     "sourceId": "node/5539032374",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -124162,7 +124113,7 @@
     "dataSource": "osm",
     "sourceId": "node/5593597624",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -124201,7 +124152,7 @@
     "dataSource": "osm",
     "sourceId": "node/6042188008",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -124240,7 +124191,7 @@
     "dataSource": "osm",
     "sourceId": "node/6172289288",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -124279,7 +124230,7 @@
     "dataSource": "osm",
     "sourceId": "node/6320552719",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -124318,7 +124269,7 @@
     "dataSource": "osm",
     "sourceId": "node/6323172762",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -124357,7 +124308,7 @@
     "dataSource": "osm",
     "sourceId": "node/6329127261",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -124396,7 +124347,7 @@
     "dataSource": "osm",
     "sourceId": "node/6342398986",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -124435,7 +124386,7 @@
     "dataSource": "osm",
     "sourceId": "node/6357395985",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -124474,7 +124425,7 @@
     "dataSource": "osm",
     "sourceId": "node/6403356285",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -124513,7 +124464,7 @@
     "dataSource": "osm",
     "sourceId": "node/6656591285",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -124552,7 +124503,7 @@
     "dataSource": "osm",
     "sourceId": "node/6915143291",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -124591,7 +124542,7 @@
     "dataSource": "osm",
     "sourceId": "node/6963991213",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -124630,7 +124581,7 @@
     "dataSource": "osm",
     "sourceId": "node/7106031111",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -124681,7 +124632,7 @@
     "dataSource": "osm",
     "sourceId": "node/4963519421",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -124733,7 +124684,7 @@
     "dataSource": "osm",
     "sourceId": "way/529159830",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -124785,7 +124736,7 @@
     "dataSource": "osm",
     "sourceId": "node/3428151494",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -124834,7 +124785,7 @@
     "dataSource": "osm",
     "sourceId": "node/13707024829",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -124883,7 +124834,7 @@
     "dataSource": "osm",
     "sourceId": "node/2610824997",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -124932,7 +124883,7 @@
     "dataSource": "osm",
     "sourceId": "node/2898774436",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -124981,7 +124932,7 @@
     "dataSource": "osm",
     "sourceId": "node/4849840309",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -125032,7 +124983,7 @@
     "dataSource": "osm",
     "sourceId": "node/4960920928",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -125081,7 +125032,7 @@
     "dataSource": "osm",
     "sourceId": "node/5156740405",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -125130,7 +125081,7 @@
     "dataSource": "osm",
     "sourceId": "node/5672863434",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -125179,7 +125130,7 @@
     "dataSource": "osm",
     "sourceId": "node/6295188885",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -125228,7 +125179,7 @@
     "dataSource": "osm",
     "sourceId": "node/6463224185",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -125279,7 +125230,7 @@
     "dataSource": "osm",
     "sourceId": "node/6565395785",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -125328,7 +125279,7 @@
     "dataSource": "osm",
     "sourceId": "node/8153347675",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -125377,7 +125328,7 @@
     "dataSource": "osm",
     "sourceId": "node/8867103082",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -125426,7 +125377,7 @@
     "dataSource": "osm",
     "sourceId": "node/10132348517",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -125477,7 +125428,7 @@
     "dataSource": "osm",
     "sourceId": "node/11411042887",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -125526,7 +125477,7 @@
     "dataSource": "osm",
     "sourceId": "node/12062206671",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -125575,7 +125526,7 @@
     "dataSource": "osm",
     "sourceId": "node/13447640884",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -125624,7 +125575,7 @@
     "dataSource": "osm",
     "sourceId": "node/13968138641",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -125673,7 +125624,7 @@
     "dataSource": "osm",
     "sourceId": "node/14372392601",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -125724,7 +125675,7 @@
     "dataSource": "osm",
     "sourceId": "way/482650173",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -125773,7 +125724,7 @@
     "dataSource": "osm",
     "sourceId": "way/726046780",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -125822,7 +125773,7 @@
     "dataSource": "osm",
     "sourceId": "way/1454854296",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲",
     "michelinAward": "bib_gourmand",
     "cuisine": "台灣料理"
@@ -125875,7 +125826,7 @@
     "dataSource": "osm",
     "sourceId": "way/1480680466",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -125925,7 +125876,7 @@
     "dataSource": "osm",
     "sourceId": "node/5287537749",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -125974,7 +125925,7 @@
     "dataSource": "osm",
     "sourceId": "node/2586402348",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -126027,7 +125978,7 @@
     "dataSource": "osm",
     "sourceId": "node/7400100186",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -126076,7 +126027,7 @@
     "dataSource": "osm",
     "sourceId": "node/2400279460",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -126127,7 +126078,7 @@
     "dataSource": "osm",
     "sourceId": "node/2138920933",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -126176,7 +126127,7 @@
     "dataSource": "osm",
     "sourceId": "node/7463439562",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -126225,7 +126176,7 @@
     "dataSource": "osm",
     "sourceId": "node/2421400235",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -126278,7 +126229,7 @@
     "dataSource": "osm",
     "sourceId": "node/7457794403",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -126330,7 +126281,7 @@
     "dataSource": "osm",
     "sourceId": "node/7463149413",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -126383,7 +126334,7 @@
     "dataSource": "osm",
     "sourceId": "node/7465111686",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -126434,7 +126385,7 @@
     "dataSource": "osm",
     "sourceId": "node/4210749847",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -126485,7 +126436,7 @@
     "dataSource": "osm",
     "sourceId": "node/5060523226",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -126537,7 +126488,7 @@
     "dataSource": "osm",
     "sourceId": "node/7237855191",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -126588,7 +126539,7 @@
     "dataSource": "osm",
     "sourceId": "node/8626335718",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -126639,7 +126590,7 @@
     "dataSource": "osm",
     "sourceId": "node/10114146609",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -126690,7 +126641,7 @@
     "dataSource": "osm",
     "sourceId": "node/12307306143",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -126741,7 +126692,7 @@
     "dataSource": "osm",
     "sourceId": "way/926953496",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -126790,7 +126741,7 @@
     "dataSource": "osm",
     "sourceId": "node/2138855924",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -126839,7 +126790,7 @@
     "dataSource": "osm",
     "sourceId": "node/2395655179",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -126888,7 +126839,7 @@
     "dataSource": "osm",
     "sourceId": "node/2612126588",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -126937,7 +126888,7 @@
     "dataSource": "osm",
     "sourceId": "node/2837652312",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -126986,7 +126937,7 @@
     "dataSource": "osm",
     "sourceId": "node/2893059718",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -127036,7 +126987,7 @@
     "dataSource": "osm",
     "sourceId": "node/6936180867",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -127085,7 +127036,7 @@
     "dataSource": "osm",
     "sourceId": "node/7457794399",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -127134,7 +127085,7 @@
     "dataSource": "osm",
     "sourceId": "node/7458510473",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -127187,7 +127138,7 @@
     "dataSource": "osm",
     "sourceId": "node/7461702916",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -127236,7 +127187,7 @@
     "dataSource": "osm",
     "sourceId": "node/7510895382",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -127285,7 +127236,7 @@
     "dataSource": "osm",
     "sourceId": "node/2147489938",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -127334,7 +127285,7 @@
     "dataSource": "osm",
     "sourceId": "node/2250239188",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -127383,7 +127334,7 @@
     "dataSource": "osm",
     "sourceId": "node/2280973652",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -127432,7 +127383,7 @@
     "dataSource": "osm",
     "sourceId": "node/2400247343",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -127481,7 +127432,7 @@
     "dataSource": "osm",
     "sourceId": "node/2749993127",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -127530,7 +127481,7 @@
     "dataSource": "osm",
     "sourceId": "node/2801088063",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -127582,7 +127533,7 @@
     "dataSource": "osm",
     "sourceId": "node/2847880049",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -127631,7 +127582,7 @@
     "dataSource": "osm",
     "sourceId": "node/2849744893",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -127683,7 +127634,7 @@
     "dataSource": "osm",
     "sourceId": "node/2921784469",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -127734,7 +127685,7 @@
     "dataSource": "osm",
     "sourceId": "node/3258047171",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -127783,7 +127734,7 @@
     "dataSource": "osm",
     "sourceId": "node/3430412171",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -127832,7 +127783,7 @@
     "dataSource": "osm",
     "sourceId": "node/3430412173",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -127881,7 +127832,7 @@
     "dataSource": "osm",
     "sourceId": "node/3442454748",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -127930,7 +127881,7 @@
     "dataSource": "osm",
     "sourceId": "node/3450643518",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -127979,7 +127930,7 @@
     "dataSource": "osm",
     "sourceId": "node/3450643519",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -128028,7 +127979,7 @@
     "dataSource": "osm",
     "sourceId": "node/3752569194",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -128077,7 +128028,7 @@
     "dataSource": "osm",
     "sourceId": "node/4052716597",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -128126,7 +128077,7 @@
     "dataSource": "osm",
     "sourceId": "node/4075104503",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -128178,7 +128129,7 @@
     "dataSource": "osm",
     "sourceId": "node/4241485511",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -128227,7 +128178,7 @@
     "dataSource": "osm",
     "sourceId": "node/4281294793",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -128278,7 +128229,7 @@
     "dataSource": "osm",
     "sourceId": "node/4581107690",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -128327,7 +128278,7 @@
     "dataSource": "osm",
     "sourceId": "node/4837953758",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -128379,7 +128330,7 @@
     "dataSource": "osm",
     "sourceId": "node/4872221070",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -128428,7 +128379,7 @@
     "dataSource": "osm",
     "sourceId": "node/4934809581",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -128480,7 +128431,7 @@
     "dataSource": "osm",
     "sourceId": "node/5044370098",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -128532,7 +128483,7 @@
     "dataSource": "osm",
     "sourceId": "node/5121016347",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -128581,7 +128532,7 @@
     "dataSource": "osm",
     "sourceId": "node/5302274098",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -128630,7 +128581,7 @@
     "dataSource": "osm",
     "sourceId": "node/5303747121",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -128682,7 +128633,7 @@
     "dataSource": "osm",
     "sourceId": "node/5309582701",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -128731,7 +128682,7 @@
     "dataSource": "osm",
     "sourceId": "node/5418364170",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -128780,7 +128731,7 @@
     "dataSource": "osm",
     "sourceId": "node/5430934679",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -128829,7 +128780,7 @@
     "dataSource": "osm",
     "sourceId": "node/5620941038",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -128878,7 +128829,7 @@
     "dataSource": "osm",
     "sourceId": "node/5715067556",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -128927,7 +128878,7 @@
     "dataSource": "osm",
     "sourceId": "node/5810041508",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -128979,7 +128930,7 @@
     "dataSource": "osm",
     "sourceId": "node/5924170979",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -129028,7 +128979,7 @@
     "dataSource": "osm",
     "sourceId": "node/5925659051",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -129077,7 +129028,7 @@
     "dataSource": "osm",
     "sourceId": "node/6219686987",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -129126,7 +129077,7 @@
     "dataSource": "osm",
     "sourceId": "node/6221006806",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -129175,7 +129126,7 @@
     "dataSource": "osm",
     "sourceId": "node/6456415085",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -129224,7 +129175,7 @@
     "dataSource": "osm",
     "sourceId": "node/6460878785",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -129273,7 +129224,7 @@
     "dataSource": "osm",
     "sourceId": "node/6460915285",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -129322,7 +129273,7 @@
     "dataSource": "osm",
     "sourceId": "node/6462150685",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -129373,7 +129324,7 @@
     "dataSource": "osm",
     "sourceId": "node/7038550517",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -129422,7 +129373,7 @@
     "dataSource": "osm",
     "sourceId": "node/7108596086",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -129471,7 +129422,7 @@
     "dataSource": "osm",
     "sourceId": "node/7164268310",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -129523,7 +129474,7 @@
     "dataSource": "osm",
     "sourceId": "node/7270821186",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -129572,7 +129523,7 @@
     "dataSource": "osm",
     "sourceId": "node/7473115218",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -129621,7 +129572,7 @@
     "dataSource": "osm",
     "sourceId": "node/7473115220",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -129670,7 +129621,7 @@
     "dataSource": "osm",
     "sourceId": "node/7477574405",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -129719,7 +129670,7 @@
     "dataSource": "osm",
     "sourceId": "node/7477574408",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -129768,7 +129719,7 @@
     "dataSource": "osm",
     "sourceId": "node/7477574409",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -129817,7 +129768,7 @@
     "dataSource": "osm",
     "sourceId": "node/7571832971",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -129866,7 +129817,7 @@
     "dataSource": "osm",
     "sourceId": "node/8602866824",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -129915,7 +129866,7 @@
     "dataSource": "osm",
     "sourceId": "node/9113838784",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -129964,7 +129915,7 @@
     "dataSource": "osm",
     "sourceId": "node/9354952290",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -130013,7 +129964,7 @@
     "dataSource": "osm",
     "sourceId": "node/9758771914",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -130062,7 +130013,7 @@
     "dataSource": "osm",
     "sourceId": "node/10712531205",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -130111,7 +130062,7 @@
     "dataSource": "osm",
     "sourceId": "node/11108951636",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -130160,7 +130111,7 @@
     "dataSource": "osm",
     "sourceId": "node/11282645107",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -130211,7 +130162,7 @@
     "dataSource": "osm",
     "sourceId": "node/12258751572",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -130260,7 +130211,7 @@
     "dataSource": "osm",
     "sourceId": "node/12384580434",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -130309,7 +130260,7 @@
     "dataSource": "osm",
     "sourceId": "node/12511804695",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -130358,7 +130309,7 @@
     "dataSource": "osm",
     "sourceId": "node/12541886679",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -130407,7 +130358,7 @@
     "dataSource": "osm",
     "sourceId": "node/12854543326",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -130458,7 +130409,7 @@
     "dataSource": "osm",
     "sourceId": "node/13191797102",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -130507,7 +130458,7 @@
     "dataSource": "osm",
     "sourceId": "node/13327199548",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -130556,7 +130507,7 @@
     "dataSource": "osm",
     "sourceId": "node/13338030203",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -130605,7 +130556,7 @@
     "dataSource": "osm",
     "sourceId": "node/13358649821",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -130654,7 +130605,7 @@
     "dataSource": "osm",
     "sourceId": "node/13375209503",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -130703,7 +130654,7 @@
     "dataSource": "osm",
     "sourceId": "node/13429679825",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -130752,7 +130703,7 @@
     "dataSource": "osm",
     "sourceId": "node/13671733401",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -130801,7 +130752,7 @@
     "dataSource": "osm",
     "sourceId": "node/13790117173",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -130850,7 +130801,7 @@
     "dataSource": "osm",
     "sourceId": "node/14072982985",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -130901,7 +130852,7 @@
     "dataSource": "osm",
     "sourceId": "node/14089073493",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -130950,7 +130901,7 @@
     "dataSource": "osm",
     "sourceId": "node/14247306901",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -130999,7 +130950,7 @@
     "dataSource": "osm",
     "sourceId": "way/114252589",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -131048,7 +130999,7 @@
     "dataSource": "osm",
     "sourceId": "way/360126502",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -131097,7 +131048,7 @@
     "dataSource": "osm",
     "sourceId": "way/394378603",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -131149,7 +131100,7 @@
     "dataSource": "osm",
     "sourceId": "way/523180599",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -131198,7 +131149,7 @@
     "dataSource": "osm",
     "sourceId": "way/1511793545",
     "qualityScore": 5,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -131247,7 +131198,7 @@
     "dataSource": "osm",
     "sourceId": "node/2139723549",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -131296,7 +131247,7 @@
     "dataSource": "osm",
     "sourceId": "node/2787399172",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -131346,7 +131297,7 @@
     "dataSource": "osm",
     "sourceId": "node/7463149416",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -131395,7 +131346,7 @@
     "dataSource": "osm",
     "sourceId": "node/8285517808",
     "qualityScore": 3,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -131444,7 +131395,7 @@
     "dataSource": "osm",
     "sourceId": "node/1069245638",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -131493,7 +131444,7 @@
     "dataSource": "osm",
     "sourceId": "node/2138856067",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -131542,7 +131493,7 @@
     "dataSource": "osm",
     "sourceId": "node/2283987163",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -131591,7 +131542,7 @@
     "dataSource": "osm",
     "sourceId": "node/2393825394",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -131640,7 +131591,7 @@
     "dataSource": "osm",
     "sourceId": "node/2396921099",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -131689,7 +131640,7 @@
     "dataSource": "osm",
     "sourceId": "node/2400247349",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -131738,7 +131689,7 @@
     "dataSource": "osm",
     "sourceId": "node/2400409831",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -131787,7 +131738,7 @@
     "dataSource": "osm",
     "sourceId": "node/2401279023",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -131836,7 +131787,7 @@
     "dataSource": "osm",
     "sourceId": "node/2406781748",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -131885,7 +131836,7 @@
     "dataSource": "osm",
     "sourceId": "node/2417487885",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -131934,7 +131885,7 @@
     "dataSource": "osm",
     "sourceId": "node/2418893859",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -131983,7 +131934,7 @@
     "dataSource": "osm",
     "sourceId": "node/2418893867",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -132032,7 +131983,7 @@
     "dataSource": "osm",
     "sourceId": "node/2524023994",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -132081,7 +132032,7 @@
     "dataSource": "osm",
     "sourceId": "node/2621795970",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -132130,7 +132081,7 @@
     "dataSource": "osm",
     "sourceId": "node/2649185463",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -132179,7 +132130,7 @@
     "dataSource": "osm",
     "sourceId": "node/2788516517",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -132228,7 +132179,7 @@
     "dataSource": "osm",
     "sourceId": "node/2837415217",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -132277,7 +132228,7 @@
     "dataSource": "osm",
     "sourceId": "node/2920551743",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -132326,7 +132277,7 @@
     "dataSource": "osm",
     "sourceId": "node/2927794889",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -132375,7 +132326,7 @@
     "dataSource": "osm",
     "sourceId": "node/2927794890",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -132424,7 +132375,7 @@
     "dataSource": "osm",
     "sourceId": "node/3002118946",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -132473,7 +132424,7 @@
     "dataSource": "osm",
     "sourceId": "node/3051453947",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -132522,7 +132473,7 @@
     "dataSource": "osm",
     "sourceId": "node/3092600604",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -132571,7 +132522,7 @@
     "dataSource": "osm",
     "sourceId": "node/3092600606",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -132620,7 +132571,7 @@
     "dataSource": "osm",
     "sourceId": "node/3123632437",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -132669,7 +132620,7 @@
     "dataSource": "osm",
     "sourceId": "node/3156362830",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -132718,7 +132669,7 @@
     "dataSource": "osm",
     "sourceId": "node/3198271274",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -132767,7 +132718,7 @@
     "dataSource": "osm",
     "sourceId": "node/3198273355",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -132816,7 +132767,7 @@
     "dataSource": "osm",
     "sourceId": "node/3258630218",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -132865,7 +132816,7 @@
     "dataSource": "osm",
     "sourceId": "node/3265495489",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -132914,7 +132865,7 @@
     "dataSource": "osm",
     "sourceId": "node/3285623826",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -132963,7 +132914,7 @@
     "dataSource": "osm",
     "sourceId": "node/3292047371",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -133012,7 +132963,7 @@
     "dataSource": "osm",
     "sourceId": "node/3442979945",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -133061,7 +133012,7 @@
     "dataSource": "osm",
     "sourceId": "node/3444669493",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -133110,7 +133061,7 @@
     "dataSource": "osm",
     "sourceId": "node/3452018948",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -133159,7 +133110,7 @@
     "dataSource": "osm",
     "sourceId": "node/3455554042",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -133208,7 +133159,7 @@
     "dataSource": "osm",
     "sourceId": "node/3625470778",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -133257,7 +133208,7 @@
     "dataSource": "osm",
     "sourceId": "node/3625476601",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -133306,7 +133257,7 @@
     "dataSource": "osm",
     "sourceId": "node/3635040226",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -133355,7 +133306,7 @@
     "dataSource": "osm",
     "sourceId": "node/3636370192",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -133404,7 +133355,7 @@
     "dataSource": "osm",
     "sourceId": "node/3647625206",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -133453,7 +133404,7 @@
     "dataSource": "osm",
     "sourceId": "node/3647625207",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -133502,7 +133453,7 @@
     "dataSource": "osm",
     "sourceId": "node/3671191291",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -133551,7 +133502,7 @@
     "dataSource": "osm",
     "sourceId": "node/3747916501",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -133600,7 +133551,7 @@
     "dataSource": "osm",
     "sourceId": "node/3761232964",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -133649,7 +133600,7 @@
     "dataSource": "osm",
     "sourceId": "node/3812520891",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -133698,7 +133649,7 @@
     "dataSource": "osm",
     "sourceId": "node/3816750394",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -133747,7 +133698,7 @@
     "dataSource": "osm",
     "sourceId": "node/3896641549",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -133796,7 +133747,7 @@
     "dataSource": "osm",
     "sourceId": "node/3901198822",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -133845,7 +133796,7 @@
     "dataSource": "osm",
     "sourceId": "node/3902479207",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲",
     "michelinAward": "bib_gourmand",
     "cuisine": "肉燥飯"
@@ -133896,7 +133847,7 @@
     "dataSource": "osm",
     "sourceId": "node/3939881804",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -133945,7 +133896,7 @@
     "dataSource": "osm",
     "sourceId": "node/3993197117",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -133994,7 +133945,7 @@
     "dataSource": "osm",
     "sourceId": "node/3997539738",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -134043,7 +133994,7 @@
     "dataSource": "osm",
     "sourceId": "node/4007042166",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -134092,7 +134043,7 @@
     "dataSource": "osm",
     "sourceId": "node/4007042167",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -134141,7 +134092,7 @@
     "dataSource": "osm",
     "sourceId": "node/4007042168",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -134190,7 +134141,7 @@
     "dataSource": "osm",
     "sourceId": "node/4032552559",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -134239,7 +134190,7 @@
     "dataSource": "osm",
     "sourceId": "node/4032552560",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -134288,7 +134239,7 @@
     "dataSource": "osm",
     "sourceId": "node/4032552561",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -134337,7 +134288,7 @@
     "dataSource": "osm",
     "sourceId": "node/4032552566",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -134386,7 +134337,7 @@
     "dataSource": "osm",
     "sourceId": "node/4052756831",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -134435,7 +134386,7 @@
     "dataSource": "osm",
     "sourceId": "node/4061748875",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -134484,7 +134435,7 @@
     "dataSource": "osm",
     "sourceId": "node/4061748876",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -134533,7 +134484,7 @@
     "dataSource": "osm",
     "sourceId": "node/4080933801",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -134582,7 +134533,7 @@
     "dataSource": "osm",
     "sourceId": "node/4099756897",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -134631,7 +134582,7 @@
     "dataSource": "osm",
     "sourceId": "node/4172536338",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -134680,7 +134631,7 @@
     "dataSource": "osm",
     "sourceId": "node/4242359894",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -134729,7 +134680,7 @@
     "dataSource": "osm",
     "sourceId": "node/4277852325",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -134778,7 +134729,7 @@
     "dataSource": "osm",
     "sourceId": "node/4322635189",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -134827,7 +134778,7 @@
     "dataSource": "osm",
     "sourceId": "node/4340806790",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -134876,7 +134827,7 @@
     "dataSource": "osm",
     "sourceId": "node/4369777489",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -134925,7 +134876,7 @@
     "dataSource": "osm",
     "sourceId": "node/4373083090",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -134974,7 +134925,7 @@
     "dataSource": "osm",
     "sourceId": "node/4394870654",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -135023,7 +134974,7 @@
     "dataSource": "osm",
     "sourceId": "node/4408715092",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -135072,7 +135023,7 @@
     "dataSource": "osm",
     "sourceId": "node/4408715100",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -135121,7 +135072,7 @@
     "dataSource": "osm",
     "sourceId": "node/4408731589",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲",
     "michelinAward": "bib_gourmand",
     "cuisine": "羊肉"
@@ -135172,7 +135123,7 @@
     "dataSource": "osm",
     "sourceId": "node/4503270589",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -135221,7 +135172,7 @@
     "dataSource": "osm",
     "sourceId": "node/4503270590",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -135270,7 +135221,7 @@
     "dataSource": "osm",
     "sourceId": "node/4503271389",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -135319,7 +135270,7 @@
     "dataSource": "osm",
     "sourceId": "node/4539098944",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -135368,7 +135319,7 @@
     "dataSource": "osm",
     "sourceId": "node/4549181595",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -135417,7 +135368,7 @@
     "dataSource": "osm",
     "sourceId": "node/4559831889",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -135466,7 +135417,7 @@
     "dataSource": "osm",
     "sourceId": "node/4568749995",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -135515,7 +135466,7 @@
     "dataSource": "osm",
     "sourceId": "node/4571751490",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -135564,7 +135515,7 @@
     "dataSource": "osm",
     "sourceId": "node/4571755390",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -135613,7 +135564,7 @@
     "dataSource": "osm",
     "sourceId": "node/4571791890",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -135662,7 +135613,7 @@
     "dataSource": "osm",
     "sourceId": "node/4580960897",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -135711,7 +135662,7 @@
     "dataSource": "osm",
     "sourceId": "node/4580960899",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -135760,7 +135711,7 @@
     "dataSource": "osm",
     "sourceId": "node/4581049590",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -135809,7 +135760,7 @@
     "dataSource": "osm",
     "sourceId": "node/4581111590",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -135858,7 +135809,7 @@
     "dataSource": "osm",
     "sourceId": "node/4581111991",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -135907,7 +135858,7 @@
     "dataSource": "osm",
     "sourceId": "node/4581267391",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -135956,7 +135907,7 @@
     "dataSource": "osm",
     "sourceId": "node/4582281089",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -136005,7 +135956,7 @@
     "dataSource": "osm",
     "sourceId": "node/4583773089",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -136054,7 +136005,7 @@
     "dataSource": "osm",
     "sourceId": "node/4584022190",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -136103,7 +136054,7 @@
     "dataSource": "osm",
     "sourceId": "node/4625373910",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -136152,7 +136103,7 @@
     "dataSource": "osm",
     "sourceId": "node/4625488598",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -136201,7 +136152,7 @@
     "dataSource": "osm",
     "sourceId": "node/4709294689",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -136250,7 +136201,7 @@
     "dataSource": "osm",
     "sourceId": "node/4733430921",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -136299,7 +136250,7 @@
     "dataSource": "osm",
     "sourceId": "node/4733430923",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -136348,7 +136299,7 @@
     "dataSource": "osm",
     "sourceId": "node/4768917342",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -136397,7 +136348,7 @@
     "dataSource": "osm",
     "sourceId": "node/4772098422",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -136446,7 +136397,7 @@
     "dataSource": "osm",
     "sourceId": "node/4809752268",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -136495,7 +136446,7 @@
     "dataSource": "osm",
     "sourceId": "node/4809791807",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -136544,7 +136495,7 @@
     "dataSource": "osm",
     "sourceId": "node/4824069739",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -136593,7 +136544,7 @@
     "dataSource": "osm",
     "sourceId": "node/4837960640",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -136642,7 +136593,7 @@
     "dataSource": "osm",
     "sourceId": "node/4837996921",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -136691,7 +136642,7 @@
     "dataSource": "osm",
     "sourceId": "node/4838105023",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -136740,7 +136691,7 @@
     "dataSource": "osm",
     "sourceId": "node/4841826688",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -136789,7 +136740,7 @@
     "dataSource": "osm",
     "sourceId": "node/4849336534",
     "qualityScore": 4,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -136843,7 +136794,7 @@
     "michelinAward": "bib_gourmand",
     "cuisine": "鹹粥",
     "qualityScore": 7,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -136897,7 +136848,7 @@
     "michelinAward": "bib_gourmand",
     "cuisine": "米糕",
     "qualityScore": 7,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -136951,7 +136902,7 @@
     "michelinAward": "bib_gourmand",
     "cuisine": "台灣料理",
     "qualityScore": 7,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -137005,7 +136956,7 @@
     "michelinAward": "bib_gourmand",
     "cuisine": "涮牛肉",
     "qualityScore": 7,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -137059,7 +137010,7 @@
     "michelinAward": "bib_gourmand",
     "cuisine": "菜粽",
     "qualityScore": 7,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -137113,7 +137064,7 @@
     "michelinAward": "bib_gourmand",
     "cuisine": "鴨肉飯",
     "qualityScore": 7,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -137167,7 +137118,7 @@
     "michelinAward": "bib_gourmand",
     "cuisine": "牛肉",
     "qualityScore": 7,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -137221,7 +137172,7 @@
     "michelinAward": "bib_gourmand",
     "cuisine": "肉燥飯",
     "qualityScore": 7,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -137275,7 +137226,7 @@
     "michelinAward": "bib_gourmand",
     "cuisine": "台灣料理",
     "qualityScore": 7,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -137294,8 +137245,8 @@
     "priceLabel": "$$",
     "address": "高雄市",
     "hours": "請查詢官方資訊",
-    "lat": 22.836711,
-    "lng": 120.532129,
+    "lat": 22.838212,
+    "lng": 120.532392,
     "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
     "accent": "#c8956c",
     "description": "廖記米糕入選米其林必比登推介，以合理價格提供優質米糕。必比登代表「物超所值」的好餐廳，注重食物本味與烹調功夫。位於高雄市，是在地美食文化的鮮活縮影。",
@@ -137317,7 +137268,7 @@
       "strollerFriendly": "notListed",
       "parkingInfo": "停車資訊請向店家確認。"
     },
-    "mapsUrl": "https://www.google.com/maps/search/%E5%BB%96%E8%A8%98%E7%B1%B3%E7%B3%95/@22.836711,120.532129,17z",
+    "mapsUrl": "https://www.google.com/maps/search/%E5%BB%96%E8%A8%98%E7%B1%B3%E7%B3%95/@22.838212,120.532392,17z",
     "sources": [
       {
         "type": "官方資料",
@@ -137329,7 +137280,7 @@
     "michelinAward": "bib_gourmand",
     "cuisine": "米糕",
     "qualityScore": 7,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -137383,7 +137334,7 @@
     "michelinAward": "bib_gourmand",
     "cuisine": "油飯",
     "qualityScore": 7,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -137402,8 +137353,8 @@
     "priceLabel": "$$",
     "address": "高雄市九如二路",
     "hours": "請查詢官方資訊",
-    "lat": 22.6416712,
-    "lng": 120.2969304,
+    "lat": 22.6407676,
+    "lng": 120.3099862,
     "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=80",
     "accent": "#c8956c",
     "description": "老新台菜入選米其林必比登推介，以合理價格提供優質台灣料理。必比登代表「物超所值」的好餐廳，注重食物本味與烹調功夫。位於高雄市，是在地美食文化的鮮活縮影。",
@@ -137425,7 +137376,7 @@
       "strollerFriendly": "notListed",
       "parkingInfo": "停車資訊請向店家確認。"
     },
-    "mapsUrl": "https://www.google.com/maps/search/%E8%80%81%E6%96%B0%E5%8F%B0%E8%8F%9C/@22.641671,120.296930,17z",
+    "mapsUrl": "https://www.google.com/maps/search/%E8%80%81%E6%96%B0%E5%8F%B0%E8%8F%9C/@22.640768,120.309986,17z",
     "sources": [
       {
         "type": "官方資料",
@@ -137437,7 +137388,7 @@
     "michelinAward": "bib_gourmand",
     "cuisine": "台灣料理",
     "qualityScore": 7,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -137491,7 +137442,7 @@
     "michelinAward": "bib_gourmand",
     "cuisine": "台灣料理",
     "qualityScore": 7,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   },
   {
@@ -137545,7 +137496,7 @@
     "michelinAward": "bib_gourmand",
     "cuisine": "泰式料理",
     "qualityScore": 7,
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "placeType": "餐飲"
   }
 ]

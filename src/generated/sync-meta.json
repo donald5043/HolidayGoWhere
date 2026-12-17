@@ -15,10 +15,10 @@
   "eventSourceCount": 1338,
   "eventPublishedCount": 95,
   "eventRejected": {
-    "expired": 1206,
+    "expired": 1207,
     "coordinate": 0,
     "duplicate": 1,
-    "relevance": 36
+    "relevance": 35
   },
   "candidateCount": 6871,
   "publishedCount": 6871,
@@ -54,30 +54,30 @@
     "農場體驗": 403
   },
   "amenityCoverage": {
-    "accessibility": 392,
+    "accessibility": 396,
     "ramp": 17,
     "nursingRoom": 366,
-    "diaperTable": 242,
+    "diaperTable": 235,
     "familyRestroom": 76,
     "parking": 258,
     "strollerFriendly": 42
   },
   "officialAmenityMatches": {
-    "accessibility": 346,
+    "accessibility": 349,
     "ramp": 0,
     "nursingRoom": 355,
-    "diaperTable": 242,
+    "diaperTable": 235,
     "familyRestroom": 73,
     "parking": 0,
     "strollerFriendly": 0
   },
   "familyOpenData": {
     "nursingKeptFromLastSync": false,
-    "toiletKeptFromLastSync": true,
+    "toiletKeptFromLastSync": false,
     "nursingCount": 8160,
-    "toiletCount": 0,
+    "toiletCount": 45941,
     "nursingUpdatedAt": "2026-08-13 19:25:41",
-    "toiletUpdatedAt": "",
+    "toiletUpdatedAt": "2026-12-17 01:11:29",
     "sources": [
       {
         "id": 23750,
