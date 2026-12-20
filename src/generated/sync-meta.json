@@ -1,7 +1,7 @@
 {
   "sourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip",
-  "sourceUpdatedAt": "2026-12-19T02:30:03+08:00",
-  "generatedFromSourceAt": "2026-12-19T02:30:03+08:00",
+  "sourceUpdatedAt": "2026-12-20T02:30:03+08:00",
+  "generatedFromSourceAt": "2026-12-20T02:30:03+08:00",
   "sourceCount": 5945,
   "restaurantSourceCount": 4644,
   "restaurantPublishedCount": 3533,
@@ -13,21 +13,21 @@
     "quality": 815
   },
   "eventSourceCount": 1345,
-  "eventPublishedCount": 94,
+  "eventPublishedCount": 89,
   "eventRejected": {
-    "expired": 1211,
+    "expired": 1216,
     "coordinate": 0,
     "duplicate": 1,
     "relevance": 39
   },
-  "candidateCount": 6870,
-  "publishedCount": 6870,
+  "candidateCount": 6865,
+  "publishedCount": 6865,
   "featuredCount": 300,
   "regionCounts": {
-    "北部": 1913,
+    "北部": 1910,
     "中部": 2301,
-    "南部": 1393,
-    "東部": 796,
+    "南部": 1392,
+    "東部": 795,
     "離島": 467
   },
   "rejected": {
@@ -44,7 +44,7 @@
     "咖啡下午茶": 321,
     "室內餐廳": 2644,
     "探索學習": 231,
-    "本週活動": 94,
+    "本週活動": 89,
     "甜點冰品": 396,
     "百貨商場": 38,
     "自然放電": 1363,
@@ -77,7 +77,7 @@
     "nursingCount": 8160,
     "toiletCount": 45941,
     "nursingUpdatedAt": "2026-08-13 19:25:41",
-    "toiletUpdatedAt": "2026-12-19 01:10:54",
+    "toiletUpdatedAt": "2026-12-20 01:10:32",
     "sources": [
       {
         "id": 23750,
