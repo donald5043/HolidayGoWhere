@@ -1,7 +1,7 @@
 {
   "sourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip",
-  "sourceUpdatedAt": "2026-12-25T02:30:15+08:00",
-  "generatedFromSourceAt": "2026-12-25T02:30:15+08:00",
+  "sourceUpdatedAt": "2026-12-26T02:30:04+08:00",
+  "generatedFromSourceAt": "2026-12-26T02:30:04+08:00",
   "sourceCount": 5947,
   "restaurantSourceCount": 4644,
   "restaurantPublishedCount": 3644,
@@ -13,20 +13,20 @@
     "quality": 815
   },
   "eventSourceCount": 1346,
-  "eventPublishedCount": 82,
+  "eventPublishedCount": 84,
   "eventRejected": {
-    "expired": 1226,
+    "expired": 1224,
     "coordinate": 0,
     "duplicate": 1,
     "relevance": 37
   },
-  "candidateCount": 7013,
-  "publishedCount": 7013,
+  "candidateCount": 7015,
+  "publishedCount": 7015,
   "featuredCount": 300,
   "regionCounts": {
-    "北部": 1906,
+    "北部": 1907,
     "中部": 2303,
-    "南部": 1545,
+    "南部": 1546,
     "東部": 793,
     "離島": 466
   },
@@ -44,7 +44,7 @@
     "咖啡下午茶": 324,
     "室內餐廳": 2743,
     "探索學習": 235,
-    "本週活動": 82,
+    "本週活動": 84,
     "甜點冰品": 403,
     "百貨商場": 38,
     "自然放電": 1383,
@@ -56,7 +56,7 @@
   "amenityCoverage": {
     "accessibility": 399,
     "ramp": 17,
-    "nursingRoom": 373,
+    "nursingRoom": 374,
     "diaperTable": 235,
     "familyRestroom": 76,
     "parking": 290,
@@ -65,7 +65,7 @@
   "officialAmenityMatches": {
     "accessibility": 352,
     "ramp": 0,
-    "nursingRoom": 362,
+    "nursingRoom": 363,
     "diaperTable": 235,
     "familyRestroom": 73,
     "parking": 0,
@@ -73,11 +73,11 @@
   },
   "familyOpenData": {
     "nursingKeptFromLastSync": false,
-    "toiletKeptFromLastSync": true,
+    "toiletKeptFromLastSync": false,
     "nursingCount": 8160,
-    "toiletCount": 0,
+    "toiletCount": 45941,
     "nursingUpdatedAt": "2026-08-13 19:25:41",
-    "toiletUpdatedAt": "",
+    "toiletUpdatedAt": "2026-12-26 01:12:40",
     "sources": [
       {
         "id": 23750,
