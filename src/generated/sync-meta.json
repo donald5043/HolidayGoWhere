@@ -1,7 +1,7 @@
 {
   "sourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip",
-  "sourceUpdatedAt": "2026-12-26T02:30:04+08:00",
-  "generatedFromSourceAt": "2026-12-26T02:30:04+08:00",
+  "sourceUpdatedAt": "2026-12-26T14:30:08+08:00",
+  "generatedFromSourceAt": "2026-12-26T14:30:08+08:00",
   "sourceCount": 5947,
   "restaurantSourceCount": 4644,
   "restaurantPublishedCount": 3644,
@@ -15,10 +15,10 @@
   "eventSourceCount": 1346,
   "eventPublishedCount": 84,
   "eventRejected": {
-    "expired": 1224,
+    "expired": 1225,
     "coordinate": 0,
     "duplicate": 1,
-    "relevance": 37
+    "relevance": 36
   },
   "candidateCount": 7015,
   "publishedCount": 7015,
@@ -77,7 +77,7 @@
     "nursingCount": 8160,
     "toiletCount": 45941,
     "nursingUpdatedAt": "2026-08-13 19:25:41",
-    "toiletUpdatedAt": "2026-12-26 01:12:40",
+    "toiletUpdatedAt": "2026-12-27 01:12:01",
     "sources": [
       {
         "id": 23750,

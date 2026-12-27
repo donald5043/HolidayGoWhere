@@ -1831,159 +1831,6 @@
     }
   },
   {
-    "id": "Event_A15010500H_000008",
-    "name": "2026 馬祖海洋觀光",
-    "region": "離島",
-    "city": "連江縣",
-    "district": "南竿鄉",
-    "ageMin": 0,
-    "ageMax": 12,
-    "setting": "室外",
-    "duration": "半日",
-    "category": "本週活動",
-    "rating": null,
-    "reviews": 0,
-    "priceLabel": "請查官網",
-    "address": "連江縣南竿鄉仁愛村95-2號",
-    "hours": "4/29－12/31",
-    "lat": 26.158879,
-    "lng": 119.949734,
-    "image": "https://www.matsu-nsa.gov.tw/api/uploads/news/%E9%A6%AC%E7%A5%96%E6%B5%B7%E6%B4%8B%E8%A7%80%E5%85%891920x720_0_0.jpg",
-    "imageCandidates": [],
-    "accent": "#ff6b6b",
-    "description": "今年活動以「海上看莒光」、「海上看東引」、「親子海上觀光遊憩」及「馬鼻灣假日市集音樂會」等多元形式展開，結合海上視角與島嶼文化，邀請旅人以嶄新的方式重新認識馬祖。",
-    "highlights": [
-      "本週末限定",
-      "期間限定",
-      "親子新鮮事"
-    ],
-    "facilities": [
-      "出發前請確認設施"
-    ],
-    "familyAmenities": {
-      "accessibility": "notListed",
-      "ramp": "notListed",
-      "nursingRoom": "notListed",
-      "diaperTable": "notListed",
-      "familyRestroom": "notListed",
-      "parking": "notListed",
-      "strollerFriendly": "notListed",
-      "parkingInfo": "官方資料尚未提供停車資訊。",
-      "evidence": []
-    },
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=2026%20%E9%A6%AC%E7%A5%96%E6%B5%B7%E6%B4%8B%E8%A7%80%E5%85%89%20%E9%80%A3%E6%B1%9F%E7%B8%A3%E5%8D%97%E7%AB%BF%E9%84%89%E4%BB%81%E6%84%9B%E6%9D%9195-2%E8%99%9F",
-    "sources": [
-      {
-        "type": "Instagram",
-        "label": "查看 #2026馬祖海洋觀光",
-        "url": "https://www.instagram.com/explore/tags/2026%E9%A6%AC%E7%A5%96%E6%B5%B7%E6%B4%8B%E8%A7%80%E5%85%89/"
-      },
-      {
-        "type": "部落格",
-        "label": "搜尋親子遊記",
-        "url": "https://www.google.com/search?q=2026%20%E9%A6%AC%E7%A5%96%E6%B5%B7%E6%B4%8B%E8%A7%80%E5%85%89%20%E8%A6%AA%E5%AD%90%20%E9%83%A8%E8%90%BD%E6%A0%BC"
-      }
-    ],
-    "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
-    "sourceId": "Event_A15010500H_000008",
-    "qualityScore": 10,
-    "updatedAt": "2026-09-24T16:31:44+08:00",
-    "rainyDay": false,
-    "placeType": "活動",
-    "eventStart": "2026-04-29T00:00:00+08:00",
-    "eventEnd": "2026-12-31T00:00:00+08:00",
-    "weekendEvent": true,
-    "familyEvidence": [],
-    "qualityScoreV2": 81,
-    "completeness": {
-      "score": 33,
-      "missing": [
-        "官方網站",
-        "票價資訊",
-        "親子設施",
-        "詳細介紹"
-      ]
-    }
-  },
-  {
-    "id": "Event_A15010000H_081943",
-    "name": "微光馬祖",
-    "region": "離島",
-    "city": "連江縣",
-    "district": "南竿鄉",
-    "ageMin": 3,
-    "ageMax": 12,
-    "setting": "室外",
-    "duration": "半日",
-    "category": "本週活動",
-    "rating": null,
-    "reviews": 0,
-    "priceLabel": "請查官網",
-    "address": "連江縣南竿鄉仁愛村95之1號",
-    "hours": "4/1－12/31",
-    "lat": 26.14506,
-    "lng": 119.9263,
-    "image": "https://www.taiwan.net.tw/att/event/efeea151-00f6-4c8d-b77d-ec64b5230feb.jpg",
-    "imageCandidates": [],
-    "accent": "#ff6b6b",
-    "description": "從戰地風光、閩東文化、宗教信仰到自然生態，馬祖四鄉五島各自擁有獨特魅力，而今年更透過全新規劃的「2026微光馬祖系列活動」，邀請旅人走進島嶼深處，用更緩慢也更貼近土地的方式，重新認識馬祖一年四季的美！媽祖在馬祖2026 微光⾺祖⾸先登場的第⼀道「佛光」，由「媽祖在⾺祖」揭開序幕。⾺祖境天后宮擁有世界唯⼀媽祖得道昇天靈穴，每年農曆 3 月 23 日依循古禮舉辦…",
-    "highlights": [
-      "本週末限定",
-      "期間限定",
-      "親子新鮮事"
-    ],
-    "facilities": [
-      "出發前請確認設施"
-    ],
-    "familyAmenities": {
-      "accessibility": "notListed",
-      "ramp": "notListed",
-      "nursingRoom": "notListed",
-      "diaperTable": "notListed",
-      "familyRestroom": "notListed",
-      "parking": "notListed",
-      "strollerFriendly": "notListed",
-      "parkingInfo": "官方資料尚未提供停車資訊。",
-      "evidence": []
-    },
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%BE%AE%E5%85%89%E9%A6%AC%E7%A5%96%20%E9%80%A3%E6%B1%9F%E7%B8%A3%E5%8D%97%E7%AB%BF%E9%84%89%E4%BB%81%E6%84%9B%E6%9D%9195%E4%B9%8B1%E8%99%9F",
-    "sources": [
-      {
-        "type": "官方網站",
-        "label": "查看官方資訊",
-        "url": "https://www.matsu-nsa.gov.tw/zh-TW/activities/4023"
-      },
-      {
-        "type": "Instagram",
-        "label": "查看 #微光馬祖",
-        "url": "https://www.instagram.com/explore/tags/%E5%BE%AE%E5%85%89%E9%A6%AC%E7%A5%96/"
-      },
-      {
-        "type": "部落格",
-        "label": "搜尋親子遊記",
-        "url": "https://www.google.com/search?q=%E5%BE%AE%E5%85%89%E9%A6%AC%E7%A5%96%20%E8%A6%AA%E5%AD%90%20%E9%83%A8%E8%90%BD%E6%A0%BC"
-      }
-    ],
-    "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
-    "sourceId": "Event_A15010000H_081943",
-    "qualityScore": 10,
-    "updatedAt": "2026-12-24T02:00:03+08:00",
-    "rainyDay": false,
-    "placeType": "活動",
-    "eventStart": "2026-04-01T00:00:00+08:00",
-    "eventEnd": "2026-12-31T00:00:00+08:00",
-    "weekendEvent": true,
-    "familyEvidence": [],
-    "qualityScoreV2": 97,
-    "completeness": {
-      "score": 67,
-      "missing": [
-        "票價資訊",
-        "親子設施"
-      ]
-    }
-  },
-  {
     "id": "Attraction_371020000A_000645",
     "name": "水頭57地號洋樓(僑鄉文化展示館)",
     "region": "離島",
@@ -2887,6 +2734,159 @@
         "明確開放時間",
         "票價資訊",
         "詳細介紹"
+      ]
+    }
+  },
+  {
+    "id": "Event_A15010500H_000008",
+    "name": "2026 馬祖海洋觀光",
+    "region": "離島",
+    "city": "連江縣",
+    "district": "南竿鄉",
+    "ageMin": 0,
+    "ageMax": 12,
+    "setting": "室外",
+    "duration": "半日",
+    "category": "本週活動",
+    "rating": null,
+    "reviews": 0,
+    "priceLabel": "請查官網",
+    "address": "連江縣南竿鄉仁愛村95-2號",
+    "hours": "4/29－12/31",
+    "lat": 26.158879,
+    "lng": 119.949734,
+    "image": "https://www.matsu-nsa.gov.tw/api/uploads/news/%E9%A6%AC%E7%A5%96%E6%B5%B7%E6%B4%8B%E8%A7%80%E5%85%891920x720_0_0.jpg",
+    "imageCandidates": [],
+    "accent": "#ff6b6b",
+    "description": "今年活動以「海上看莒光」、「海上看東引」、「親子海上觀光遊憩」及「馬鼻灣假日市集音樂會」等多元形式展開，結合海上視角與島嶼文化，邀請旅人以嶄新的方式重新認識馬祖。",
+    "highlights": [
+      "近期活動",
+      "期間限定",
+      "親子新鮮事"
+    ],
+    "facilities": [
+      "出發前請確認設施"
+    ],
+    "familyAmenities": {
+      "accessibility": "notListed",
+      "ramp": "notListed",
+      "nursingRoom": "notListed",
+      "diaperTable": "notListed",
+      "familyRestroom": "notListed",
+      "parking": "notListed",
+      "strollerFriendly": "notListed",
+      "parkingInfo": "官方資料尚未提供停車資訊。",
+      "evidence": []
+    },
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=2026%20%E9%A6%AC%E7%A5%96%E6%B5%B7%E6%B4%8B%E8%A7%80%E5%85%89%20%E9%80%A3%E6%B1%9F%E7%B8%A3%E5%8D%97%E7%AB%BF%E9%84%89%E4%BB%81%E6%84%9B%E6%9D%9195-2%E8%99%9F",
+    "sources": [
+      {
+        "type": "Instagram",
+        "label": "查看 #2026馬祖海洋觀光",
+        "url": "https://www.instagram.com/explore/tags/2026%E9%A6%AC%E7%A5%96%E6%B5%B7%E6%B4%8B%E8%A7%80%E5%85%89/"
+      },
+      {
+        "type": "部落格",
+        "label": "搜尋親子遊記",
+        "url": "https://www.google.com/search?q=2026%20%E9%A6%AC%E7%A5%96%E6%B5%B7%E6%B4%8B%E8%A7%80%E5%85%89%20%E8%A6%AA%E5%AD%90%20%E9%83%A8%E8%90%BD%E6%A0%BC"
+      }
+    ],
+    "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
+    "sourceId": "Event_A15010500H_000008",
+    "qualityScore": 10,
+    "updatedAt": "2026-09-24T16:31:44+08:00",
+    "rainyDay": false,
+    "placeType": "活動",
+    "eventStart": "2026-04-29T00:00:00+08:00",
+    "eventEnd": "2026-12-31T00:00:00+08:00",
+    "weekendEvent": false,
+    "familyEvidence": [],
+    "qualityScoreV2": 75,
+    "completeness": {
+      "score": 33,
+      "missing": [
+        "官方網站",
+        "票價資訊",
+        "親子設施",
+        "詳細介紹"
+      ]
+    }
+  },
+  {
+    "id": "Event_A15010000H_081943",
+    "name": "微光馬祖",
+    "region": "離島",
+    "city": "連江縣",
+    "district": "南竿鄉",
+    "ageMin": 3,
+    "ageMax": 12,
+    "setting": "室外",
+    "duration": "半日",
+    "category": "本週活動",
+    "rating": null,
+    "reviews": 0,
+    "priceLabel": "請查官網",
+    "address": "連江縣南竿鄉仁愛村95之1號",
+    "hours": "4/1－12/31",
+    "lat": 26.14506,
+    "lng": 119.9263,
+    "image": "https://www.taiwan.net.tw/att/event/efeea151-00f6-4c8d-b77d-ec64b5230feb.jpg",
+    "imageCandidates": [],
+    "accent": "#ff6b6b",
+    "description": "從戰地風光、閩東文化、宗教信仰到自然生態，馬祖四鄉五島各自擁有獨特魅力，而今年更透過全新規劃的「2026微光馬祖系列活動」，邀請旅人走進島嶼深處，用更緩慢也更貼近土地的方式，重新認識馬祖一年四季的美！媽祖在馬祖2026 微光⾺祖⾸先登場的第⼀道「佛光」，由「媽祖在⾺祖」揭開序幕。⾺祖境天后宮擁有世界唯⼀媽祖得道昇天靈穴，每年農曆 3 月 23 日依循古禮舉辦…",
+    "highlights": [
+      "近期活動",
+      "期間限定",
+      "親子新鮮事"
+    ],
+    "facilities": [
+      "出發前請確認設施"
+    ],
+    "familyAmenities": {
+      "accessibility": "notListed",
+      "ramp": "notListed",
+      "nursingRoom": "notListed",
+      "diaperTable": "notListed",
+      "familyRestroom": "notListed",
+      "parking": "notListed",
+      "strollerFriendly": "notListed",
+      "parkingInfo": "官方資料尚未提供停車資訊。",
+      "evidence": []
+    },
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%BE%AE%E5%85%89%E9%A6%AC%E7%A5%96%20%E9%80%A3%E6%B1%9F%E7%B8%A3%E5%8D%97%E7%AB%BF%E9%84%89%E4%BB%81%E6%84%9B%E6%9D%9195%E4%B9%8B1%E8%99%9F",
+    "sources": [
+      {
+        "type": "官方網站",
+        "label": "查看官方資訊",
+        "url": "https://www.matsu-nsa.gov.tw/zh-TW/activities/4023"
+      },
+      {
+        "type": "Instagram",
+        "label": "查看 #微光馬祖",
+        "url": "https://www.instagram.com/explore/tags/%E5%BE%AE%E5%85%89%E9%A6%AC%E7%A5%96/"
+      },
+      {
+        "type": "部落格",
+        "label": "搜尋親子遊記",
+        "url": "https://www.google.com/search?q=%E5%BE%AE%E5%85%89%E9%A6%AC%E7%A5%96%20%E8%A6%AA%E5%AD%90%20%E9%83%A8%E8%90%BD%E6%A0%BC"
+      }
+    ],
+    "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
+    "sourceId": "Event_A15010000H_081943",
+    "qualityScore": 10,
+    "updatedAt": "2026-12-24T02:00:03+08:00",
+    "rainyDay": false,
+    "placeType": "活動",
+    "eventStart": "2026-04-01T00:00:00+08:00",
+    "eventEnd": "2026-12-31T00:00:00+08:00",
+    "weekendEvent": false,
+    "familyEvidence": [],
+    "qualityScoreV2": 91,
+    "completeness": {
+      "score": 67,
+      "missing": [
+        "票價資訊",
+        "親子設施"
       ]
     }
   },
@@ -35378,7 +35378,7 @@
     "dataSource": "osm",
     "sourceId": "node/12896536301",
     "qualityScore": 4,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -35427,7 +35427,7 @@
     "dataSource": "osm",
     "sourceId": "node/14051293002",
     "qualityScore": 4,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -35466,7 +35466,7 @@
     "dataSource": "osm",
     "sourceId": "node/14231908527",
     "qualityScore": 3,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -35515,7 +35515,7 @@
     "dataSource": "osm",
     "sourceId": "node/7091524767",
     "qualityScore": 4,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -35554,7 +35554,7 @@
     "dataSource": "osm",
     "sourceId": "node/7091524766",
     "qualityScore": 3,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -35603,7 +35603,7 @@
     "dataSource": "osm",
     "sourceId": "node/4532154189",
     "qualityScore": 5,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -35652,7 +35652,7 @@
     "dataSource": "osm",
     "sourceId": "node/5412039685",
     "qualityScore": 5,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -35701,7 +35701,7 @@
     "dataSource": "osm",
     "sourceId": "node/5415716180",
     "qualityScore": 5,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -35750,7 +35750,7 @@
     "dataSource": "osm",
     "sourceId": "node/5439284365",
     "qualityScore": 5,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -35799,7 +35799,7 @@
     "dataSource": "osm",
     "sourceId": "node/8392980417",
     "qualityScore": 5,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -35848,7 +35848,7 @@
     "dataSource": "osm",
     "sourceId": "node/11041690433",
     "qualityScore": 5,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -35897,7 +35897,7 @@
     "dataSource": "osm",
     "sourceId": "node/12923112691",
     "qualityScore": 5,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -35946,7 +35946,7 @@
     "dataSource": "osm",
     "sourceId": "way/330220933",
     "qualityScore": 5,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -35995,7 +35995,7 @@
     "dataSource": "osm",
     "sourceId": "way/1393195099",
     "qualityScore": 5,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -36044,7 +36044,7 @@
     "dataSource": "osm",
     "sourceId": "node/4041952192",
     "qualityScore": 4,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -36093,7 +36093,7 @@
     "dataSource": "osm",
     "sourceId": "node/4109104489",
     "qualityScore": 4,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -36142,7 +36142,7 @@
     "dataSource": "osm",
     "sourceId": "node/4113230089",
     "qualityScore": 4,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -36191,7 +36191,7 @@
     "dataSource": "osm",
     "sourceId": "node/4115555789",
     "qualityScore": 4,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -36240,7 +36240,7 @@
     "dataSource": "osm",
     "sourceId": "node/4185279437",
     "qualityScore": 4,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -36289,7 +36289,7 @@
     "dataSource": "osm",
     "sourceId": "node/4504037691",
     "qualityScore": 4,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -36338,7 +36338,7 @@
     "dataSource": "osm",
     "sourceId": "node/4587300794",
     "qualityScore": 4,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -36387,7 +36387,7 @@
     "dataSource": "osm",
     "sourceId": "node/4593844489",
     "qualityScore": 4,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -36436,7 +36436,7 @@
     "dataSource": "osm",
     "sourceId": "node/4597428090",
     "qualityScore": 4,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -36485,7 +36485,7 @@
     "dataSource": "osm",
     "sourceId": "node/4597685190",
     "qualityScore": 4,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -36534,7 +36534,7 @@
     "dataSource": "osm",
     "sourceId": "node/4686957755",
     "qualityScore": 4,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -36583,7 +36583,7 @@
     "dataSource": "osm",
     "sourceId": "node/5205227142",
     "qualityScore": 4,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -36632,7 +36632,7 @@
     "dataSource": "osm",
     "sourceId": "node/5419211569",
     "qualityScore": 4,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -36681,7 +36681,7 @@
     "dataSource": "osm",
     "sourceId": "node/5512100342",
     "qualityScore": 4,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -36730,7 +36730,7 @@
     "dataSource": "osm",
     "sourceId": "node/10106542142",
     "qualityScore": 4,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -36779,7 +36779,7 @@
     "dataSource": "osm",
     "sourceId": "node/12923162173",
     "qualityScore": 4,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -36828,7 +36828,7 @@
     "dataSource": "osm",
     "sourceId": "node/12923164410",
     "qualityScore": 4,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -36877,7 +36877,7 @@
     "dataSource": "osm",
     "sourceId": "node/12923279643",
     "qualityScore": 4,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -36926,7 +36926,7 @@
     "dataSource": "osm",
     "sourceId": "way/330733837",
     "qualityScore": 4,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -36975,7 +36975,7 @@
     "dataSource": "osm",
     "sourceId": "way/485524555",
     "qualityScore": 4,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -37014,7 +37014,7 @@
     "dataSource": "osm",
     "sourceId": "node/2835983797",
     "qualityScore": 3,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -37053,7 +37053,7 @@
     "dataSource": "osm",
     "sourceId": "node/2835983798",
     "qualityScore": 3,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -37092,7 +37092,7 @@
     "dataSource": "osm",
     "sourceId": "node/2835983799",
     "qualityScore": 3,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -37131,7 +37131,7 @@
     "dataSource": "osm",
     "sourceId": "node/2836007402",
     "qualityScore": 3,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -37170,7 +37170,7 @@
     "dataSource": "osm",
     "sourceId": "node/2836007403",
     "qualityScore": 3,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -37209,7 +37209,7 @@
     "dataSource": "osm",
     "sourceId": "node/2836015227",
     "qualityScore": 3,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -37248,7 +37248,7 @@
     "dataSource": "osm",
     "sourceId": "node/4298578492",
     "qualityScore": 3,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -37287,7 +37287,7 @@
     "dataSource": "osm",
     "sourceId": "node/4334953491",
     "qualityScore": 3,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -37326,7 +37326,7 @@
     "dataSource": "osm",
     "sourceId": "node/4486723290",
     "qualityScore": 3,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -37365,7 +37365,7 @@
     "dataSource": "osm",
     "sourceId": "node/4593918396",
     "qualityScore": 3,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -37404,7 +37404,7 @@
     "dataSource": "osm",
     "sourceId": "node/4597428089",
     "qualityScore": 3,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -37443,7 +37443,7 @@
     "dataSource": "osm",
     "sourceId": "node/4597666590",
     "qualityScore": 3,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -37482,7 +37482,7 @@
     "dataSource": "osm",
     "sourceId": "node/4686957735",
     "qualityScore": 3,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -37521,7 +37521,7 @@
     "dataSource": "osm",
     "sourceId": "node/4813004821",
     "qualityScore": 3,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -37560,7 +37560,7 @@
     "dataSource": "osm",
     "sourceId": "node/4817321924",
     "qualityScore": 3,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -37599,7 +37599,7 @@
     "dataSource": "osm",
     "sourceId": "node/5239314068",
     "qualityScore": 3,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -37638,7 +37638,7 @@
     "dataSource": "osm",
     "sourceId": "node/5439255129",
     "qualityScore": 3,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -37677,7 +37677,7 @@
     "dataSource": "osm",
     "sourceId": "node/8444506917",
     "qualityScore": 3,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -37716,7 +37716,7 @@
     "dataSource": "osm",
     "sourceId": "node/11914957643",
     "qualityScore": 3,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -37755,7 +37755,7 @@
     "dataSource": "osm",
     "sourceId": "way/1116421076",
     "qualityScore": 3,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   },
   {
@@ -37794,7 +37794,7 @@
     "dataSource": "osm",
     "sourceId": "way/1443489517",
     "qualityScore": 3,
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "placeType": "餐飲"
   }
 ]
