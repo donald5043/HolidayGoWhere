@@ -1,7 +1,7 @@
 {
   "sourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip",
-  "sourceUpdatedAt": "2026-12-26T14:30:08+08:00",
-  "generatedFromSourceAt": "2026-12-26T14:30:08+08:00",
+  "sourceUpdatedAt": "2026-12-30T09:56:23+08:00",
+  "generatedFromSourceAt": "2026-12-30T09:56:23+08:00",
   "sourceCount": 5947,
   "restaurantSourceCount": 4644,
   "restaurantPublishedCount": 3644,
@@ -12,28 +12,28 @@
     "relevance": 0,
     "quality": 815
   },
-  "eventSourceCount": 1346,
-  "eventPublishedCount": 78,
+  "eventSourceCount": 1349,
+  "eventPublishedCount": 84,
   "eventRejected": {
-    "expired": 1233,
+    "expired": 1227,
     "coordinate": 0,
-    "duplicate": 1,
-    "relevance": 34
+    "duplicate": 2,
+    "relevance": 36
   },
-  "candidateCount": 7009,
-  "publishedCount": 7009,
+  "candidateCount": 7014,
+  "publishedCount": 7014,
   "featuredCount": 300,
   "regionCounts": {
-    "北部": 1903,
-    "中部": 2303,
-    "南部": 1545,
-    "東部": 792,
-    "離島": 466
+    "北部": 1905,
+    "中部": 2305,
+    "南部": 1546,
+    "東部": 791,
+    "離島": 467
   },
   "rejected": {
     "inactive": 75,
     "coordinate": 0,
-    "duplicate": 6,
+    "duplicate": 7,
     "relevance": 2579,
     "quality": 0
   },
@@ -44,14 +44,14 @@
     "咖啡下午茶": 324,
     "室內餐廳": 2743,
     "探索學習": 235,
-    "本週活動": 78,
+    "本週活動": 84,
     "甜點冰品": 403,
     "百貨商場": 38,
     "自然放電": 1383,
     "藝文美感": 371,
     "親子樂園": 404,
     "親子餐廳": 156,
-    "農場體驗": 408
+    "農場體驗": 407
   },
   "amenityCoverage": {
     "accessibility": 399,
@@ -73,11 +73,11 @@
   },
   "familyOpenData": {
     "nursingKeptFromLastSync": false,
-    "toiletKeptFromLastSync": false,
+    "toiletKeptFromLastSync": true,
     "nursingCount": 8160,
-    "toiletCount": 45941,
+    "toiletCount": 0,
     "nursingUpdatedAt": "2026-08-13 19:25:41",
-    "toiletUpdatedAt": "2026-12-29 01:12:04",
+    "toiletUpdatedAt": "",
     "sources": [
       {
         "id": 23750,
