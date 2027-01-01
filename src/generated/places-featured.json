@@ -23625,11 +23625,11 @@
     }
   },
   {
-    "id": "Event_A15010000H_082065",
-    "name": "2027 阿里山日出印象音樂會",
-    "region": "南部",
-    "city": "嘉義縣",
-    "district": "阿里山鄉",
+    "id": "Event_A15010000H_082069",
+    "name": "2027九族櫻花祭",
+    "region": "中部",
+    "city": "南投縣",
+    "district": "魚池鄉",
     "ageMin": 3,
     "ageMax": 12,
     "setting": "室外",
@@ -23638,14 +23638,14 @@
     "rating": null,
     "reviews": 0,
     "priceLabel": "請查官網",
-    "address": "嘉義縣阿里山鄉阿里山國家森林遊樂區 祝山觀日平臺（停機坪）",
-    "hours": "1/1",
-    "lat": 23.51017,
-    "lng": 120.8238,
-    "image": "https://www.taiwan.net.tw/att/event/d8af07a0-6ea5-4d39-8a00-c4ecfef251dd.jpg",
+    "address": "南投縣魚池鄉金天巷45號",
+    "hours": "1/30－3/7",
+    "lat": 23.86651,
+    "lng": 120.9483,
+    "image": "https://www.taiwan.net.tw/att/event/e66d7063-e458-45ae-894b-a7f4e4af5c67.jpg",
     "imageCandidates": [],
     "accent": "#ff6b6b",
-    "description": "阿里山是國內外知名觀賞日出的旅遊勝地的，「阿里山日出印象音樂會」是臺灣最具特色的高山音樂會，以高海拔、高品質、高格調的「三高」音樂會為活動目標，讓國內外遊客沉浸在悠揚樂曲中，迎接新年第一道曙光的首選活動。",
+    "description": "九族櫻花祭自2001年起逐年創辦，結合南投日月潭風光與台灣原住民文化展 演，為台灣首創大型櫻花祭典。率先引入夜櫻燈景與多元表演，開創日夜賞櫻風潮。園區栽植六大品種逾五千株櫻花，並融入茶席、詩歌與在地文化，展現永續與創新。",
     "highlights": [
       "近期活動",
       "期間限定",
@@ -23665,32 +23665,32 @@
       "parkingInfo": "官方資料尚未提供停車資訊。",
       "evidence": []
     },
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=2027%20%E9%98%BF%E9%87%8C%E5%B1%B1%E6%97%A5%E5%87%BA%E5%8D%B0%E8%B1%A1%E9%9F%B3%E6%A8%82%E6%9C%83%20%E5%98%89%E7%BE%A9%E7%B8%A3%E9%98%BF%E9%87%8C%E5%B1%B1%E9%84%89%E9%98%BF%E9%87%8C%E5%B1%B1%E5%9C%8B%E5%AE%B6%E6%A3%AE%E6%9E%97%E9%81%8A%E6%A8%82%E5%8D%80%20%E7%A5%9D%E5%B1%B1%E8%A7%80%E6%97%A5%E5%B9%B3%E8%87%BA%EF%BC%88%E5%81%9C%E6%A9%9F%E5%9D%AA%EF%BC%89",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=2027%E4%B9%9D%E6%97%8F%E6%AB%BB%E8%8A%B1%E7%A5%AD%20%E5%8D%97%E6%8A%95%E7%B8%A3%E9%AD%9A%E6%B1%A0%E9%84%89%E9%87%91%E5%A4%A9%E5%B7%B745%E8%99%9F",
     "sources": [
       {
         "type": "官方網站",
         "label": "查看官方資訊",
-        "url": "https://www.facebook.com/alishansunrise/?locale=zh_TW"
+        "url": "https://www.nine.com.tw/page/news/show.aspx?num=2712&lang=TW"
       },
       {
         "type": "Instagram",
-        "label": "查看 #2027阿里山日出印象音樂會",
-        "url": "https://www.instagram.com/explore/tags/2027%E9%98%BF%E9%87%8C%E5%B1%B1%E6%97%A5%E5%87%BA%E5%8D%B0%E8%B1%A1%E9%9F%B3%E6%A8%82%E6%9C%83/"
+        "label": "查看 #2027九族櫻花祭",
+        "url": "https://www.instagram.com/explore/tags/2027%E4%B9%9D%E6%97%8F%E6%AB%BB%E8%8A%B1%E7%A5%AD/"
       },
       {
         "type": "部落格",
         "label": "搜尋親子遊記",
-        "url": "https://www.google.com/search?q=2027%20%E9%98%BF%E9%87%8C%E5%B1%B1%E6%97%A5%E5%87%BA%E5%8D%B0%E8%B1%A1%E9%9F%B3%E6%A8%82%E6%9C%83%20%E8%A6%AA%E5%AD%90%20%E9%83%A8%E8%90%BD%E6%A0%BC"
+        "url": "https://www.google.com/search?q=2027%E4%B9%9D%E6%97%8F%E6%AB%BB%E8%8A%B1%E7%A5%AD%20%E8%A6%AA%E5%AD%90%20%E9%83%A8%E8%90%BD%E6%A0%BC"
       }
     ],
     "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
-    "sourceId": "Event_A15010000H_082065",
+    "sourceId": "Event_A15010000H_082069",
     "qualityScore": 10,
     "updatedAt": "2026-12-30T02:00:03+08:00",
     "rainyDay": false,
     "placeType": "活動",
-    "eventStart": "2027-01-01T00:00:00+08:00",
-    "eventEnd": "2027-01-01T00:00:00+08:00",
+    "eventStart": "2027-01-30T00:00:00+08:00",
+    "eventEnd": "2027-03-07T00:00:00+08:00",
     "weekendEvent": false,
     "familyEvidence": [],
     "qualityScoreV2": 91,

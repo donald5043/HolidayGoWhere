@@ -13,22 +13,22 @@
     "quality": 815
   },
   "eventSourceCount": 1349,
-  "eventPublishedCount": 80,
+  "eventPublishedCount": 64,
   "eventRejected": {
-    "expired": 1232,
+    "expired": 1256,
     "coordinate": 0,
     "duplicate": 3,
-    "relevance": 34
+    "relevance": 26
   },
-  "candidateCount": 7010,
-  "publishedCount": 7010,
+  "candidateCount": 6994,
+  "publishedCount": 6994,
   "featuredCount": 300,
   "regionCounts": {
-    "北部": 1904,
-    "中部": 2305,
-    "南部": 1546,
-    "東部": 790,
-    "離島": 465
+    "北部": 1899,
+    "中部": 2303,
+    "南部": 1540,
+    "東部": 788,
+    "離島": 464
   },
   "rejected": {
     "inactive": 75,
@@ -44,7 +44,7 @@
     "咖啡下午茶": 324,
     "室內餐廳": 2743,
     "探索學習": 235,
-    "本週活動": 80,
+    "本週活動": 64,
     "甜點冰品": 403,
     "百貨商場": 38,
     "自然放電": 1383,
@@ -73,11 +73,11 @@
   },
   "familyOpenData": {
     "nursingKeptFromLastSync": false,
-    "toiletKeptFromLastSync": false,
+    "toiletKeptFromLastSync": true,
     "nursingCount": 8160,
-    "toiletCount": 45941,
+    "toiletCount": 0,
     "nursingUpdatedAt": "2026-08-13 19:25:41",
-    "toiletUpdatedAt": "2026-12-31 01:10:15",
+    "toiletUpdatedAt": "",
     "sources": [
       {
         "id": 23750,
