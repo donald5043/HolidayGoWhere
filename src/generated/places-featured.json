@@ -89,7 +89,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_376450000A_000062",
     "qualityScore": 15,
-    "updatedAt": "2026-12-30T12:00:06+08:00",
+    "updatedAt": "2027-01-01T12:00:07+08:00",
     "rainyDay": false,
     "placeType": "景點",
     "familyEvidence": [
@@ -473,7 +473,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_376450000A_000994",
     "qualityScore": 14,
-    "updatedAt": "2026-12-30T12:00:06+08:00",
+    "updatedAt": "2027-01-01T12:00:07+08:00",
     "rainyDay": false,
     "placeType": "景點",
     "familyEvidence": [],
@@ -580,7 +580,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_345040000G_000016",
     "qualityScore": 15,
-    "updatedAt": "2026-12-30T12:20:34+08:00",
+    "updatedAt": "2027-01-02T00:20:35+08:00",
     "rainyDay": false,
     "placeType": "景點",
     "familyEvidence": [
@@ -793,7 +793,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_A15010600H_000107",
     "qualityScore": 14,
-    "updatedAt": "2026-12-30T12:05:02+08:00",
+    "updatedAt": "2027-01-02T00:05:01+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [
@@ -1555,7 +1555,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_376450000A_000074",
     "qualityScore": 12,
-    "updatedAt": "2026-12-30T12:00:06+08:00",
+    "updatedAt": "2027-01-01T12:00:07+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [
@@ -1653,7 +1653,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_A15010600H_000112",
     "qualityScore": 14,
-    "updatedAt": "2026-12-30T12:05:02+08:00",
+    "updatedAt": "2027-01-02T00:05:01+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [
@@ -1958,7 +1958,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_376450000A_000391",
     "qualityScore": 15,
-    "updatedAt": "2026-12-30T12:00:06+08:00",
+    "updatedAt": "2027-01-01T12:00:07+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [
@@ -2035,8 +2035,8 @@
       "accessibility": "notListed",
       "ramp": "notListed",
       "nursingRoom": "confirmed",
-      "diaperTable": "notListed",
-      "familyRestroom": "confirmed",
+      "diaperTable": "confirmed",
+      "familyRestroom": "notListed",
       "parking": "notListed",
       "strollerFriendly": "notListed",
       "parkingInfo": "官方資料尚未提供停車資訊。",
@@ -2052,12 +2052,12 @@
         },
         {
           "amenities": [
-            "familyRestroom"
+            "diaperTable"
           ],
           "source": "全國公廁建檔資料",
-          "label": "劍湖山世界第17座蛋糕屋旁-親子廁",
+          "label": "劍湖山世界第10座彩虹劇場-女廁",
           "url": "https://data.gov.tw/dataset/30794",
-          "note": "親子廁所・距景點約 23 公尺"
+          "note": "女廁所・尿布檯 1 組・距景點約 23 公尺"
         }
       ]
     },
@@ -2095,13 +2095,13 @@
         "note": "雲林縣古坑鄉永光村大湖口67號・週一至週日 9:00~19:00"
       },
       {
-        "type": "familyRestroom",
+        "type": "diaperTable",
         "status": "nearby",
         "distanceMeters": 23,
         "source": "全國公廁建檔資料",
-        "label": "劍湖山世界第17座蛋糕屋旁-親子廁",
+        "label": "劍湖山世界第10座彩虹劇場-女廁",
         "url": "https://data.gov.tw/dataset/30794",
-        "note": "親子廁所・距景點約 23 公尺"
+        "note": "女廁所・尿布檯 1 組・距景點約 23 公尺"
       }
     ],
     "qualityScoreV2": 100,
@@ -2290,7 +2290,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_A15010600H_000083",
     "qualityScore": 12,
-    "updatedAt": "2026-12-30T12:05:02+08:00",
+    "updatedAt": "2027-01-02T00:05:01+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [
@@ -3827,7 +3827,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_376530000A_000004",
     "qualityScore": 16,
-    "updatedAt": "2026-02-27T00:46:04+08:00",
+    "updatedAt": "2026-12-30T16:06:00+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [
@@ -3913,7 +3913,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_376450000A_000998",
     "qualityScore": 14,
-    "updatedAt": "2026-12-30T12:00:06+08:00",
+    "updatedAt": "2027-01-01T12:00:07+08:00",
     "rainyDay": false,
     "placeType": "景點",
     "familyEvidence": [
@@ -4026,7 +4026,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_376450000A_000033",
     "qualityScore": 13,
-    "updatedAt": "2026-12-30T12:00:06+08:00",
+    "updatedAt": "2027-01-01T12:00:07+08:00",
     "rainyDay": false,
     "placeType": "景點",
     "familyEvidence": [
@@ -4123,7 +4123,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_376530000A_000020",
     "qualityScore": 13,
-    "updatedAt": "2026-02-27T00:46:08+08:00",
+    "updatedAt": "2026-12-30T16:06:01+08:00",
     "rainyDay": false,
     "placeType": "景點",
     "familyEvidence": [
@@ -4144,6 +4144,97 @@
         "label": "幸福公園親子廁",
         "url": "https://data.gov.tw/dataset/30794",
         "note": "親子廁所・尿布檯 1 組・距景點約 170 公尺"
+      }
+    ],
+    "qualityScoreV2": 100,
+    "completeness": {
+      "score": 50,
+      "missing": [
+        "官方網站",
+        "明確開放時間",
+        "票價資訊"
+      ]
+    }
+  },
+  {
+    "id": "Attraction_376440000A_000539",
+    "name": "音符公園",
+    "region": "北部",
+    "city": "新竹縣",
+    "district": "竹北市",
+    "ageMin": 2,
+    "ageMax": 12,
+    "setting": "室外",
+    "duration": "半日",
+    "category": "親子樂園",
+    "rating": null,
+    "reviews": 0,
+    "priceLabel": "請查官網",
+    "address": "新竹縣竹北市隘口三街與隘口七街交叉口",
+    "hours": "請至官方網站確認",
+    "lat": 24.8012522842276,
+    "lng": 121.042466714224,
+    "image": "https://travel.hsinchu.gov.tw/admin/Content/Upload/image/20250220/6edb823c-f0ab-4b71-902e-d07a66d2f41e.jpg",
+    "imageCandidates": [],
+    "accent": "#ff8066",
+    "description": "位於竹北市的音符公園，是一個結合音樂與樂器元素的遊樂設施，可沿著坡道一路探索不一樣的樂器。公園內設有兩座高大的溜滑梯以及各式各樣的攀爬遊具，適合不同年齡層的遊客。公園的設計別具巧思，欄杆的黑白顏色搭配營造出鋼琴鍵盤的視覺效果，還有一些小巧可愛的音樂元素設計，讓遊客可以沿著坡道探索各式樂器，增添了遊玩的樂趣與學習的機會。這是一個適合親子和音樂愛好者的地方，無論…",
+    "highlights": [
+      "兒童遊戲空間",
+      "親子放電",
+      "假日同樂"
+    ],
+    "facilities": [
+      "出發前請確認設施"
+    ],
+    "familyAmenities": {
+      "accessibility": "notListed",
+      "ramp": "confirmed",
+      "nursingRoom": "notListed",
+      "diaperTable": "confirmed",
+      "familyRestroom": "notListed",
+      "parking": "notListed",
+      "strollerFriendly": "confirmed",
+      "parkingInfo": "官方資料尚未提供停車資訊。",
+      "evidence": [
+        {
+          "amenities": [
+            "diaperTable"
+          ],
+          "source": "全國公廁建檔資料",
+          "label": "竹北市音符公園-男廁",
+          "url": "https://data.gov.tw/dataset/30794",
+          "note": "未設定・尿布檯 1 組・距景點約 1 公尺"
+        }
+      ]
+    },
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%9F%B3%E7%AC%A6%E5%85%AC%E5%9C%92%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AB%B9%E5%8C%97%E5%B8%82%E9%9A%98%E5%8F%A3%E4%B8%89%E8%A1%97%E8%88%87%E9%9A%98%E5%8F%A3%E4%B8%83%E8%A1%97%E4%BA%A4%E5%8F%89%E5%8F%A3",
+    "sources": [
+      {
+        "type": "Instagram",
+        "label": "查看 #音符公園",
+        "url": "https://www.instagram.com/explore/tags/%E9%9F%B3%E7%AC%A6%E5%85%AC%E5%9C%92/"
+      },
+      {
+        "type": "部落格",
+        "label": "搜尋親子遊記",
+        "url": "https://www.google.com/search?q=%E9%9F%B3%E7%AC%A6%E5%85%AC%E5%9C%92%20%E8%A6%AA%E5%AD%90%20%E9%83%A8%E8%90%BD%E6%A0%BC"
+      }
+    ],
+    "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
+    "sourceId": "Attraction_376440000A_000539",
+    "qualityScore": 13,
+    "updatedAt": "2026-07-21T03:42:42+08:00",
+    "rainyDay": false,
+    "placeType": "景點",
+    "familyEvidence": [
+      {
+        "type": "diaperTable",
+        "status": "nearby",
+        "distanceMeters": 1,
+        "source": "全國公廁建檔資料",
+        "label": "竹北市音符公園-男廁",
+        "url": "https://data.gov.tw/dataset/30794",
+        "note": "未設定・尿布檯 1 組・距景點約 1 公尺"
       }
     ],
     "qualityScoreV2": 100,
@@ -4534,7 +4625,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_345040000G_000002",
     "qualityScore": 13,
-    "updatedAt": "2026-12-30T12:20:34+08:00",
+    "updatedAt": "2027-01-02T00:20:35+08:00",
     "rainyDay": false,
     "placeType": "景點",
     "familyEvidence": [
@@ -4768,7 +4859,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_345040000G_000015",
     "qualityScore": 13,
-    "updatedAt": "2026-12-30T12:20:34+08:00",
+    "updatedAt": "2027-01-02T00:20:35+08:00",
     "rainyDay": false,
     "placeType": "景點",
     "familyEvidence": [
@@ -4972,7 +5063,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_A15010600H_000069",
     "qualityScore": 14,
-    "updatedAt": "2026-12-30T12:05:02+08:00",
+    "updatedAt": "2027-01-02T00:05:01+08:00",
     "rainyDay": false,
     "placeType": "景點",
     "familyEvidence": [
@@ -6077,7 +6168,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_345040000G_000001",
     "qualityScore": 13,
-    "updatedAt": "2026-12-30T12:20:34+08:00",
+    "updatedAt": "2027-01-02T00:20:35+08:00",
     "rainyDay": false,
     "placeType": "景點",
     "familyEvidence": [
@@ -6200,7 +6291,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_345040000G_000007",
     "qualityScore": 13,
-    "updatedAt": "2026-12-30T12:20:34+08:00",
+    "updatedAt": "2027-01-02T00:20:35+08:00",
     "rainyDay": false,
     "placeType": "景點",
     "familyEvidence": [
@@ -6890,7 +6981,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_A15010600H_000001",
     "qualityScore": 12,
-    "updatedAt": "2026-12-30T12:05:02+08:00",
+    "updatedAt": "2027-01-02T00:05:01+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [
@@ -6947,23 +7038,24 @@
       "出發前請確認設施"
     ],
     "familyAmenities": {
-      "accessibility": "confirmed",
+      "accessibility": "notListed",
       "ramp": "notListed",
       "nursingRoom": "notListed",
-      "diaperTable": "notListed",
-      "familyRestroom": "notListed",
+      "diaperTable": "confirmed",
+      "familyRestroom": "confirmed",
       "parking": "notListed",
       "strollerFriendly": "notListed",
       "parkingInfo": "官方資料尚未提供停車資訊。",
       "evidence": [
         {
           "amenities": [
-            "accessibility"
+            "familyRestroom",
+            "diaperTable"
           ],
           "source": "全國公廁建檔資料",
-          "label": "南寮運動公園停車場旁無障礙廁所",
+          "label": "南寮運動公園停車場旁親子廁所",
           "url": "https://data.gov.tw/dataset/30794",
-          "note": "無障礙廁所・距景點約 152 公尺"
+          "note": "親子廁所・尿布檯 1 組・距景點約 152 公尺"
         }
       ]
     },
@@ -6993,13 +7085,22 @@
     "placeType": "景點",
     "familyEvidence": [
       {
-        "type": "accessibility",
+        "type": "familyRestroom",
         "status": "nearby",
         "distanceMeters": 152,
         "source": "全國公廁建檔資料",
-        "label": "南寮運動公園停車場旁無障礙廁所",
+        "label": "南寮運動公園停車場旁親子廁所",
         "url": "https://data.gov.tw/dataset/30794",
-        "note": "無障礙廁所・距景點約 152 公尺"
+        "note": "親子廁所・尿布檯 1 組・距景點約 152 公尺"
+      },
+      {
+        "type": "diaperTable",
+        "status": "nearby",
+        "distanceMeters": 152,
+        "source": "全國公廁建檔資料",
+        "label": "南寮運動公園停車場旁親子廁所",
+        "url": "https://data.gov.tw/dataset/30794",
+        "note": "親子廁所・尿布檯 1 組・距景點約 152 公尺"
       }
     ],
     "qualityScoreV2": 100,
@@ -7489,7 +7590,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_345040000G_000012",
     "qualityScore": 13,
-    "updatedAt": "2026-12-30T12:20:34+08:00",
+    "updatedAt": "2027-01-02T00:20:35+08:00",
     "rainyDay": false,
     "placeType": "景點",
     "familyEvidence": [
@@ -7594,7 +7695,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_345040000G_000011",
     "qualityScore": 13,
-    "updatedAt": "2026-12-30T12:20:34+08:00",
+    "updatedAt": "2027-01-02T00:20:35+08:00",
     "rainyDay": false,
     "placeType": "景點",
     "familyEvidence": [
@@ -7691,7 +7792,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_345040000G_020020",
     "qualityScore": 13,
-    "updatedAt": "2026-12-30T12:20:34+08:00",
+    "updatedAt": "2027-01-02T00:20:35+08:00",
     "rainyDay": false,
     "placeType": "景點",
     "familyEvidence": [
@@ -7901,7 +8002,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_A15011300H_000009",
     "qualityScore": 12,
-    "updatedAt": "2026-12-29T23:10:03+08:00",
+    "updatedAt": "2027-01-01T23:10:03+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [
@@ -8016,7 +8117,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_A15010600H_000038",
     "qualityScore": 11,
-    "updatedAt": "2026-12-30T12:05:02+08:00",
+    "updatedAt": "2027-01-02T00:05:01+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [
@@ -8507,7 +8608,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_345040000G_030024",
     "qualityScore": 13,
-    "updatedAt": "2026-12-30T12:20:35+08:00",
+    "updatedAt": "2027-01-02T00:20:35+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [
@@ -8612,7 +8713,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_345040000G_000008",
     "qualityScore": 13,
-    "updatedAt": "2026-12-30T12:20:34+08:00",
+    "updatedAt": "2027-01-02T00:20:35+08:00",
     "rainyDay": false,
     "placeType": "景點",
     "familyEvidence": [
@@ -8709,7 +8810,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_345040000G_030026",
     "qualityScore": 13,
-    "updatedAt": "2026-12-30T12:20:35+08:00",
+    "updatedAt": "2027-01-02T00:20:35+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [
@@ -8807,7 +8908,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_345040000G_000019",
     "qualityScore": 13,
-    "updatedAt": "2026-12-30T12:20:34+08:00",
+    "updatedAt": "2027-01-02T00:20:35+08:00",
     "rainyDay": false,
     "placeType": "景點",
     "familyEvidence": [
@@ -9016,7 +9117,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_345040000G_030028",
     "qualityScore": 13,
-    "updatedAt": "2026-12-30T12:20:35+08:00",
+    "updatedAt": "2027-01-02T00:20:35+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [
@@ -9178,7 +9279,7 @@
             "accessibility"
           ],
           "source": "全國公廁建檔資料",
-          "label": "桃園光影文化館1F無障礙廁所",
+          "label": "桃園光影文化館2F無障礙廁所",
           "url": "https://data.gov.tw/dataset/30794",
           "note": "無障礙廁所・距景點約 4 公尺"
         }
@@ -9217,7 +9318,7 @@
         "status": "nearby",
         "distanceMeters": 4,
         "source": "全國公廁建檔資料",
-        "label": "桃園光影文化館1F無障礙廁所",
+        "label": "桃園光影文化館2F無障礙廁所",
         "url": "https://data.gov.tw/dataset/30794",
         "note": "無障礙廁所・距景點約 4 公尺"
       }
@@ -9308,7 +9409,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_345040000G_030023",
     "qualityScore": 13,
-    "updatedAt": "2026-12-30T12:20:34+08:00",
+    "updatedAt": "2027-01-02T00:20:35+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [
@@ -9634,7 +9735,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_345040000G_100031",
     "qualityScore": 13,
-    "updatedAt": "2026-12-30T12:20:34+08:00",
+    "updatedAt": "2027-01-02T00:20:35+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [
@@ -9939,7 +10040,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_A15011300H_010070",
     "qualityScore": 12,
-    "updatedAt": "2026-12-29T23:10:03+08:00",
+    "updatedAt": "2027-01-01T23:10:03+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [
@@ -10256,7 +10357,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_A15010400H_000429",
     "qualityScore": 14,
-    "updatedAt": "2026-12-30T12:15:04+08:00",
+    "updatedAt": "2027-01-02T00:15:03+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [
@@ -10353,7 +10454,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_376450000A_000619",
     "qualityScore": 14,
-    "updatedAt": "2026-12-30T12:00:06+08:00",
+    "updatedAt": "2027-01-01T12:00:07+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [
@@ -10727,7 +10828,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_345040000G_120038",
     "qualityScore": 12,
-    "updatedAt": "2026-12-30T12:20:35+08:00",
+    "updatedAt": "2027-01-02T00:20:35+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [
@@ -11045,7 +11146,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_345040000G_030029",
     "qualityScore": 13,
-    "updatedAt": "2026-12-30T12:20:35+08:00",
+    "updatedAt": "2027-01-02T00:20:35+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [
@@ -11209,7 +11310,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_A15011300H_000064",
     "qualityScore": 12,
-    "updatedAt": "2026-12-29T23:10:03+08:00",
+    "updatedAt": "2027-01-01T23:10:03+08:00",
     "rainyDay": false,
     "placeType": "景點",
     "familyEvidence": [
@@ -11417,7 +11518,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_376530000A_000010",
     "qualityScore": 14,
-    "updatedAt": "2026-02-27T00:46:06+08:00",
+    "updatedAt": "2026-12-30T16:06:00+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [
@@ -11695,7 +11796,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_A15010600H_000028",
     "qualityScore": 12,
-    "updatedAt": "2026-12-30T12:05:02+08:00",
+    "updatedAt": "2027-01-02T00:05:01+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [
@@ -11874,7 +11975,7 @@
             "diaperTable"
           ],
           "source": "全國公廁建檔資料",
-          "label": "日月潭纜車1F-無障礙廁所",
+          "label": "日月潭纜車2F-無障礙廁所",
           "url": "https://data.gov.tw/dataset/30794",
           "note": "無障礙廁所・尿布檯 1 組・距景點約 40 公尺"
         }
@@ -11901,7 +12002,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_A15010600H_000058",
     "qualityScore": 11,
-    "updatedAt": "2026-12-30T12:05:02+08:00",
+    "updatedAt": "2027-01-02T00:05:01+08:00",
     "rainyDay": false,
     "placeType": "景點",
     "familyEvidence": [
@@ -11918,7 +12019,7 @@
         "status": "nearby",
         "distanceMeters": 40,
         "source": "全國公廁建檔資料",
-        "label": "日月潭纜車1F-無障礙廁所",
+        "label": "日月潭纜車2F-無障礙廁所",
         "url": "https://data.gov.tw/dataset/30794",
         "note": "無障礙廁所・尿布檯 1 組・距景點約 40 公尺"
       },
@@ -11927,7 +12028,7 @@
         "status": "nearby",
         "distanceMeters": 40,
         "source": "全國公廁建檔資料",
-        "label": "日月潭纜車1F-無障礙廁所",
+        "label": "日月潭纜車2F-無障礙廁所",
         "url": "https://data.gov.tw/dataset/30794",
         "note": "無障礙廁所・尿布檯 1 組・距景點約 40 公尺"
       }
@@ -11975,7 +12076,7 @@
       "accessibility": "confirmed",
       "ramp": "notListed",
       "nursingRoom": "confirmed",
-      "diaperTable": "notListed",
+      "diaperTable": "confirmed",
       "familyRestroom": "notListed",
       "parking": "notListed",
       "strollerFriendly": "notListed",
@@ -11992,12 +12093,13 @@
         },
         {
           "amenities": [
-            "accessibility"
+            "accessibility",
+            "diaperTable"
           ],
           "source": "全國公廁建檔資料",
-          "label": "臺南都會公園辦公室西側無障礙廁",
+          "label": "臺南都會公園辦公室東側無障礙廁",
           "url": "https://data.gov.tw/dataset/30794",
-          "note": "無障礙廁所・距景點約 95 公尺"
+          "note": "無障礙廁所・尿布檯 1 組・距景點約 95 公尺"
         }
       ]
     },
@@ -12034,9 +12136,18 @@
         "status": "nearby",
         "distanceMeters": 95,
         "source": "全國公廁建檔資料",
-        "label": "臺南都會公園辦公室西側無障礙廁",
+        "label": "臺南都會公園辦公室東側無障礙廁",
         "url": "https://data.gov.tw/dataset/30794",
-        "note": "無障礙廁所・距景點約 95 公尺"
+        "note": "無障礙廁所・尿布檯 1 組・距景點約 95 公尺"
+      },
+      {
+        "type": "diaperTable",
+        "status": "nearby",
+        "distanceMeters": 95,
+        "source": "全國公廁建檔資料",
+        "label": "臺南都會公園辦公室東側無障礙廁",
+        "url": "https://data.gov.tw/dataset/30794",
+        "note": "無障礙廁所・尿布檯 1 組・距景點約 95 公尺"
       }
     ],
     "qualityScoreV2": 100,
@@ -12302,7 +12413,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_A15010600H_000137",
     "qualityScore": 14,
-    "updatedAt": "2026-12-30T12:05:02+08:00",
+    "updatedAt": "2027-01-02T00:05:01+08:00",
     "rainyDay": false,
     "placeType": "景點",
     "familyEvidence": [],
@@ -12946,7 +13057,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_376530000A_000009",
     "qualityScore": 13,
-    "updatedAt": "2026-02-27T00:46:06+08:00",
+    "updatedAt": "2026-12-30T16:06:00+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [],
@@ -13036,7 +13147,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_376450000A_000049",
     "qualityScore": 13,
-    "updatedAt": "2026-12-30T12:00:06+08:00",
+    "updatedAt": "2027-01-01T12:00:07+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [
@@ -13493,7 +13604,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_A15011300H_010075",
     "qualityScore": 13,
-    "updatedAt": "2026-12-29T23:10:03+08:00",
+    "updatedAt": "2027-01-01T23:10:03+08:00",
     "rainyDay": false,
     "placeType": "景點",
     "familyEvidence": [
@@ -14173,7 +14284,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_376450000A_000214",
     "qualityScore": 12,
-    "updatedAt": "2026-12-30T12:00:06+08:00",
+    "updatedAt": "2027-01-01T12:00:07+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [
@@ -14966,107 +15077,6 @@
     }
   },
   {
-    "id": "Attraction_376440000A_000170",
-    "name": "關西鎮農會仙草加工廠",
-    "region": "北部",
-    "city": "新竹縣",
-    "district": "關西鎮",
-    "ageMin": 3,
-    "ageMax": 12,
-    "setting": "室內",
-    "duration": "半日",
-    "category": "農場體驗",
-    "rating": null,
-    "reviews": 0,
-    "priceLabel": "請查官網",
-    "address": "新竹縣關西鎮北山里10鄰高橋坑6號",
-    "hours": "請至官方網站確認",
-    "lat": 24.8033546448461,
-    "lng": 121.16267925539,
-    "image": "https://travel.hsinchu.gov.tw/admin/Content/Upload/image/20250212/6689b1af-ed94-40a2-9a96-4e4f117cea99.jpg",
-    "imageCandidates": [],
-    "accent": "#68b984",
-    "description": "關西鎮因仙草產業蓬勃發展，讓逐漸沒落的農業生產重新找到具特色的發展契機，成為台灣仙草的代表產地。仙草不僅廣泛栽種於新竹縣關西鎮、芎林鄉，還延伸至苗栗縣銅鑼、三義，桃園市新屋，以及花蓮縣鳳林等地。其中，關西鎮擁有全台最大的仙草種植面積，加上桃園農業改良場的技術指導，不斷改進加工工法，研發出多樣化的仙草產品，讓傳統產業轉型升級。仙草是一種外型似薄荷葉、小巧翠綠、…",
-    "highlights": [
-      "農場體驗",
-      "親近自然",
-      "動手玩"
-    ],
-    "facilities": [
-      "出發前請確認設施"
-    ],
-    "familyAmenities": {
-      "accessibility": "notListed",
-      "ramp": "notListed",
-      "nursingRoom": "notListed",
-      "diaperTable": "confirmed",
-      "familyRestroom": "confirmed",
-      "parking": "notListed",
-      "strollerFriendly": "notListed",
-      "parkingInfo": "官方資料尚未提供停車資訊。",
-      "evidence": [
-        {
-          "amenities": [
-            "familyRestroom",
-            "diaperTable"
-          ],
-          "source": "全國公廁建檔資料",
-          "label": "關西鎮農會仙草加工廠-親子廁所",
-          "url": "https://data.gov.tw/dataset/30794",
-          "note": "親子廁所・尿布檯 1 組・距景點約 53 公尺"
-        }
-      ]
-    },
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%97%9C%E8%A5%BF%E9%8E%AE%E8%BE%B2%E6%9C%83%E4%BB%99%E8%8D%89%E5%8A%A0%E5%B7%A5%E5%BB%A0%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E9%97%9C%E8%A5%BF%E9%8E%AE%E5%8C%97%E5%B1%B1%E9%87%8C10%E9%84%B0%E9%AB%98%E6%A9%8B%E5%9D%916%E8%99%9F",
-    "sources": [
-      {
-        "type": "Instagram",
-        "label": "查看 #關西鎮農會仙草加工廠",
-        "url": "https://www.instagram.com/explore/tags/%E9%97%9C%E8%A5%BF%E9%8E%AE%E8%BE%B2%E6%9C%83%E4%BB%99%E8%8D%89%E5%8A%A0%E5%B7%A5%E5%BB%A0/"
-      },
-      {
-        "type": "部落格",
-        "label": "搜尋親子遊記",
-        "url": "https://www.google.com/search?q=%E9%97%9C%E8%A5%BF%E9%8E%AE%E8%BE%B2%E6%9C%83%E4%BB%99%E8%8D%89%E5%8A%A0%E5%B7%A5%E5%BB%A0%20%E8%A6%AA%E5%AD%90%20%E9%83%A8%E8%90%BD%E6%A0%BC"
-      }
-    ],
-    "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
-    "sourceId": "Attraction_376440000A_000170",
-    "qualityScore": 11,
-    "updatedAt": "2026-08-04T03:23:06+08:00",
-    "rainyDay": true,
-    "placeType": "景點",
-    "familyEvidence": [
-      {
-        "type": "familyRestroom",
-        "status": "nearby",
-        "distanceMeters": 53,
-        "source": "全國公廁建檔資料",
-        "label": "關西鎮農會仙草加工廠-親子廁所",
-        "url": "https://data.gov.tw/dataset/30794",
-        "note": "親子廁所・尿布檯 1 組・距景點約 53 公尺"
-      },
-      {
-        "type": "diaperTable",
-        "status": "nearby",
-        "distanceMeters": 53,
-        "source": "全國公廁建檔資料",
-        "label": "關西鎮農會仙草加工廠-親子廁所",
-        "url": "https://data.gov.tw/dataset/30794",
-        "note": "親子廁所・尿布檯 1 組・距景點約 53 公尺"
-      }
-    ],
-    "qualityScoreV2": 100,
-    "completeness": {
-      "score": 50,
-      "missing": [
-        "官方網站",
-        "明確開放時間",
-        "票價資訊"
-      ]
-    }
-  },
-  {
     "id": "Attraction_376580000A_000064",
     "name": "竹光國民運動中心",
     "region": "北部",
@@ -15234,7 +15244,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_376530000A_000008",
     "qualityScore": 15,
-    "updatedAt": "2026-02-27T00:46:05+08:00",
+    "updatedAt": "2026-12-30T16:06:00+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [],
@@ -15406,7 +15416,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_345040000G_000009",
     "qualityScore": 13,
-    "updatedAt": "2026-12-30T12:20:34+08:00",
+    "updatedAt": "2027-01-02T00:20:35+08:00",
     "rainyDay": false,
     "placeType": "景點",
     "familyEvidence": [
@@ -15502,7 +15512,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_345040000G_000003",
     "qualityScore": 13,
-    "updatedAt": "2026-12-30T12:20:34+08:00",
+    "updatedAt": "2027-01-02T00:20:35+08:00",
     "rainyDay": false,
     "placeType": "景點",
     "familyEvidence": [],
@@ -15703,7 +15713,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_A15011300H_010087",
     "qualityScore": 13,
-    "updatedAt": "2026-12-29T23:10:03+08:00",
+    "updatedAt": "2027-01-01T23:10:03+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [
@@ -15866,7 +15876,7 @@
       "出發前請確認設施"
     ],
     "familyAmenities": {
-      "accessibility": "notListed",
+      "accessibility": "confirmed",
       "ramp": "notListed",
       "nursingRoom": "confirmed",
       "diaperTable": "confirmed",
@@ -15886,12 +15896,13 @@
         },
         {
           "amenities": [
+            "accessibility",
             "diaperTable"
           ],
           "source": "全國公廁建檔資料",
-          "label": "林業及自然保育署屏東分署雙流國家森林遊樂區-森林教室公廁(女廁所)",
+          "label": "林業及自然保育署屏東分署雙流國家森林遊樂區-森林教室公廁(無障礙及性別友善)",
           "url": "https://data.gov.tw/dataset/30794",
-          "note": "女廁所・尿布檯 1 組・距景點約 748 公尺"
+          "note": "性別友善廁所・尿布檯 1 組・距景點約 748 公尺"
         }
       ]
     },
@@ -15916,7 +15927,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_345040000G_030030",
     "qualityScore": 13,
-    "updatedAt": "2026-12-30T12:20:35+08:00",
+    "updatedAt": "2027-01-02T00:20:35+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [
@@ -15929,13 +15940,22 @@
         "note": "屏東縣獅子鄉丹路村丹路2巷23號・週一~週日0800-1700"
       },
       {
+        "type": "accessibility",
+        "status": "nearby",
+        "distanceMeters": 748,
+        "source": "全國公廁建檔資料",
+        "label": "林業及自然保育署屏東分署雙流國家森林遊樂區-森林教室公廁(無障礙及性別友善)",
+        "url": "https://data.gov.tw/dataset/30794",
+        "note": "性別友善廁所・尿布檯 1 組・距景點約 748 公尺"
+      },
+      {
         "type": "diaperTable",
         "status": "nearby",
         "distanceMeters": 748,
         "source": "全國公廁建檔資料",
-        "label": "林業及自然保育署屏東分署雙流國家森林遊樂區-森林教室公廁(女廁所)",
+        "label": "林業及自然保育署屏東分署雙流國家森林遊樂區-森林教室公廁(無障礙及性別友善)",
         "url": "https://data.gov.tw/dataset/30794",
-        "note": "女廁所・尿布檯 1 組・距景點約 748 公尺"
+        "note": "性別友善廁所・尿布檯 1 組・距景點約 748 公尺"
       }
     ],
     "qualityScoreV2": 100,
@@ -16213,9 +16233,9 @@
             "diaperTable"
           ],
           "source": "全國公廁建檔資料",
-          "label": "國立臺灣圖書館B3停車場-女廁",
+          "label": "國立臺灣圖書館B2停車場-男廁",
           "url": "https://data.gov.tw/dataset/30794",
-          "note": "女廁所・尿布檯 1 組・距景點約 31 公尺"
+          "note": "男廁所・尿布檯 1 組・距景點約 31 公尺"
         }
       ]
     },
@@ -16257,9 +16277,9 @@
         "status": "nearby",
         "distanceMeters": 31,
         "source": "全國公廁建檔資料",
-        "label": "國立臺灣圖書館B3停車場-女廁",
+        "label": "國立臺灣圖書館B2停車場-男廁",
         "url": "https://data.gov.tw/dataset/30794",
-        "note": "女廁所・尿布檯 1 組・距景點約 31 公尺"
+        "note": "男廁所・尿布檯 1 組・距景點約 31 公尺"
       }
     ],
     "qualityScoreV2": 100,
@@ -16817,7 +16837,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_A15011300H_000062",
     "qualityScore": 13,
-    "updatedAt": "2026-12-29T23:10:03+08:00",
+    "updatedAt": "2027-01-01T23:10:03+08:00",
     "rainyDay": false,
     "placeType": "景點",
     "familyEvidence": [
@@ -16920,7 +16940,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_A15011300H_010084",
     "qualityScore": 13,
-    "updatedAt": "2026-12-29T23:10:03+08:00",
+    "updatedAt": "2027-01-01T23:10:03+08:00",
     "rainyDay": false,
     "placeType": "景點",
     "familyEvidence": [
@@ -17072,24 +17092,23 @@
       "出發前請確認設施"
     ],
     "familyAmenities": {
-      "accessibility": "notListed",
+      "accessibility": "confirmed",
       "ramp": "notListed",
       "nursingRoom": "notListed",
-      "diaperTable": "confirmed",
-      "familyRestroom": "confirmed",
+      "diaperTable": "notListed",
+      "familyRestroom": "notListed",
       "parking": "notListed",
       "strollerFriendly": "notListed",
       "parkingInfo": "官方資料尚未提供停車資訊。",
       "evidence": [
         {
           "amenities": [
-            "familyRestroom",
-            "diaperTable"
+            "accessibility"
           ],
           "source": "全國公廁建檔資料",
-          "label": "嘉義火車站親子廁",
+          "label": "嘉義火車站無障礙廁所",
           "url": "https://data.gov.tw/dataset/30794",
-          "note": "親子廁所・尿布檯 1 組・距景點約 28 公尺"
+          "note": "無障礙廁所・距景點約 28 公尺"
         }
       ]
     },
@@ -17114,22 +17133,13 @@
     "placeType": "景點",
     "familyEvidence": [
       {
-        "type": "familyRestroom",
+        "type": "accessibility",
         "status": "nearby",
         "distanceMeters": 28,
         "source": "全國公廁建檔資料",
-        "label": "嘉義火車站親子廁",
+        "label": "嘉義火車站無障礙廁所",
         "url": "https://data.gov.tw/dataset/30794",
-        "note": "親子廁所・尿布檯 1 組・距景點約 28 公尺"
-      },
-      {
-        "type": "diaperTable",
-        "status": "nearby",
-        "distanceMeters": 28,
-        "source": "全國公廁建檔資料",
-        "label": "嘉義火車站親子廁",
-        "url": "https://data.gov.tw/dataset/30794",
-        "note": "親子廁所・尿布檯 1 組・距景點約 28 公尺"
+        "note": "無障礙廁所・距景點約 28 公尺"
       }
     ],
     "qualityScoreV2": 100,
@@ -17318,6 +17328,133 @@
         "label": "仁山植物園遊客服務中心-無障礙廁所",
         "url": "https://data.gov.tw/dataset/30794",
         "note": "無障礙廁所・尿布檯 1 組・距景點約 150 公尺"
+      }
+    ],
+    "qualityScoreV2": 100,
+    "completeness": {
+      "score": 50,
+      "missing": [
+        "官方網站",
+        "明確開放時間",
+        "票價資訊"
+      ]
+    }
+  },
+  {
+    "id": "Attraction_376430000A_000971",
+    "name": "虎頭山環保公園",
+    "region": "北部",
+    "city": "桃園市",
+    "district": "桃園區",
+    "ageMin": 3,
+    "ageMax": 12,
+    "setting": "室外",
+    "duration": "半日",
+    "category": "自然放電",
+    "rating": null,
+    "reviews": 0,
+    "priceLabel": "請查官網",
+    "address": "桃園市桃園區成功路三段",
+    "hours": "請至官方網站確認",
+    "lat": 25.01204,
+    "lng": 121.32837,
+    "image": "https://travel.tycg.gov.tw/image/101312/640x480",
+    "imageCandidates": [
+      "https://upload.wikimedia.org/wikipedia/commons/1/1f/Hutoushan_Environmental_Restoration_Park_%E8%99%8E%E9%A0%AD%E5%B1%B1%E7%92%B0%E4%BF%9D%E5%85%AC%E5%9C%92_-_panoramio.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Hutoushan_Environmental_Restoration_Park_%E8%99%8E%E9%A0%AD%E5%B1%B1%E7%92%B0%E4%BF%9D%E5%85%AC%E5%9C%92_-_panoramio.jpg/1920px-Hutoushan_Environmental_Restoration_Park_%E8%99%8E%E9%A0%AD%E5%B1%B1%E7%92%B0%E4%BF%9D%E5%85%AC%E5%9C%92_-_panoramio.jpg",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/%E8%99%8E%E9%A0%AD%E5%B1%B1%E7%92%B0%E4%BF%9D%E5%85%AC%E5%9C%92%20Hutoushan%20Environmental%20Park%20-%20panoramio.jpg?width=1400"
+    ],
+    "accent": "#42b883",
+    "description": "想要捕獲大桃園360度全景視野，不需要挑戰高海拔也能輕鬆達陣！離桃園火車站不到5公里的虎頭山，當中的環保公園標高雖僅251公尺，卻是市區制高點，因此坐擁璀璨星光與城市燈火輝映的無遮蔽美景，一直以來都是在地賞景熱搜景點。",
+    "highlights": [
+      "戶外散步",
+      "自然觀察",
+      "親子放電"
+    ],
+    "facilities": [
+      "出發前請確認設施"
+    ],
+    "familyAmenities": {
+      "accessibility": "confirmed",
+      "ramp": "notListed",
+      "nursingRoom": "confirmed",
+      "diaperTable": "confirmed",
+      "familyRestroom": "notListed",
+      "parking": "notListed",
+      "strollerFriendly": "notListed",
+      "parkingInfo": "官方資料尚未提供停車資訊。",
+      "evidence": [
+        {
+          "amenities": [
+            "nursingRoom"
+          ],
+          "source": "依法應設置哺集乳室公共場所名單",
+          "label": "國軍退除役官兵輔導委員會退除役官兵職業訓練中心",
+          "url": "https://data.gov.tw/dataset/23750",
+          "note": "桃園市桃園區成功路3段78號・週一至週五上午7時30分至晚間6時"
+        },
+        {
+          "amenities": [
+            "accessibility",
+            "diaperTable"
+          ],
+          "source": "全國公廁建檔資料",
+          "label": "虎頭山環保公園無障礙廁所",
+          "url": "https://data.gov.tw/dataset/30794",
+          "note": "無障礙廁所・尿布檯 1 組・距景點約 35 公尺"
+        }
+      ]
+    },
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%99%8E%E9%A0%AD%E5%B1%B1%E7%92%B0%E4%BF%9D%E5%85%AC%E5%9C%92%20%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E6%88%90%E5%8A%9F%E8%B7%AF%E4%B8%89%E6%AE%B5",
+    "sources": [
+      {
+        "type": "Instagram",
+        "label": "查看 #虎頭山環保公園",
+        "url": "https://www.instagram.com/explore/tags/%E8%99%8E%E9%A0%AD%E5%B1%B1%E7%92%B0%E4%BF%9D%E5%85%AC%E5%9C%92/"
+      },
+      {
+        "type": "部落格",
+        "label": "搜尋親子遊記",
+        "url": "https://www.google.com/search?q=%E8%99%8E%E9%A0%AD%E5%B1%B1%E7%92%B0%E4%BF%9D%E5%85%AC%E5%9C%92%20%E8%A6%AA%E5%AD%90%20%E9%83%A8%E8%90%BD%E6%A0%BC"
+      },
+      {
+        "type": "Wikipedia",
+        "label": "Wikipedia：虎頭山環保公園",
+        "url": "https://zh.wikipedia.org/wiki/%E8%99%8E%E9%A0%AD%E5%B1%B1%E7%92%B0%E4%BF%9D%E5%85%AC%E5%9C%92"
+      }
+    ],
+    "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
+    "sourceId": "Attraction_376430000A_000971",
+    "qualityScore": 11,
+    "updatedAt": "2026-12-31T10:45:43+08:00",
+    "rainyDay": false,
+    "placeType": "景點",
+    "familyEvidence": [
+      {
+        "type": "nursingRoom",
+        "status": "confirmed",
+        "source": "依法應設置哺集乳室公共場所名單",
+        "label": "國軍退除役官兵輔導委員會退除役官兵職業訓練中心",
+        "url": "https://data.gov.tw/dataset/23750",
+        "note": "桃園市桃園區成功路3段78號・週一至週五上午7時30分至晚間6時"
+      },
+      {
+        "type": "accessibility",
+        "status": "nearby",
+        "distanceMeters": 35,
+        "source": "全國公廁建檔資料",
+        "label": "虎頭山環保公園無障礙廁所",
+        "url": "https://data.gov.tw/dataset/30794",
+        "note": "無障礙廁所・尿布檯 1 組・距景點約 35 公尺"
+      },
+      {
+        "type": "diaperTable",
+        "status": "nearby",
+        "distanceMeters": 35,
+        "source": "全國公廁建檔資料",
+        "label": "虎頭山環保公園無障礙廁所",
+        "url": "https://data.gov.tw/dataset/30794",
+        "note": "無障礙廁所・尿布檯 1 組・距景點約 35 公尺"
       }
     ],
     "qualityScoreV2": 100,
@@ -17662,7 +17799,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_376450000A_000032",
     "qualityScore": 13,
-    "updatedAt": "2026-12-30T12:00:06+08:00",
+    "updatedAt": "2027-01-01T12:00:07+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [
@@ -17766,7 +17903,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_345040000G_020022",
     "qualityScore": 13,
-    "updatedAt": "2026-12-30T12:20:34+08:00",
+    "updatedAt": "2027-01-02T00:20:35+08:00",
     "rainyDay": false,
     "placeType": "景點",
     "familyEvidence": [
@@ -17962,7 +18099,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_376450000A_000079",
     "qualityScore": 13,
-    "updatedAt": "2026-12-30T12:00:06+08:00",
+    "updatedAt": "2027-01-01T12:00:07+08:00",
     "rainyDay": false,
     "placeType": "景點",
     "familyEvidence": [
@@ -18051,7 +18188,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_A15011300H_010066",
     "qualityScore": 12,
-    "updatedAt": "2026-12-29T23:10:03+08:00",
+    "updatedAt": "2027-01-01T23:10:03+08:00",
     "rainyDay": false,
     "placeType": "景點",
     "familyEvidence": [
@@ -18079,81 +18216,6 @@
       "score": 83,
       "missing": [
         "官方網站"
-      ]
-    }
-  },
-  {
-    "id": "Attraction_376470000A_000550",
-    "name": "彰化縣全民國防教育景點",
-    "region": "中部",
-    "city": "彰化縣",
-    "district": "彰化市",
-    "ageMin": 3,
-    "ageMax": 12,
-    "setting": "室內外",
-    "duration": "半日",
-    "category": "自然放電",
-    "rating": null,
-    "reviews": 0,
-    "priceLabel": "請查官網",
-    "address": "彰化縣彰化市中山路二段500號",
-    "hours": "依各館開放時間",
-    "lat": 24.07858,
-    "lng": 120.5458,
-    "image": "https://tourism.chcg.gov.tw/upload/27/2023060617220681086.jpg",
-    "imageCandidates": [
-      "https://tourism.chcg.gov.tw/upload/27/2023060617222584938.jpg",
-      "https://tourism.chcg.gov.tw/upload/27/2023060617224055122.jpg",
-      "https://tourism.chcg.gov.tw/upload/27/2023060617225470157.jpg"
-    ],
-    "accent": "#42b883",
-    "description": "【1895八卦山抗日保台史蹟館】一段血淚交織的過往 1894年8月1日，滿清政府與日本政府因朝鮮問題而正式開戰，據統計，滿清政府共出動60萬大軍，日本則派出24萬兵力，兩國在鴨綠江畔及中國黃海展開驚動世界的陸海大戰，由於滿清軍隊裝備老舊、訓練不足，引以為傲的北洋艦隊及三十五營陸軍自交戰開始就潰不成軍、傷亡慘重，史稱「中日甲午戰爭」。",
-    "highlights": [
-      "戶外散步",
-      "自然觀察",
-      "親子放電"
-    ],
-    "facilities": [
-      "出發前請確認設施"
-    ],
-    "familyAmenities": {
-      "accessibility": "notListed",
-      "ramp": "confirmed",
-      "nursingRoom": "notListed",
-      "diaperTable": "notListed",
-      "familyRestroom": "notListed",
-      "parking": "notListed",
-      "strollerFriendly": "confirmed",
-      "parkingInfo": "官方資料尚未提供停車資訊。",
-      "evidence": []
-    },
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%85%A8%E6%B0%91%E5%9C%8B%E9%98%B2%E6%95%99%E8%82%B2%E6%99%AF%E9%BB%9E%20%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%BD%B0%E5%8C%96%E5%B8%82%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B5500%E8%99%9F",
-    "sources": [
-      {
-        "type": "Instagram",
-        "label": "查看 #彰化縣全民國防教育景點",
-        "url": "https://www.instagram.com/explore/tags/%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%85%A8%E6%B0%91%E5%9C%8B%E9%98%B2%E6%95%99%E8%82%B2%E6%99%AF%E9%BB%9E/"
-      },
-      {
-        "type": "部落格",
-        "label": "搜尋親子遊記",
-        "url": "https://www.google.com/search?q=%E5%BD%B0%E5%8C%96%E7%B8%A3%E5%85%A8%E6%B0%91%E5%9C%8B%E9%98%B2%E6%95%99%E8%82%B2%E6%99%AF%E9%BB%9E%20%E8%A6%AA%E5%AD%90%20%E9%83%A8%E8%90%BD%E6%A0%BC"
-      }
-    ],
-    "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
-    "sourceId": "Attraction_376470000A_000550",
-    "qualityScore": 12,
-    "updatedAt": "2023-07-03T10:01:13+08:00",
-    "rainyDay": true,
-    "placeType": "景點",
-    "familyEvidence": [],
-    "qualityScoreV2": 100,
-    "completeness": {
-      "score": 50,
-      "missing": [
-        "官方網站",
-        "票價資訊",
-        "親子設施"
       ]
     }
   },
@@ -18318,7 +18380,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A55000000A_002870",
     "qualityScore": 10,
-    "updatedAt": "2026-12-29T23:00:15+08:00",
+    "updatedAt": "2027-01-01T23:00:16+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [],
@@ -18398,7 +18460,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A55000000A_002965",
     "qualityScore": 10,
-    "updatedAt": "2026-12-29T23:00:15+08:00",
+    "updatedAt": "2027-01-01T23:00:16+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [],
@@ -18473,7 +18535,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A55000000A_003164",
     "qualityScore": 10,
-    "updatedAt": "2026-12-29T23:00:15+08:00",
+    "updatedAt": "2027-01-01T23:00:16+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [],
@@ -18553,7 +18615,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A55000000A_002837",
     "qualityScore": 10,
-    "updatedAt": "2026-12-29T23:00:15+08:00",
+    "updatedAt": "2027-01-01T23:00:16+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [],
@@ -18708,7 +18770,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A55000000A_003198",
     "qualityScore": 13,
-    "updatedAt": "2026-12-29T23:00:15+08:00",
+    "updatedAt": "2027-01-01T23:00:16+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [],
@@ -18862,7 +18924,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A55000000A_003227",
     "qualityScore": 13,
-    "updatedAt": "2026-12-29T23:00:15+08:00",
+    "updatedAt": "2027-01-01T23:00:16+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [],
@@ -19018,7 +19080,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A55000000A_002990",
     "qualityScore": 13,
-    "updatedAt": "2026-12-29T23:00:15+08:00",
+    "updatedAt": "2027-01-01T23:00:16+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [],
@@ -19170,7 +19232,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A55000000A_003286",
     "qualityScore": 10,
-    "updatedAt": "2026-12-29T23:00:15+08:00",
+    "updatedAt": "2027-01-01T23:00:16+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [],
@@ -19245,7 +19307,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A55000000A_002815",
     "qualityScore": 10,
-    "updatedAt": "2026-12-29T23:00:15+08:00",
+    "updatedAt": "2027-01-01T23:00:16+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [],
@@ -19321,7 +19383,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A55000000A_004274",
     "qualityScore": 13,
-    "updatedAt": "2026-12-29T23:00:15+08:00",
+    "updatedAt": "2027-01-01T23:00:16+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [],
@@ -19396,7 +19458,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A55000000A_004246",
     "qualityScore": 13,
-    "updatedAt": "2026-12-29T23:00:15+08:00",
+    "updatedAt": "2027-01-01T23:00:16+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [],
@@ -19471,7 +19533,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A55000000A_003511",
     "qualityScore": 13,
-    "updatedAt": "2026-12-29T23:00:15+08:00",
+    "updatedAt": "2027-01-01T23:00:16+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [],
@@ -19546,7 +19608,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A55000000A_004189",
     "qualityScore": 10,
-    "updatedAt": "2026-12-29T23:00:15+08:00",
+    "updatedAt": "2027-01-01T23:00:16+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [],
@@ -19621,7 +19683,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A55000000A_004133",
     "qualityScore": 10,
-    "updatedAt": "2026-12-29T23:00:15+08:00",
+    "updatedAt": "2027-01-01T23:00:16+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [],
@@ -19701,7 +19763,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A55000000A_004206",
     "qualityScore": 10,
-    "updatedAt": "2026-12-29T23:00:15+08:00",
+    "updatedAt": "2027-01-01T23:00:16+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [],
@@ -19777,7 +19839,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A55000000A_004179",
     "qualityScore": 10,
-    "updatedAt": "2026-12-29T23:00:15+08:00",
+    "updatedAt": "2027-01-01T23:00:16+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [],
@@ -19853,7 +19915,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A55000000A_003580",
     "qualityScore": 10,
-    "updatedAt": "2026-12-29T23:00:15+08:00",
+    "updatedAt": "2027-01-01T23:00:16+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [],
@@ -19928,7 +19990,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A55000000A_004198",
     "qualityScore": 13,
-    "updatedAt": "2026-12-29T23:00:15+08:00",
+    "updatedAt": "2027-01-01T23:00:16+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [],
@@ -20003,7 +20065,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A55000000A_004225",
     "qualityScore": 13,
-    "updatedAt": "2026-12-29T23:00:15+08:00",
+    "updatedAt": "2027-01-01T23:00:16+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [],
@@ -20078,7 +20140,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A55000000A_003582",
     "qualityScore": 13,
-    "updatedAt": "2026-12-29T23:00:15+08:00",
+    "updatedAt": "2027-01-01T23:00:16+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [],
@@ -20153,7 +20215,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A55000000A_003595",
     "qualityScore": 13,
-    "updatedAt": "2026-12-29T23:00:15+08:00",
+    "updatedAt": "2027-01-01T23:00:16+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [],
@@ -20239,7 +20301,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A55000000A_003862",
     "qualityScore": 10,
-    "updatedAt": "2026-12-29T23:00:15+08:00",
+    "updatedAt": "2027-01-01T23:00:16+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [
@@ -20333,7 +20395,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A55000000A_004085",
     "qualityScore": 10,
-    "updatedAt": "2026-12-29T23:00:15+08:00",
+    "updatedAt": "2027-01-01T23:00:16+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [],
@@ -20409,7 +20471,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A55000000A_003856",
     "qualityScore": 10,
-    "updatedAt": "2026-12-29T23:00:15+08:00",
+    "updatedAt": "2027-01-01T23:00:16+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [],
@@ -20484,7 +20546,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A55000000A_003995",
     "qualityScore": 10,
-    "updatedAt": "2026-12-29T23:00:15+08:00",
+    "updatedAt": "2027-01-01T23:00:16+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [],
@@ -20559,7 +20621,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A55000000A_004019",
     "qualityScore": 13,
-    "updatedAt": "2026-12-29T23:00:15+08:00",
+    "updatedAt": "2027-01-01T23:00:16+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [],
@@ -20635,7 +20697,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A55000000A_003871",
     "qualityScore": 13,
-    "updatedAt": "2026-12-29T23:00:15+08:00",
+    "updatedAt": "2027-01-01T23:00:16+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [],
@@ -20710,7 +20772,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A55000000A_004090",
     "qualityScore": 10,
-    "updatedAt": "2026-12-29T23:00:15+08:00",
+    "updatedAt": "2027-01-01T23:00:16+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [],
@@ -20786,7 +20848,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A55000000A_004080",
     "qualityScore": 10,
-    "updatedAt": "2026-12-29T23:00:15+08:00",
+    "updatedAt": "2027-01-01T23:00:16+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [],
@@ -21521,7 +21583,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A15010600H_000260",
     "qualityScore": 9,
-    "updatedAt": "2026-12-30T12:05:03+08:00",
+    "updatedAt": "2027-01-02T00:05:02+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [],
@@ -21593,7 +21655,7 @@
     "dataSource": "交通部觀光署餐飲資訊資料庫 V2.1",
     "sourceId": "Restaurant_A15010600H_000247",
     "qualityScore": 9,
-    "updatedAt": "2026-12-30T12:05:03+08:00",
+    "updatedAt": "2027-01-02T00:05:02+08:00",
     "rainyDay": true,
     "placeType": "餐飲",
     "familyEvidence": [],
@@ -22141,7 +22203,7 @@
     "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
     "sourceId": "Event_A15011000H_000287",
     "qualityScore": 10,
-    "updatedAt": "2026-12-30T12:00:06+08:00",
+    "updatedAt": "2027-01-02T00:00:06+08:00",
     "rainyDay": false,
     "placeType": "活動",
     "eventStart": "2026-02-26T00:00:00+08:00",
@@ -22163,181 +22225,6 @@
       "score": 83,
       "missing": [
         "票價資訊"
-      ]
-    }
-  },
-  {
-    "id": "Event_A15010000H_081709",
-    "name": "2026臺灣國際觀鳥馬拉松",
-    "region": "南部",
-    "city": "嘉義縣",
-    "district": "東石鄉",
-    "ageMin": 3,
-    "ageMax": 12,
-    "setting": "室外",
-    "duration": "半日",
-    "category": "本週活動",
-    "rating": null,
-    "reviews": 0,
-    "priceLabel": "請查官網",
-    "address": "嘉義縣東石鄉鰲鼓村",
-    "hours": "11/1－3/31",
-    "lat": 23.50719,
-    "lng": 120.1477,
-    "image": "https://www.taiwan.net.tw/att/event/a39fe823-e71c-4f83-ab2a-942a8a7993ed.jpg",
-    "imageCandidates": [],
-    "accent": "#ff6b6b",
-    "description": "臺灣國際觀鳥馬拉松活動，以涵蓋雲林、嘉義、臺南等三縣市的山水環境區域內鳥類生態為標的，舉辦持續4個月的觀鳥活動，今年度活動由以往單一賽制轉型為常態型遊程，透過雲嘉南濱海豐富的鳥類資源及自然生態，結合雲嘉南觀光圈業者，推動低碳永續旅遊，分別推出團客型遊程及散客定點定時服務，搭配參加遊程集章活動，帶領民眾走入雲嘉南生態濕地，紀錄鳥類的自然姿態與鳴聲。活動兼具專業…",
-    "highlights": [
-      "本週末限定",
-      "期間限定",
-      "親子新鮮事"
-    ],
-    "facilities": [
-      "出發前請確認設施"
-    ],
-    "familyAmenities": {
-      "accessibility": "confirmed",
-      "ramp": "notListed",
-      "nursingRoom": "notListed",
-      "diaperTable": "notListed",
-      "familyRestroom": "notListed",
-      "parking": "notListed",
-      "strollerFriendly": "notListed",
-      "parkingInfo": "官方資料尚未提供停車資訊。",
-      "evidence": [
-        {
-          "amenities": [
-            "accessibility"
-          ],
-          "source": "全國公廁建檔資料",
-          "label": "東石自然生態展示館-無障礙廁所",
-          "url": "https://data.gov.tw/dataset/30794",
-          "note": "無障礙廁所・距景點約 1328 公尺"
-        }
-      ]
-    },
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=2026%E8%87%BA%E7%81%A3%E5%9C%8B%E9%9A%9B%E8%A7%80%E9%B3%A5%E9%A6%AC%E6%8B%89%E6%9D%BE%20%E5%98%89%E7%BE%A9%E7%B8%A3%E6%9D%B1%E7%9F%B3%E9%84%89%E9%B0%B2%E9%BC%93%E6%9D%91",
-    "sources": [
-      {
-        "type": "官方網站",
-        "label": "查看官方資訊",
-        "url": "https://www.swcoast-nsa.gov.tw/zh-tw/event-calendar/details/2490"
-      },
-      {
-        "type": "Instagram",
-        "label": "查看 #2026臺灣國際觀鳥馬拉松",
-        "url": "https://www.instagram.com/explore/tags/2026%E8%87%BA%E7%81%A3%E5%9C%8B%E9%9A%9B%E8%A7%80%E9%B3%A5%E9%A6%AC%E6%8B%89%E6%9D%BE/"
-      },
-      {
-        "type": "部落格",
-        "label": "搜尋親子遊記",
-        "url": "https://www.google.com/search?q=2026%E8%87%BA%E7%81%A3%E5%9C%8B%E9%9A%9B%E8%A7%80%E9%B3%A5%E9%A6%AC%E6%8B%89%E6%9D%BE%20%E8%A6%AA%E5%AD%90%20%E9%83%A8%E8%90%BD%E6%A0%BC"
-      }
-    ],
-    "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
-    "sourceId": "Event_A15010000H_081709",
-    "qualityScore": 10,
-    "updatedAt": "2026-12-30T02:00:03+08:00",
-    "rainyDay": false,
-    "placeType": "活動",
-    "eventStart": "2026-11-01T00:00:00+08:00",
-    "eventEnd": "2027-03-31T00:00:00+08:00",
-    "weekendEvent": true,
-    "familyEvidence": [
-      {
-        "type": "accessibility",
-        "status": "nearby",
-        "distanceMeters": 1328,
-        "source": "全國公廁建檔資料",
-        "label": "東石自然生態展示館-無障礙廁所",
-        "url": "https://data.gov.tw/dataset/30794",
-        "note": "無障礙廁所・距景點約 1328 公尺"
-      }
-    ],
-    "qualityScoreV2": 100,
-    "completeness": {
-      "score": 83,
-      "missing": [
-        "票價資訊"
-      ]
-    }
-  },
-  {
-    "id": "Event_A15011300H_020611",
-    "name": "春遊東北角・壯圍迎新春 手作體驗與集章活動同步開跑",
-    "region": "東部",
-    "city": "宜蘭縣",
-    "district": "壯圍鄉",
-    "ageMin": 3,
-    "ageMax": 12,
-    "setting": "室內",
-    "duration": "半日",
-    "category": "本週活動",
-    "rating": null,
-    "reviews": 0,
-    "priceLabel": "請查官網",
-    "address": "宜蘭縣壯圍鄉壯濱路二段196巷18號",
-    "hours": "2/9－2/26",
-    "lat": 24.73725,
-    "lng": 121.8201,
-    "image": "https://www.necoast-nsa.gov.tw/UserFiles/image/news/20260209%20(6).jpg",
-    "imageCandidates": [],
-    "accent": "#ff6b6b",
-    "description": "春節連假就要走春！交通部觀光署東北角及宜蘭海岸國家風景區管理處(以下簡稱東北角管理處)春節初一（2/17）起至元宵節（3/3）期間，推出多項精彩活動，包括「春遊東北角 集章換限量小禮物」與「春節相約壯圍玩手作」，邀請民眾與家人朋友一起動手、慢遊東北角，度過充滿祝福與歡樂的春節假期。 集章換限量小禮物迎新年 初一（2/17）起至元宵節（3/3）期間，民眾只要前…",
-    "highlights": [
-      "本週末限定",
-      "期間限定",
-      "親子新鮮事"
-    ],
-    "facilities": [
-      "出發前請確認設施"
-    ],
-    "familyAmenities": {
-      "accessibility": "notListed",
-      "ramp": "notListed",
-      "nursingRoom": "notListed",
-      "diaperTable": "notListed",
-      "familyRestroom": "notListed",
-      "parking": "notListed",
-      "strollerFriendly": "notListed",
-      "parkingInfo": "官方資料尚未提供停車資訊。",
-      "evidence": []
-    },
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%98%A5%E9%81%8A%E6%9D%B1%E5%8C%97%E8%A7%92%E3%83%BB%E5%A3%AF%E5%9C%8D%E8%BF%8E%E6%96%B0%E6%98%A5%20%E6%89%8B%E4%BD%9C%E9%AB%94%E9%A9%97%E8%88%87%E9%9B%86%E7%AB%A0%E6%B4%BB%E5%8B%95%E5%90%8C%E6%AD%A5%E9%96%8B%E8%B7%91%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%A3%AF%E5%9C%8D%E9%84%89%E5%A3%AF%E6%BF%B1%E8%B7%AF%E4%BA%8C%E6%AE%B5196%E5%B7%B718%E8%99%9F",
-    "sources": [
-      {
-        "type": "官方網站",
-        "label": "查看官方資訊",
-        "url": "https://www.necoast-nsa.gov.tw/Activity-News-Content.aspx?a=8&nid=2191&l=1"
-      },
-      {
-        "type": "Instagram",
-        "label": "查看 #春遊東北角壯圍迎新春手作體驗與集章活動同步開跑",
-        "url": "https://www.instagram.com/explore/tags/%E6%98%A5%E9%81%8A%E6%9D%B1%E5%8C%97%E8%A7%92%E5%A3%AF%E5%9C%8D%E8%BF%8E%E6%96%B0%E6%98%A5%E6%89%8B%E4%BD%9C%E9%AB%94%E9%A9%97%E8%88%87%E9%9B%86%E7%AB%A0%E6%B4%BB%E5%8B%95%E5%90%8C%E6%AD%A5%E9%96%8B%E8%B7%91/"
-      },
-      {
-        "type": "部落格",
-        "label": "搜尋親子遊記",
-        "url": "https://www.google.com/search?q=%E6%98%A5%E9%81%8A%E6%9D%B1%E5%8C%97%E8%A7%92%E3%83%BB%E5%A3%AF%E5%9C%8D%E8%BF%8E%E6%96%B0%E6%98%A5%20%E6%89%8B%E4%BD%9C%E9%AB%94%E9%A9%97%E8%88%87%E9%9B%86%E7%AB%A0%E6%B4%BB%E5%8B%95%E5%90%8C%E6%AD%A5%E9%96%8B%E8%B7%91%20%E8%A6%AA%E5%AD%90%20%E9%83%A8%E8%90%BD%E6%A0%BC"
-      }
-    ],
-    "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
-    "sourceId": "Event_A15011300H_020611",
-    "qualityScore": 10,
-    "updatedAt": "2026-12-29T23:10:09+08:00",
-    "rainyDay": true,
-    "placeType": "活動",
-    "eventStart": "2026-02-09T00:00:00+08:00",
-    "eventEnd": "2126-02-26T00:00:00+08:00",
-    "weekendEvent": true,
-    "familyEvidence": [],
-    "qualityScoreV2": 100,
-    "completeness": {
-      "score": 67,
-      "missing": [
-        "票價資訊",
-        "親子設施"
       ]
     }
   },
@@ -22528,7 +22415,7 @@
     "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
     "sourceId": "Event_A15010000H_082090",
     "qualityScore": 10,
-    "updatedAt": "2026-12-30T02:00:03+08:00",
+    "updatedAt": "2027-01-01T02:00:04+08:00",
     "rainyDay": true,
     "placeType": "活動",
     "eventStart": "2027-04-25T00:00:00+08:00",
@@ -22688,7 +22575,7 @@
     "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
     "sourceId": "Event_A15010000H_081727",
     "qualityScore": 10,
-    "updatedAt": "2026-12-30T02:00:03+08:00",
+    "updatedAt": "2027-01-01T02:00:04+08:00",
     "rainyDay": false,
     "placeType": "活動",
     "eventStart": "2026-10-31T00:00:00+08:00",
@@ -23062,7 +22949,7 @@
     "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
     "sourceId": "Event_A15010000H_082091",
     "qualityScore": 10,
-    "updatedAt": "2026-12-30T02:00:03+08:00",
+    "updatedAt": "2027-01-01T02:00:04+08:00",
     "rainyDay": false,
     "placeType": "活動",
     "eventStart": "2027-04-30T00:00:00+08:00",
@@ -23140,7 +23027,7 @@
     "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
     "sourceId": "Event_A15010000H_082072",
     "qualityScore": 10,
-    "updatedAt": "2026-12-30T02:00:03+08:00",
+    "updatedAt": "2027-01-01T02:00:04+08:00",
     "rainyDay": false,
     "placeType": "活動",
     "eventStart": "2027-02-13T00:00:00+08:00",
@@ -23218,7 +23105,7 @@
     "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
     "sourceId": "Event_A15010000H_081957",
     "qualityScore": 10,
-    "updatedAt": "2026-12-30T02:00:03+08:00",
+    "updatedAt": "2027-01-01T02:00:04+08:00",
     "rainyDay": false,
     "placeType": "活動",
     "eventStart": "2027-02-16T00:00:00+08:00",
@@ -23296,7 +23183,7 @@
     "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
     "sourceId": "Event_A15010000H_081960",
     "qualityScore": 10,
-    "updatedAt": "2026-12-30T02:00:03+08:00",
+    "updatedAt": "2027-01-01T02:00:04+08:00",
     "rainyDay": false,
     "placeType": "活動",
     "eventStart": "2027-03-01T00:00:00+08:00",
@@ -23374,7 +23261,7 @@
     "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
     "sourceId": "Event_A15010000H_081958",
     "qualityScore": 10,
-    "updatedAt": "2026-12-30T02:00:03+08:00",
+    "updatedAt": "2027-01-01T02:00:04+08:00",
     "rainyDay": false,
     "placeType": "活動",
     "eventStart": "2027-02-20T00:00:00+08:00",
@@ -23452,7 +23339,7 @@
     "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
     "sourceId": "Event_A15010000H_082077",
     "qualityScore": 10,
-    "updatedAt": "2026-12-30T02:00:03+08:00",
+    "updatedAt": "2027-01-01T02:00:04+08:00",
     "rainyDay": false,
     "placeType": "活動",
     "eventStart": "2027-02-20T00:00:00+08:00",
@@ -23530,7 +23417,7 @@
     "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
     "sourceId": "Event_A15010000H_081963",
     "qualityScore": 10,
-    "updatedAt": "2026-12-30T02:00:03+08:00",
+    "updatedAt": "2027-01-01T02:00:04+08:00",
     "rainyDay": false,
     "placeType": "活動",
     "eventStart": "2027-03-12T00:00:00+08:00",
@@ -23608,7 +23495,7 @@
     "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
     "sourceId": "Event_A15010000H_081961",
     "qualityScore": 10,
-    "updatedAt": "2026-12-30T02:00:03+08:00",
+    "updatedAt": "2027-01-01T02:00:04+08:00",
     "rainyDay": false,
     "placeType": "活動",
     "eventStart": "2027-02-19T00:00:00+08:00",
@@ -23686,11 +23573,167 @@
     "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
     "sourceId": "Event_A15010000H_082069",
     "qualityScore": 10,
-    "updatedAt": "2026-12-30T02:00:03+08:00",
+    "updatedAt": "2027-01-01T02:00:04+08:00",
     "rainyDay": false,
     "placeType": "活動",
     "eventStart": "2027-01-30T00:00:00+08:00",
     "eventEnd": "2027-03-07T00:00:00+08:00",
+    "weekendEvent": false,
+    "familyEvidence": [],
+    "qualityScoreV2": 91,
+    "completeness": {
+      "score": 67,
+      "missing": [
+        "票價資訊",
+        "親子設施"
+      ]
+    }
+  },
+  {
+    "id": "Event_A15010000H_082092",
+    "name": "2027屏東黑鮪魚文化觀光季",
+    "region": "南部",
+    "city": "屏東縣",
+    "district": "東港鎮",
+    "ageMin": 3,
+    "ageMax": 12,
+    "setting": "室外",
+    "duration": "半日",
+    "category": "本週活動",
+    "rating": null,
+    "reviews": 0,
+    "priceLabel": "請查官網",
+    "address": "屏東縣東港鎮東隆宮",
+    "hours": "5/2－7/5",
+    "lat": 22.46307,
+    "lng": 120.4488,
+    "image": "https://www.taiwan.net.tw/att/event/168bd7f4-1c99-4d99-96ef-d9e7d0be29ae.jpg",
+    "imageCandidates": [],
+    "accent": "#ff6b6b",
+    "description": "黑鮪魚季結合在地農漁及觀光產業打造「黑鮪魚文化觀光季在屏東」的國家品牌節慶活動，考量近年升溫之海洋資源枯竭、生態保育等議題，規劃感恩收穫─第一鮪拍賣會、開幕晚會等系列活動，促進當地經濟效益、創造行銷話題。",
+    "highlights": [
+      "近期活動",
+      "期間限定",
+      "親子新鮮事"
+    ],
+    "facilities": [
+      "出發前請確認設施"
+    ],
+    "familyAmenities": {
+      "accessibility": "notListed",
+      "ramp": "notListed",
+      "nursingRoom": "notListed",
+      "diaperTable": "notListed",
+      "familyRestroom": "notListed",
+      "parking": "notListed",
+      "strollerFriendly": "notListed",
+      "parkingInfo": "官方資料尚未提供停車資訊。",
+      "evidence": []
+    },
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=2027%E5%B1%8F%E6%9D%B1%E9%BB%91%E9%AE%AA%E9%AD%9A%E6%96%87%E5%8C%96%E8%A7%80%E5%85%89%E5%AD%A3%20%E5%B1%8F%E6%9D%B1%E7%B8%A3%E6%9D%B1%E6%B8%AF%E9%8E%AE%E6%9D%B1%E9%9A%86%E5%AE%AE",
+    "sources": [
+      {
+        "type": "官方網站",
+        "label": "查看官方資訊",
+        "url": "https://www.amazing-pingtung.com/ptcf"
+      },
+      {
+        "type": "Instagram",
+        "label": "查看 #2027屏東黑鮪魚文化觀光季",
+        "url": "https://www.instagram.com/explore/tags/2027%E5%B1%8F%E6%9D%B1%E9%BB%91%E9%AE%AA%E9%AD%9A%E6%96%87%E5%8C%96%E8%A7%80%E5%85%89%E5%AD%A3/"
+      },
+      {
+        "type": "部落格",
+        "label": "搜尋親子遊記",
+        "url": "https://www.google.com/search?q=2027%E5%B1%8F%E6%9D%B1%E9%BB%91%E9%AE%AA%E9%AD%9A%E6%96%87%E5%8C%96%E8%A7%80%E5%85%89%E5%AD%A3%20%E8%A6%AA%E5%AD%90%20%E9%83%A8%E8%90%BD%E6%A0%BC"
+      }
+    ],
+    "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
+    "sourceId": "Event_A15010000H_082092",
+    "qualityScore": 10,
+    "updatedAt": "2027-01-01T02:00:04+08:00",
+    "rainyDay": false,
+    "placeType": "活動",
+    "eventStart": "2027-05-02T00:00:00+08:00",
+    "eventEnd": "2027-07-05T00:00:00+08:00",
+    "weekendEvent": false,
+    "familyEvidence": [],
+    "qualityScoreV2": 91,
+    "completeness": {
+      "score": 67,
+      "missing": [
+        "票價資訊",
+        "親子設施"
+      ]
+    }
+  },
+  {
+    "id": "Event_A15010000H_082088",
+    "name": "2027苗栗通霄白沙屯拱天宮媽祖民俗文化系列活動",
+    "region": "中部",
+    "city": "苗栗縣",
+    "district": "通霄鎮",
+    "ageMin": 3,
+    "ageMax": 12,
+    "setting": "室外",
+    "duration": "半日",
+    "category": "本週活動",
+    "rating": null,
+    "reviews": 0,
+    "priceLabel": "請查官網",
+    "address": "苗栗縣通霄鎮白東里8號",
+    "hours": "4/9－5/1",
+    "lat": 24.57137,
+    "lng": 120.7093,
+    "image": "https://www.taiwan.net.tw/att/event/a4369799-a40f-4929-b9bf-6ef8a2c71c9f.jpg",
+    "imageCandidates": [],
+    "accent": "#ff6b6b",
+    "description": "苗栗縣通霄鎮拱天宮「白沙屯媽祖進香」活動為苗栗縣一年一度民俗盛事，具有百年以上歷史，不僅歷史悠久、規模盛大，每年均有來自全國各地居民熱情參與徒步到北港朝天宮進香，全程近400公里，縱跨中部4縣市。因其深具傳統性及特殊性，民國99年（西元2010年）獲文化部指定為國家重要民俗祭儀，也在民國102年（西元2013年）被選為內政部「台灣宗教百景」之一。",
+    "highlights": [
+      "近期活動",
+      "期間限定",
+      "親子新鮮事"
+    ],
+    "facilities": [
+      "出發前請確認設施"
+    ],
+    "familyAmenities": {
+      "accessibility": "notListed",
+      "ramp": "notListed",
+      "nursingRoom": "notListed",
+      "diaperTable": "notListed",
+      "familyRestroom": "notListed",
+      "parking": "notListed",
+      "strollerFriendly": "notListed",
+      "parkingInfo": "官方資料尚未提供停車資訊。",
+      "evidence": []
+    },
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=2027%E8%8B%97%E6%A0%97%E9%80%9A%E9%9C%84%E7%99%BD%E6%B2%99%E5%B1%AF%E6%8B%B1%E5%A4%A9%E5%AE%AE%E5%AA%BD%E7%A5%96%E6%B0%91%E4%BF%97%E6%96%87%E5%8C%96%E7%B3%BB%E5%88%97%E6%B4%BB%E5%8B%95%20%E8%8B%97%E6%A0%97%E7%B8%A3%E9%80%9A%E9%9C%84%E9%8E%AE%E7%99%BD%E6%9D%B1%E9%87%8C8%E8%99%9F",
+    "sources": [
+      {
+        "type": "官方網站",
+        "label": "查看官方資訊",
+        "url": "https://www.facebook.com/bstmz/?locale=zh_TW"
+      },
+      {
+        "type": "Instagram",
+        "label": "查看 #2027苗栗通霄白沙屯拱天宮媽祖民俗文化系列活動",
+        "url": "https://www.instagram.com/explore/tags/2027%E8%8B%97%E6%A0%97%E9%80%9A%E9%9C%84%E7%99%BD%E6%B2%99%E5%B1%AF%E6%8B%B1%E5%A4%A9%E5%AE%AE%E5%AA%BD%E7%A5%96%E6%B0%91%E4%BF%97%E6%96%87%E5%8C%96%E7%B3%BB%E5%88%97%E6%B4%BB%E5%8B%95/"
+      },
+      {
+        "type": "部落格",
+        "label": "搜尋親子遊記",
+        "url": "https://www.google.com/search?q=2027%E8%8B%97%E6%A0%97%E9%80%9A%E9%9C%84%E7%99%BD%E6%B2%99%E5%B1%AF%E6%8B%B1%E5%A4%A9%E5%AE%AE%E5%AA%BD%E7%A5%96%E6%B0%91%E4%BF%97%E6%96%87%E5%8C%96%E7%B3%BB%E5%88%97%E6%B4%BB%E5%8B%95%20%E8%A6%AA%E5%AD%90%20%E9%83%A8%E8%90%BD%E6%A0%BC"
+      }
+    ],
+    "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
+    "sourceId": "Event_A15010000H_082088",
+    "qualityScore": 10,
+    "updatedAt": "2027-01-01T02:00:04+08:00",
+    "rainyDay": false,
+    "placeType": "活動",
+    "eventStart": "2027-04-09T00:00:00+08:00",
+    "eventEnd": "2027-05-01T00:00:00+08:00",
     "weekendEvent": false,
     "familyEvidence": [],
     "qualityScoreV2": 91,
@@ -24597,7 +24640,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_376450000A_000061",
     "qualityScore": 14,
-    "updatedAt": "2026-12-30T12:00:06+08:00",
+    "updatedAt": "2027-01-01T12:00:07+08:00",
     "rainyDay": false,
     "placeType": "景點",
     "familyEvidence": [],
@@ -25475,7 +25518,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_A15010600H_000002",
     "qualityScore": 14,
-    "updatedAt": "2026-12-30T12:05:02+08:00",
+    "updatedAt": "2027-01-02T00:05:01+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [],
@@ -26247,7 +26290,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_376450000A_000653",
     "qualityScore": 15,
-    "updatedAt": "2026-12-30T12:00:06+08:00",
+    "updatedAt": "2027-01-01T12:00:07+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [],
@@ -26317,7 +26360,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_376450000A_000037",
     "qualityScore": 14,
-    "updatedAt": "2026-12-30T12:00:06+08:00",
+    "updatedAt": "2027-01-01T12:00:07+08:00",
     "rainyDay": true,
     "placeType": "景點",
     "familyEvidence": [],
@@ -27080,7 +27123,7 @@
     "dataSource": "交通部觀光署觀光資訊資料庫 V2.1",
     "sourceId": "Attraction_345040000G_000018",
     "qualityScore": 12,
-    "updatedAt": "2026-12-30T12:20:34+08:00",
+    "updatedAt": "2027-01-02T00:20:35+08:00",
     "rainyDay": false,
     "placeType": "景點",
     "familyEvidence": [],

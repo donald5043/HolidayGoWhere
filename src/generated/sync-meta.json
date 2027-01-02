@@ -1,8 +1,8 @@
 {
   "sourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip",
-  "sourceUpdatedAt": "2026-12-30T14:30:03+08:00",
-  "generatedFromSourceAt": "2026-12-30T14:30:03+08:00",
-  "sourceCount": 5947,
+  "sourceUpdatedAt": "2027-01-02T02:30:04+08:00",
+  "generatedFromSourceAt": "2027-01-02T02:30:04+08:00",
+  "sourceCount": 5948,
   "restaurantSourceCount": 4644,
   "restaurantPublishedCount": 3644,
   "restaurantRejected": {
@@ -12,29 +12,29 @@
     "relevance": 0,
     "quality": 815
   },
-  "eventSourceCount": 1349,
-  "eventPublishedCount": 64,
+  "eventSourceCount": 324,
+  "eventPublishedCount": 98,
   "eventRejected": {
-    "expired": 1256,
+    "expired": 186,
     "coordinate": 0,
-    "duplicate": 3,
-    "relevance": 26
+    "duplicate": 4,
+    "relevance": 36
   },
-  "candidateCount": 6994,
-  "publishedCount": 6994,
+  "candidateCount": 7030,
+  "publishedCount": 7030,
   "featuredCount": 300,
   "regionCounts": {
-    "北部": 1899,
-    "中部": 2303,
-    "南部": 1540,
-    "東部": 788,
-    "離島": 464
+    "北部": 1910,
+    "中部": 2304,
+    "南部": 1554,
+    "東部": 791,
+    "離島": 471
   },
   "rejected": {
     "inactive": 75,
     "coordinate": 0,
     "duplicate": 7,
-    "relevance": 2579,
+    "relevance": 2578,
     "quality": 0
   },
   "categoryCounts": {
@@ -44,40 +44,40 @@
     "咖啡下午茶": 324,
     "室內餐廳": 2743,
     "探索學習": 235,
-    "本週活動": 64,
+    "本週活動": 98,
     "甜點冰品": 403,
     "百貨商場": 38,
-    "自然放電": 1383,
+    "自然放電": 1384,
     "藝文美感": 371,
-    "親子樂園": 404,
+    "親子樂園": 405,
     "親子餐廳": 156,
     "農場體驗": 407
   },
   "amenityCoverage": {
-    "accessibility": 399,
+    "accessibility": 395,
     "ramp": 17,
-    "nursingRoom": 374,
-    "diaperTable": 235,
-    "familyRestroom": 76,
+    "nursingRoom": 375,
+    "diaperTable": 241,
+    "familyRestroom": 73,
     "parking": 290,
     "strollerFriendly": 43
   },
   "officialAmenityMatches": {
-    "accessibility": 352,
+    "accessibility": 348,
     "ramp": 0,
-    "nursingRoom": 363,
-    "diaperTable": 235,
-    "familyRestroom": 73,
+    "nursingRoom": 364,
+    "diaperTable": 241,
+    "familyRestroom": 70,
     "parking": 0,
     "strollerFriendly": 0
   },
   "familyOpenData": {
     "nursingKeptFromLastSync": false,
-    "toiletKeptFromLastSync": true,
+    "toiletKeptFromLastSync": false,
     "nursingCount": 8160,
-    "toiletCount": 0,
+    "toiletCount": 45952,
     "nursingUpdatedAt": "2026-08-13 19:25:41",
-    "toiletUpdatedAt": "",
+    "toiletUpdatedAt": "2027-01-02 01:12:34",
     "sources": [
       {
         "id": 23750,

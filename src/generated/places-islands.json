@@ -2809,6 +2809,229 @@
     }
   },
   {
+    "id": "Event_371020000A_004542",
+    "name": "2027單車的香格里拉-金門國家公園生態樂騎3日遊",
+    "region": "離島",
+    "city": "金門縣",
+    "district": "金沙鎮",
+    "ageMin": 3,
+    "ageMax": 12,
+    "setting": "室外",
+    "duration": "半日",
+    "category": "本週活動",
+    "rating": null,
+    "reviews": 0,
+    "priceLabel": "請查官網",
+    "address": "金門縣金沙鎮",
+    "hours": "3/31－11/30",
+    "lat": 24.43586,
+    "lng": 118.31705,
+    "image": "https://kinmen.travel/image/48761/640x480",
+    "imageCandidates": [],
+    "accent": "#ff6b6b",
+    "description": "1.每梯次參加人員上限40人。",
+    "highlights": [
+      "近期活動",
+      "期間限定",
+      "親子新鮮事"
+    ],
+    "facilities": [
+      "出發前請確認設施"
+    ],
+    "familyAmenities": {
+      "accessibility": "notListed",
+      "ramp": "notListed",
+      "nursingRoom": "notListed",
+      "diaperTable": "notListed",
+      "familyRestroom": "notListed",
+      "parking": "notListed",
+      "strollerFriendly": "notListed",
+      "parkingInfo": "官方資料尚未提供停車資訊。",
+      "evidence": []
+    },
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=2027%E5%96%AE%E8%BB%8A%E7%9A%84%E9%A6%99%E6%A0%BC%E9%87%8C%E6%8B%89-%E9%87%91%E9%96%80%E5%9C%8B%E5%AE%B6%E5%85%AC%E5%9C%92%E7%94%9F%E6%85%8B%E6%A8%82%E9%A8%8E3%E6%97%A5%E9%81%8A%20%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE",
+    "sources": [
+      {
+        "type": "Instagram",
+        "label": "查看 #2027單車的香格里拉金門國家公園生態樂騎3日遊",
+        "url": "https://www.instagram.com/explore/tags/2027%E5%96%AE%E8%BB%8A%E7%9A%84%E9%A6%99%E6%A0%BC%E9%87%8C%E6%8B%89%E9%87%91%E9%96%80%E5%9C%8B%E5%AE%B6%E5%85%AC%E5%9C%92%E7%94%9F%E6%85%8B%E6%A8%82%E9%A8%8E3%E6%97%A5%E9%81%8A/"
+      },
+      {
+        "type": "部落格",
+        "label": "搜尋親子遊記",
+        "url": "https://www.google.com/search?q=2027%E5%96%AE%E8%BB%8A%E7%9A%84%E9%A6%99%E6%A0%BC%E9%87%8C%E6%8B%89-%E9%87%91%E9%96%80%E5%9C%8B%E5%AE%B6%E5%85%AC%E5%9C%92%E7%94%9F%E6%85%8B%E6%A8%82%E9%A8%8E3%E6%97%A5%E9%81%8A%20%E8%A6%AA%E5%AD%90%20%E9%83%A8%E8%90%BD%E6%A0%BC"
+      }
+    ],
+    "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
+    "sourceId": "Event_371020000A_004542",
+    "qualityScore": 10,
+    "updatedAt": "2026-12-11T08:21:26+08:00",
+    "rainyDay": false,
+    "placeType": "活動",
+    "eventStart": "2027-03-31T16:00:00+08:00",
+    "eventEnd": "2027-11-30T15:59:59+08:00",
+    "weekendEvent": false,
+    "familyEvidence": [],
+    "qualityScoreV2": 75,
+    "completeness": {
+      "score": 33,
+      "missing": [
+        "官方網站",
+        "票價資訊",
+        "親子設施",
+        "詳細介紹"
+      ]
+    }
+  },
+  {
+    "id": "Event_371020000A_004415",
+    "name": "2027金門馬拉松",
+    "region": "離島",
+    "city": "金門縣",
+    "district": "金城鎮",
+    "ageMin": 3,
+    "ageMax": 12,
+    "setting": "室外",
+    "duration": "半日",
+    "category": "本週活動",
+    "rating": null,
+    "reviews": 0,
+    "priceLabel": "請查官網",
+    "address": "金門縣金城鎮行政院金馬聯合服務中心",
+    "hours": "1/15－1/17",
+    "lat": 24.43198,
+    "lng": 118.31081,
+    "image": "https://kinmen.travel/image/47203/640x480",
+    "imageCandidates": [],
+    "accent": "#ff6b6b",
+    "description": "金門馬拉松自2007年創辦以來，已成為台灣離島最具代表性的國際賽事。2027年為具有意義的第20屆，賽道巧妙融合戰地風光與自然景緻，途經莒光樓、太武山腳、古厝聚落及海岸線等地標，讓跑者在奔馳間欣賞壯麗夕照與人文風情。活動分為全馬、半馬及休閒組，適合各層級跑者參與。金門縣政府更結合在地觀光與美食，打造「運動＋旅遊」的深度體驗，讓參賽者不僅挑戰自我，更能品味高粱…",
+    "highlights": [
+      "近期活動",
+      "期間限定",
+      "親子新鮮事"
+    ],
+    "facilities": [
+      "出發前請確認設施"
+    ],
+    "familyAmenities": {
+      "accessibility": "notListed",
+      "ramp": "notListed",
+      "nursingRoom": "notListed",
+      "diaperTable": "notListed",
+      "familyRestroom": "notListed",
+      "parking": "notListed",
+      "strollerFriendly": "notListed",
+      "parkingInfo": "官方資料尚未提供停車資訊。",
+      "evidence": []
+    },
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=2027%E9%87%91%E9%96%80%E9%A6%AC%E6%8B%89%E6%9D%BE%20%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E5%9F%8E%E9%8E%AE%E8%A1%8C%E6%94%BF%E9%99%A2%E9%87%91%E9%A6%AC%E8%81%AF%E5%90%88%E6%9C%8D%E5%8B%99%E4%B8%AD%E5%BF%83",
+    "sources": [
+      {
+        "type": "Instagram",
+        "label": "查看 #2027金門馬拉松",
+        "url": "https://www.instagram.com/explore/tags/2027%E9%87%91%E9%96%80%E9%A6%AC%E6%8B%89%E6%9D%BE/"
+      },
+      {
+        "type": "部落格",
+        "label": "搜尋親子遊記",
+        "url": "https://www.google.com/search?q=2027%E9%87%91%E9%96%80%E9%A6%AC%E6%8B%89%E6%9D%BE%20%E8%A6%AA%E5%AD%90%20%E9%83%A8%E8%90%BD%E6%A0%BC"
+      }
+    ],
+    "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
+    "sourceId": "Event_371020000A_004415",
+    "qualityScore": 10,
+    "updatedAt": "2026-12-24T08:56:25+08:00",
+    "rainyDay": false,
+    "placeType": "活動",
+    "eventStart": "2027-01-15T16:00:00+08:00",
+    "eventEnd": "2027-01-17T15:59:59+08:00",
+    "weekendEvent": false,
+    "familyEvidence": [],
+    "qualityScoreV2": 83,
+    "completeness": {
+      "score": 50,
+      "missing": [
+        "官方網站",
+        "票價資訊",
+        "親子設施"
+      ]
+    }
+  },
+  {
+    "id": "Event_371020000A_004525",
+    "name": "2027金寧鄉石蚵文化季",
+    "region": "離島",
+    "city": "金門縣",
+    "district": "金寧鄉",
+    "ageMin": 3,
+    "ageMax": 12,
+    "setting": "室外",
+    "duration": "半日",
+    "category": "本週活動",
+    "rating": null,
+    "reviews": 0,
+    "priceLabel": "請查官網",
+    "address": "金門縣金寧鄉金門大橋金寧端廣場",
+    "hours": "3/31－5/31",
+    "lat": 24.45238,
+    "lng": 118.30577,
+    "image": "https://kinmen.travel/image/48769/640x480",
+    "imageCandidates": [],
+    "accent": "#ff6b6b",
+    "description": "金寧鄉以在地特有的石蚵產業為核心，結合觀光與生態資源，打造具地方特色的產業品牌。活動以食農教育為推廣主軸，攜手在地蚵農規劃「千人剝蚵」體驗，帶領民眾親身感受傳統產業文化魅力；並透過大胃王競賽等創新活動形式，翻轉既有想像，展現石蚵產業的多元風貌。",
+    "highlights": [
+      "近期活動",
+      "期間限定",
+      "親子新鮮事"
+    ],
+    "facilities": [
+      "出發前請確認設施"
+    ],
+    "familyAmenities": {
+      "accessibility": "notListed",
+      "ramp": "notListed",
+      "nursingRoom": "notListed",
+      "diaperTable": "notListed",
+      "familyRestroom": "notListed",
+      "parking": "notListed",
+      "strollerFriendly": "notListed",
+      "parkingInfo": "官方資料尚未提供停車資訊。",
+      "evidence": []
+    },
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=2027%E9%87%91%E5%AF%A7%E9%84%89%E7%9F%B3%E8%9A%B5%E6%96%87%E5%8C%96%E5%AD%A3%20%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E5%AF%A7%E9%84%89%E9%87%91%E9%96%80%E5%A4%A7%E6%A9%8B%E9%87%91%E5%AF%A7%E7%AB%AF%E5%BB%A3%E5%A0%B4",
+    "sources": [
+      {
+        "type": "Instagram",
+        "label": "查看 #2027金寧鄉石蚵文化季",
+        "url": "https://www.instagram.com/explore/tags/2027%E9%87%91%E5%AF%A7%E9%84%89%E7%9F%B3%E8%9A%B5%E6%96%87%E5%8C%96%E5%AD%A3/"
+      },
+      {
+        "type": "部落格",
+        "label": "搜尋親子遊記",
+        "url": "https://www.google.com/search?q=2027%E9%87%91%E5%AF%A7%E9%84%89%E7%9F%B3%E8%9A%B5%E6%96%87%E5%8C%96%E5%AD%A3%20%E8%A6%AA%E5%AD%90%20%E9%83%A8%E8%90%BD%E6%A0%BC"
+      }
+    ],
+    "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
+    "sourceId": "Event_371020000A_004525",
+    "qualityScore": 10,
+    "updatedAt": "2026-12-11T08:29:44+08:00",
+    "rainyDay": false,
+    "placeType": "活動",
+    "eventStart": "2027-03-31T16:00:00+08:00",
+    "eventEnd": "2027-05-31T15:59:59+08:00",
+    "weekendEvent": false,
+    "familyEvidence": [],
+    "qualityScoreV2": 83,
+    "completeness": {
+      "score": 50,
+      "missing": [
+        "官方網站",
+        "票價資訊",
+        "親子設施"
+      ]
+    }
+  },
+  {
     "id": "Event_A15010200H_000006",
     "name": "2027望安主題特色遊程",
     "region": "離島",
@@ -2888,6 +3111,307 @@
     }
   },
   {
+    "id": "Event_371020000A_004528",
+    "name": "浦揪文創市集",
+    "region": "離島",
+    "city": "金門縣",
+    "district": "金城鎮",
+    "ageMin": 3,
+    "ageMax": 12,
+    "setting": "室外",
+    "duration": "半日",
+    "category": "本週活動",
+    "rating": null,
+    "reviews": 0,
+    "priceLabel": "請查官網",
+    "address": "金門縣金城鎮後浦藝文特區",
+    "hours": "2/28－12/31",
+    "lat": 24.43289,
+    "lng": 118.31687,
+    "image": "https://kinmen.travel/image/48767/640x480",
+    "imageCandidates": [],
+    "accent": "#ff6b6b",
+    "description": "結合後浦十六藝文特區文創商家並邀請台金特色攤位進駐，於每季季末提供旅客及在地金門鄉親體驗及挖寶的樂趣。",
+    "highlights": [
+      "近期活動",
+      "期間限定",
+      "親子新鮮事"
+    ],
+    "facilities": [
+      "出發前請確認設施"
+    ],
+    "familyAmenities": {
+      "accessibility": "notListed",
+      "ramp": "notListed",
+      "nursingRoom": "notListed",
+      "diaperTable": "notListed",
+      "familyRestroom": "notListed",
+      "parking": "notListed",
+      "strollerFriendly": "notListed",
+      "parkingInfo": "官方資料尚未提供停車資訊。",
+      "evidence": []
+    },
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B5%A6%E6%8F%AA%E6%96%87%E5%89%B5%E5%B8%82%E9%9B%86%20%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E5%9F%8E%E9%8E%AE%E5%BE%8C%E6%B5%A6%E8%97%9D%E6%96%87%E7%89%B9%E5%8D%80",
+    "sources": [
+      {
+        "type": "Instagram",
+        "label": "查看 #浦揪文創市集",
+        "url": "https://www.instagram.com/explore/tags/%E6%B5%A6%E6%8F%AA%E6%96%87%E5%89%B5%E5%B8%82%E9%9B%86/"
+      },
+      {
+        "type": "部落格",
+        "label": "搜尋親子遊記",
+        "url": "https://www.google.com/search?q=%E6%B5%A6%E6%8F%AA%E6%96%87%E5%89%B5%E5%B8%82%E9%9B%86%20%E8%A6%AA%E5%AD%90%20%E9%83%A8%E8%90%BD%E6%A0%BC"
+      }
+    ],
+    "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
+    "sourceId": "Event_371020000A_004528",
+    "qualityScore": 10,
+    "updatedAt": "2026-12-11T08:25:16+08:00",
+    "rainyDay": false,
+    "placeType": "活動",
+    "eventStart": "2027-02-28T16:00:00+08:00",
+    "eventEnd": "2027-12-31T15:59:59+08:00",
+    "weekendEvent": false,
+    "familyEvidence": [],
+    "qualityScoreV2": 75,
+    "completeness": {
+      "score": 33,
+      "missing": [
+        "官方網站",
+        "票價資訊",
+        "親子設施",
+        "詳細介紹"
+      ]
+    }
+  },
+  {
+    "id": "Event_371020000A_004523",
+    "name": "綠石槽系列活動",
+    "region": "離島",
+    "city": "金門縣",
+    "district": "烈嶼鄉",
+    "ageMin": 3,
+    "ageMax": 12,
+    "setting": "室外",
+    "duration": "半日",
+    "category": "本週活動",
+    "rating": null,
+    "reviews": 0,
+    "priceLabel": "請查官網",
+    "address": "金門縣烈嶼鄉",
+    "hours": "2/28－5/31",
+    "lat": 24.42797,
+    "lng": 118.23512,
+    "image": "https://kinmen.travel/image/48771/640x480",
+    "imageCandidates": [],
+    "accent": "#ff6b6b",
+    "description": "結合地方社區及學校資源，表演一系列的民俗活動，並以各式地方特色陣頭活動表演表現地區各種不同習俗和傳統文化等，提供在地民眾及來金觀光遊客一個豐盛的文化饗宴及體驗金門在地傳統文化。",
+    "highlights": [
+      "近期活動",
+      "期間限定",
+      "親子新鮮事"
+    ],
+    "facilities": [
+      "出發前請確認設施"
+    ],
+    "familyAmenities": {
+      "accessibility": "notListed",
+      "ramp": "notListed",
+      "nursingRoom": "notListed",
+      "diaperTable": "notListed",
+      "familyRestroom": "notListed",
+      "parking": "notListed",
+      "strollerFriendly": "notListed",
+      "parkingInfo": "官方資料尚未提供停車資訊。",
+      "evidence": []
+    },
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%B6%A0%E7%9F%B3%E6%A7%BD%E7%B3%BB%E5%88%97%E6%B4%BB%E5%8B%95%20%E9%87%91%E9%96%80%E7%B8%A3%E7%83%88%E5%B6%BC%E9%84%89",
+    "sources": [
+      {
+        "type": "Instagram",
+        "label": "查看 #綠石槽系列活動",
+        "url": "https://www.instagram.com/explore/tags/%E7%B6%A0%E7%9F%B3%E6%A7%BD%E7%B3%BB%E5%88%97%E6%B4%BB%E5%8B%95/"
+      },
+      {
+        "type": "部落格",
+        "label": "搜尋親子遊記",
+        "url": "https://www.google.com/search?q=%E7%B6%A0%E7%9F%B3%E6%A7%BD%E7%B3%BB%E5%88%97%E6%B4%BB%E5%8B%95%20%E8%A6%AA%E5%AD%90%20%E9%83%A8%E8%90%BD%E6%A0%BC"
+      }
+    ],
+    "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
+    "sourceId": "Event_371020000A_004523",
+    "qualityScore": 10,
+    "updatedAt": "2026-12-11T08:31:47+08:00",
+    "rainyDay": false,
+    "placeType": "活動",
+    "eventStart": "2027-02-28T16:00:00+08:00",
+    "eventEnd": "2027-05-31T15:59:59+08:00",
+    "weekendEvent": false,
+    "familyEvidence": [],
+    "qualityScoreV2": 75,
+    "completeness": {
+      "score": 33,
+      "missing": [
+        "官方網站",
+        "票價資訊",
+        "親子設施",
+        "詳細介紹"
+      ]
+    }
+  },
+  {
+    "id": "Event_371020000A_004518",
+    "name": "2027春節活動行事曆",
+    "region": "離島",
+    "city": "金門縣",
+    "district": "金沙鎮",
+    "ageMin": 3,
+    "ageMax": 12,
+    "setting": "室外",
+    "duration": "半日",
+    "category": "本週活動",
+    "rating": null,
+    "reviews": 0,
+    "priceLabel": "請查官網",
+    "address": "金門縣金沙鎮",
+    "hours": "1/22－3/1",
+    "lat": 24.43586,
+    "lng": 118.31705,
+    "image": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd4297?auto=format&fit=crop&w=900&q=80",
+    "imageCandidates": [],
+    "accent": "#ff6b6b",
+    "description": "活動名稱：迎新春假日花市",
+    "highlights": [
+      "近期活動",
+      "期間限定",
+      "親子新鮮事"
+    ],
+    "facilities": [
+      "出發前請確認設施"
+    ],
+    "familyAmenities": {
+      "accessibility": "notListed",
+      "ramp": "notListed",
+      "nursingRoom": "notListed",
+      "diaperTable": "notListed",
+      "familyRestroom": "notListed",
+      "parking": "notListed",
+      "strollerFriendly": "notListed",
+      "parkingInfo": "官方資料尚未提供停車資訊。",
+      "evidence": []
+    },
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=2027%E6%98%A5%E7%AF%80%E6%B4%BB%E5%8B%95%E8%A1%8C%E4%BA%8B%E6%9B%86%20%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE",
+    "sources": [
+      {
+        "type": "Instagram",
+        "label": "查看 #2027春節活動行事曆",
+        "url": "https://www.instagram.com/explore/tags/2027%E6%98%A5%E7%AF%80%E6%B4%BB%E5%8B%95%E8%A1%8C%E4%BA%8B%E6%9B%86/"
+      },
+      {
+        "type": "部落格",
+        "label": "搜尋親子遊記",
+        "url": "https://www.google.com/search?q=2027%E6%98%A5%E7%AF%80%E6%B4%BB%E5%8B%95%E8%A1%8C%E4%BA%8B%E6%9B%86%20%E8%A6%AA%E5%AD%90%20%E9%83%A8%E8%90%BD%E6%A0%BC"
+      }
+    ],
+    "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
+    "sourceId": "Event_371020000A_004518",
+    "qualityScore": 10,
+    "updatedAt": "2026-12-31T06:08:59+08:00",
+    "rainyDay": false,
+    "placeType": "活動",
+    "eventStart": "2027-01-22T16:00:00+08:00",
+    "eventEnd": "2027-03-01T15:59:59+08:00",
+    "weekendEvent": false,
+    "familyEvidence": [],
+    "qualityScoreV2": 60,
+    "completeness": {
+      "score": 17,
+      "missing": [
+        "官方網站",
+        "票價資訊",
+        "官方照片",
+        "親子設施",
+        "詳細介紹"
+      ]
+    }
+  },
+  {
+    "id": "Event_371020000A_004524",
+    "name": "浯島城隍文化季",
+    "region": "離島",
+    "city": "金門縣",
+    "district": "金城鎮",
+    "ageMin": 3,
+    "ageMax": 12,
+    "setting": "室外",
+    "duration": "半日",
+    "category": "本週活動",
+    "rating": null,
+    "reviews": 0,
+    "priceLabel": "請查官網",
+    "address": "金門縣金城鎮",
+    "hours": "4/23－7/1",
+    "lat": 24.43206,
+    "lng": 118.31551,
+    "image": "https://kinmen.travel/image/48770/640x480",
+    "imageCandidates": [],
+    "accent": "#ff6b6b",
+    "description": "活動日期：116年4月24日至7月1日",
+    "highlights": [
+      "近期活動",
+      "期間限定",
+      "親子新鮮事"
+    ],
+    "facilities": [
+      "出發前請確認設施"
+    ],
+    "familyAmenities": {
+      "accessibility": "notListed",
+      "ramp": "notListed",
+      "nursingRoom": "notListed",
+      "diaperTable": "notListed",
+      "familyRestroom": "notListed",
+      "parking": "notListed",
+      "strollerFriendly": "notListed",
+      "parkingInfo": "官方資料尚未提供停車資訊。",
+      "evidence": []
+    },
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B5%AF%E5%B3%B6%E5%9F%8E%E9%9A%8D%E6%96%87%E5%8C%96%E5%AD%A3%20%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E5%9F%8E%E9%8E%AE",
+    "sources": [
+      {
+        "type": "Instagram",
+        "label": "查看 #浯島城隍文化季",
+        "url": "https://www.instagram.com/explore/tags/%E6%B5%AF%E5%B3%B6%E5%9F%8E%E9%9A%8D%E6%96%87%E5%8C%96%E5%AD%A3/"
+      },
+      {
+        "type": "部落格",
+        "label": "搜尋親子遊記",
+        "url": "https://www.google.com/search?q=%E6%B5%AF%E5%B3%B6%E5%9F%8E%E9%9A%8D%E6%96%87%E5%8C%96%E5%AD%A3%20%E8%A6%AA%E5%AD%90%20%E9%83%A8%E8%90%BD%E6%A0%BC"
+      }
+    ],
+    "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
+    "sourceId": "Event_371020000A_004524",
+    "qualityScore": 10,
+    "updatedAt": "2026-12-11T08:31:35+08:00",
+    "rainyDay": false,
+    "placeType": "活動",
+    "eventStart": "2027-04-23T16:00:00+08:00",
+    "eventEnd": "2027-07-01T15:59:59+08:00",
+    "weekendEvent": false,
+    "familyEvidence": [],
+    "qualityScoreV2": 75,
+    "completeness": {
+      "score": 33,
+      "missing": [
+        "官方網站",
+        "票價資訊",
+        "親子設施",
+        "詳細介紹"
+      ]
+    }
+  },
+  {
     "id": "Event_A15010000H_082080",
     "name": "2027馬祖擺暝文化祭",
     "region": "離島",
@@ -2949,7 +3473,7 @@
     "dataSource": "交通部觀光署活動資訊資料庫 V2.1",
     "sourceId": "Event_A15010000H_082080",
     "qualityScore": 10,
-    "updatedAt": "2026-12-30T02:00:03+08:00",
+    "updatedAt": "2027-01-01T02:00:04+08:00",
     "rainyDay": false,
     "placeType": "活動",
     "eventStart": "2027-02-27T00:00:00+08:00",
@@ -4130,7 +4654,7 @@
       "出發前請確認設施"
     ],
     "familyAmenities": {
-      "accessibility": "notListed",
+      "accessibility": "confirmed",
       "ramp": "notListed",
       "nursingRoom": "notListed",
       "diaperTable": "notListed",
@@ -4138,7 +4662,17 @@
       "parking": "notListed",
       "strollerFriendly": "notListed",
       "parkingInfo": "官方資料尚未提供停車資訊。",
-      "evidence": []
+      "evidence": [
+        {
+          "amenities": [
+            "accessibility"
+          ],
+          "source": "全國公廁建檔資料",
+          "label": "雙口海濱公園無障礙廁所",
+          "url": "https://data.gov.tw/dataset/30794",
+          "note": "無障礙廁所・距景點約 55 公尺"
+        }
+      ]
     },
     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%9B%99%E5%8F%A3%E6%B5%B7%E6%BF%B1%E5%85%AC%E5%9C%92%20%E9%87%91%E9%96%80%E7%B8%A3%E7%83%88%E5%B6%BC%E9%84%89%E9%9B%99%E5%8F%A3%2010%E4%B9%8B9%E8%99%9F%E6%97%81",
     "sources": [
@@ -4159,15 +4693,24 @@
     "updatedAt": "2026-11-23T02:17:09+08:00",
     "rainyDay": false,
     "placeType": "景點",
-    "familyEvidence": [],
-    "qualityScoreV2": 75,
+    "familyEvidence": [
+      {
+        "type": "accessibility",
+        "status": "nearby",
+        "distanceMeters": 55,
+        "source": "全國公廁建檔資料",
+        "label": "雙口海濱公園無障礙廁所",
+        "url": "https://data.gov.tw/dataset/30794",
+        "note": "無障礙廁所・距景點約 55 公尺"
+      }
+    ],
+    "qualityScoreV2": 89,
     "completeness": {
-      "score": 33,
+      "score": 50,
       "missing": [
         "官方網站",
         "明確開放時間",
-        "票價資訊",
-        "親子設施"
+        "票價資訊"
       ]
     }
   },
@@ -35225,7 +35768,7 @@
     "dataSource": "osm",
     "sourceId": "node/12896536301",
     "qualityScore": 4,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -35274,7 +35817,7 @@
     "dataSource": "osm",
     "sourceId": "node/14051293002",
     "qualityScore": 4,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -35313,7 +35856,7 @@
     "dataSource": "osm",
     "sourceId": "node/14231908527",
     "qualityScore": 3,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -35362,7 +35905,7 @@
     "dataSource": "osm",
     "sourceId": "node/7091524767",
     "qualityScore": 4,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -35401,7 +35944,7 @@
     "dataSource": "osm",
     "sourceId": "node/7091524766",
     "qualityScore": 3,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -35450,7 +35993,7 @@
     "dataSource": "osm",
     "sourceId": "node/4532154189",
     "qualityScore": 5,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -35499,7 +36042,7 @@
     "dataSource": "osm",
     "sourceId": "node/5412039685",
     "qualityScore": 5,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -35548,7 +36091,7 @@
     "dataSource": "osm",
     "sourceId": "node/5415716180",
     "qualityScore": 5,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -35597,7 +36140,7 @@
     "dataSource": "osm",
     "sourceId": "node/5439284365",
     "qualityScore": 5,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -35646,7 +36189,7 @@
     "dataSource": "osm",
     "sourceId": "node/8392980417",
     "qualityScore": 5,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -35695,7 +36238,7 @@
     "dataSource": "osm",
     "sourceId": "node/11041690433",
     "qualityScore": 5,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -35744,7 +36287,7 @@
     "dataSource": "osm",
     "sourceId": "node/12923112691",
     "qualityScore": 5,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -35793,7 +36336,7 @@
     "dataSource": "osm",
     "sourceId": "way/330220933",
     "qualityScore": 5,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -35842,7 +36385,7 @@
     "dataSource": "osm",
     "sourceId": "way/1393195099",
     "qualityScore": 5,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -35891,7 +36434,7 @@
     "dataSource": "osm",
     "sourceId": "node/4041952192",
     "qualityScore": 4,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -35940,7 +36483,7 @@
     "dataSource": "osm",
     "sourceId": "node/4109104489",
     "qualityScore": 4,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -35989,7 +36532,7 @@
     "dataSource": "osm",
     "sourceId": "node/4113230089",
     "qualityScore": 4,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -36038,7 +36581,7 @@
     "dataSource": "osm",
     "sourceId": "node/4115555789",
     "qualityScore": 4,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -36087,7 +36630,7 @@
     "dataSource": "osm",
     "sourceId": "node/4185279437",
     "qualityScore": 4,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -36136,7 +36679,7 @@
     "dataSource": "osm",
     "sourceId": "node/4504037691",
     "qualityScore": 4,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -36185,7 +36728,7 @@
     "dataSource": "osm",
     "sourceId": "node/4587300794",
     "qualityScore": 4,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -36234,7 +36777,7 @@
     "dataSource": "osm",
     "sourceId": "node/4593844489",
     "qualityScore": 4,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -36283,7 +36826,7 @@
     "dataSource": "osm",
     "sourceId": "node/4597428090",
     "qualityScore": 4,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -36332,7 +36875,7 @@
     "dataSource": "osm",
     "sourceId": "node/4597685190",
     "qualityScore": 4,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -36381,7 +36924,7 @@
     "dataSource": "osm",
     "sourceId": "node/4686957755",
     "qualityScore": 4,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -36430,7 +36973,7 @@
     "dataSource": "osm",
     "sourceId": "node/5205227142",
     "qualityScore": 4,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -36479,7 +37022,7 @@
     "dataSource": "osm",
     "sourceId": "node/5419211569",
     "qualityScore": 4,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -36528,7 +37071,7 @@
     "dataSource": "osm",
     "sourceId": "node/5512100342",
     "qualityScore": 4,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -36577,7 +37120,7 @@
     "dataSource": "osm",
     "sourceId": "node/10106542142",
     "qualityScore": 4,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -36626,7 +37169,7 @@
     "dataSource": "osm",
     "sourceId": "node/12923162173",
     "qualityScore": 4,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -36675,7 +37218,7 @@
     "dataSource": "osm",
     "sourceId": "node/12923164410",
     "qualityScore": 4,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -36724,7 +37267,7 @@
     "dataSource": "osm",
     "sourceId": "node/12923279643",
     "qualityScore": 4,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -36773,7 +37316,7 @@
     "dataSource": "osm",
     "sourceId": "way/330733837",
     "qualityScore": 4,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -36822,7 +37365,7 @@
     "dataSource": "osm",
     "sourceId": "way/485524555",
     "qualityScore": 4,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -36861,7 +37404,7 @@
     "dataSource": "osm",
     "sourceId": "node/2835983797",
     "qualityScore": 3,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -36900,7 +37443,7 @@
     "dataSource": "osm",
     "sourceId": "node/2835983798",
     "qualityScore": 3,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -36939,7 +37482,7 @@
     "dataSource": "osm",
     "sourceId": "node/2835983799",
     "qualityScore": 3,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -36978,7 +37521,7 @@
     "dataSource": "osm",
     "sourceId": "node/2836007402",
     "qualityScore": 3,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -37017,7 +37560,7 @@
     "dataSource": "osm",
     "sourceId": "node/2836007403",
     "qualityScore": 3,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -37056,7 +37599,7 @@
     "dataSource": "osm",
     "sourceId": "node/2836015227",
     "qualityScore": 3,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -37095,7 +37638,7 @@
     "dataSource": "osm",
     "sourceId": "node/4298578492",
     "qualityScore": 3,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -37134,7 +37677,7 @@
     "dataSource": "osm",
     "sourceId": "node/4334953491",
     "qualityScore": 3,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -37173,7 +37716,7 @@
     "dataSource": "osm",
     "sourceId": "node/4486723290",
     "qualityScore": 3,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -37212,7 +37755,7 @@
     "dataSource": "osm",
     "sourceId": "node/4593918396",
     "qualityScore": 3,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -37251,7 +37794,7 @@
     "dataSource": "osm",
     "sourceId": "node/4597428089",
     "qualityScore": 3,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -37290,7 +37833,7 @@
     "dataSource": "osm",
     "sourceId": "node/4597666590",
     "qualityScore": 3,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -37329,7 +37872,7 @@
     "dataSource": "osm",
     "sourceId": "node/4686957735",
     "qualityScore": 3,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -37368,7 +37911,7 @@
     "dataSource": "osm",
     "sourceId": "node/4813004821",
     "qualityScore": 3,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -37407,7 +37950,7 @@
     "dataSource": "osm",
     "sourceId": "node/4817321924",
     "qualityScore": 3,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -37446,7 +37989,7 @@
     "dataSource": "osm",
     "sourceId": "node/5239314068",
     "qualityScore": 3,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -37485,7 +38028,7 @@
     "dataSource": "osm",
     "sourceId": "node/5439255129",
     "qualityScore": 3,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -37524,7 +38067,7 @@
     "dataSource": "osm",
     "sourceId": "node/8444506917",
     "qualityScore": 3,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -37563,7 +38106,7 @@
     "dataSource": "osm",
     "sourceId": "node/11914957643",
     "qualityScore": 3,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -37602,7 +38145,7 @@
     "dataSource": "osm",
     "sourceId": "way/1116421076",
     "qualityScore": 3,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   },
   {
@@ -37641,7 +38184,7 @@
     "dataSource": "osm",
     "sourceId": "way/1443489517",
     "qualityScore": 3,
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "placeType": "餐飲"
   }
 ]
